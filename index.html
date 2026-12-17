@@ -48,6 +48,7 @@
   .feuille{background:var(--papier);border-radius:0 0 16px 16px;padding:6px 0 10px;margin-bottom:30px}
   .theme{padding:22px 22px 6px;scroll-margin-top:70px}
   .theme+.theme{border-top:1px solid var(--trait)}
+  #t-M{padding-bottom:14px}
   .theme h2{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--t)}
   .ligne{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--trait)}
   .ligne:last-child{border-bottom:0}
@@ -225,8 +226,8 @@ function niveau(n){
   const vus = n.modules.filter(m => m[2] !== "av");
   const lettres = [...new Set(vus.map(m => m[0][0]))].sort();
   const avenir = n.modules.filter(m => m[2] === "av").map(m => m[0]);
-  const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("")
-    + `<a class="noir methode" href="#/${n.id}" data-ancre="t-M" style="--t:var(--encre)">Méthode</a>`;
+  const onglets = `<a class="noir methode" href="#/${n.id}" data-ancre="t-M" style="--t:var(--encre)">Méthode</a>`
+    + lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("");
   const meth = (window.CONTENU || {}).methode || [];
   const blocMethode = `<section class="theme" id="t-M" style="--t:var(--encre)"><h2>Fiches méthode</h2>
       ${meth.length ? meth.map(x => `<a class="ligne" href="${encodeURI(x.url)}" target="_blank" rel="noopener">
@@ -245,8 +246,7 @@ function niveau(n){
       <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
       <h1 class="titre-page noir">${n.nom}</h1></header></div>
     <div class="onglets"><div class="cadre">${onglets}</div></div>
-    <div class="cadre"><div class="feuille">${blocs}
-      ${blocMethode}
+    <div class="cadre"><div class="feuille">${blocMethode}${blocs}
       ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
     </div>${maintenant(n)}</div>`;
 }
