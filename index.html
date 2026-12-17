@@ -251,9 +251,9 @@ function niveau(n){
       <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
       <h1 class="titre-page noir">${n.nom}</h1></header></div>
     <div class="onglets"><div class="cadre">${onglets}</div></div>
-    <div class="cadre"><div class="feuille">${blocs}${blocMethode}
+    <div class="cadre">${maintenant(n)}<div class="feuille">${blocs}${blocMethode}
       ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
-    </div>${maintenant(n)}</div>`;
+    </div></div>`;
 }
 
 function doc(ico, titre, detail, url){
@@ -271,8 +271,8 @@ function module(n, code){
       <a class="retour" href="#/${n.id}">${ICO.retour}${n.nom}</a>
       <p>Module ${code} · Thématique ${L}</p><h1 class="noir">${esc(m[1])}</h1>
       <span class="geant noir" aria-hidden="true">${code}</span></div></header>`;
-  if (!c) return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)">
-      <p class="vide-module">Les documents de ce module arrivent bientôt.</p>${maintenant(n)}</div>`;
+  if (!c) return entete + `<div class="cadre">${maintenant(n)}</div><div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <p class="vide-module">Les documents de ce module arrivent bientôt.</p></div>`;
 
   const corr = c.corrections.map((a, i) => `<a class="doc" href="${encodeURI(a.url)}" target="_blank" rel="noopener">
       <span class="etape noir">${a.titre === "Situation" ? "S" : a.titre.startsWith("Proposer") ? "P" : (a.titre.match(/\d+/) || [i])[0]}</span>
@@ -284,7 +284,7 @@ function module(n, code){
       <div class="boite exo"><h3>${esc(c.exercice.titre || "")}</h3>${c.exercice.enonce}
       ${c.exercice.corrige ? `<details><summary>Voir le corrigé</summary><div class="corrige">${c.exercice.corrige}</div></details>` : ""}</div></section>` : "";
 
-  return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><div class="colonnes">
+  return entete + `<div class="cadre">${maintenant(n)}</div><div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><div class="colonnes">
     <div>
       <section class="partie"><h2>Les corrections</h2><p>À recopier dans ton cours, activité par activité.</p>
         <div class="boite">${corr || `<div class="doc pas-encore"><span><b>Pas encore de correction</b><small>Elles arrivent après chaque séance</small></span></div>`}</div>
@@ -297,8 +297,7 @@ function module(n, code){
       ${essentiel ? `<section class="partie"><h2>L'essentiel</h2><div class="boite">${essentiel}</div></section>` : ""}
       ${quiz ? `<section class="partie"><h2>Les quiz</h2><div class="boite">${quiz}</div></section>` : ""}
       ${ex}
-    </div></div>
-    ${maintenant(n)}</div>`;
+    </div></div></div>`;
 }
 
 function methode(){
