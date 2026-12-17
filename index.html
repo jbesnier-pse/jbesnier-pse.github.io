@@ -65,7 +65,7 @@
   .geant{position:absolute;right:-6px;bottom:-34px;font-size:170px;line-height:1;color:rgba(255,255,255,.16);pointer-events:none}
   .entete-module p{margin:0;font-size:15px;opacity:.9}
   .entete-module h1{margin:4px 0 0;font-size:34px;line-height:1.08;max-width:15em}
-  .probleme{margin:-18px auto 0;position:relative;background:var(--papier);border-radius:16px;padding:18px 20px;border-left:6px solid var(--t)}
+  .probleme-inutilise{margin:-18px auto 0;position:relative;background:var(--papier);border-radius:16px;padding:18px 20px;border-left:6px solid var(--t)}
   .probleme span{display:block;font-size:14px;color:var(--doux)}
   .probleme strong{display:block;color:var(--encre);font-size:18px;margin-top:2px}
   .partie{margin-top:30px}
@@ -87,11 +87,23 @@
   .consigne{margin:26px 0 30px;display:flex;gap:12px;align-items:flex-start;background:var(--D-p);border-radius:16px;padding:16px 18px;color:#5b4500;font-size:15px}
   .consigne svg{width:22px;height:22px;flex:none;margin-top:1px}
 
-  .bulle{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--encre);color:#fff;padding:11px 18px;border-radius:99px;font-size:15px;transition:transform .25s;z-index:20}
+  .bulle{position:fixed;left:50%;bottom:20px;transform:translate(-50%,300%);background:var(--encre);color:#fff;padding:11px 18px;border-radius:99px;font-size:15px;transition:transform .25s;z-index:20}
   .bulle.vue{transform:translate(-50%,0)}
 
+  .cadre.large{max-width:1060px}
+  .colonnes{display:grid;grid-template-columns:1fr;gap:0 28px}
+  @media (min-width:900px){.colonnes{grid-template-columns:1.1fr 1fr}}
+  .note{margin:10px 2px 0;font-size:14px;color:var(--doux)}
+  .vide-module{margin:40px 0;color:var(--doux)}
+  .exo{padding:18px 20px;font-size:16px}
+  .exo h3{margin:0 0 8px;font-size:17px;color:var(--encre)}
+  .exo p{margin:0 0 8px}
+  .exo details{margin-top:12px;border-top:1px solid var(--trait);padding-top:12px}
+  .exo summary{cursor:pointer;font-weight:700;color:var(--t);list-style:none;display:inline-block;padding:8px 14px;border-radius:99px;background:var(--tp)}
+  .exo summary::-webkit-details-marker{display:none}
+  .exo .corrige{margin-top:12px}
   .fin{width:22px;height:22px;flex:none;color:var(--doux);margin-left:auto}
-  .maintenant{margin:8px 0 48px}
+  .maintenant{margin:34px 0 48px}
   .maintenant h2{margin:0 0 10px;font-size:18px;color:var(--encre)}
   .maintenant .boite a{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--trait)}
   .maintenant .boite a:last-child{border-bottom:0}
@@ -114,6 +126,7 @@
 <div id="app"></div>
 <div class="bulle" id="bulle" role="status">Maquette : le document sera relié ici</div>
 
+<script src="donnees/contenu.js"></script>
 <script>
 const THEMES = {
   A:"Ma santé",
@@ -152,15 +165,6 @@ const NIVEAUX = [
     ["C7","Le suivi médical des salariés et la vaccination","ok"],["D1","L'assurance","ok"],["D2","Le budget","av"],["D3","Les achats","av"]]}
 ];
 
-const METHODES = [
-  ["Formuler une problématique","Une question, pas une phrase"],
-  ["Analyser une situation","Qui ? Quoi ? Où ? Quand ? Comment ? Pourquoi ?"],
-  ["Le schéma du PAD","Le processus d'apparition du dommage"],
-  ["Comprendre les consignes","Relever, expliquer, proposer, argumenter"],
-  ["Lire un document","Graphique, tableau, texte"],
-  ["Rédiger une réponse","Faire des phrases complètes"]
-];
-
 /* Module en cours, classe par classe (à mettre à jour au fil de l'année) */
 const EN_COURS = {
   seconde:[["2PCIEL A","A5"],["2PCIEL B","A5"],["2PM2C","A5"]],
@@ -177,6 +181,7 @@ const ICO = {
   video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg>',
   revision:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>',
   quiz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>',
+  photo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>',
   crayon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>'
 };
 
@@ -238,8 +243,8 @@ function niveau(n){
     </div>${maintenant(n)}</div>`;
 }
 
-function doc(ico, titre, detail){
-  return `<a class="doc" href="#" data-demo><span class="ico">${ICO[ico]}</span>
+function doc(ico, titre, detail, url){
+  return `<a class="doc" href="${url || "#"}" ${url ? 'target="_blank" rel="noopener"' : "data-demo"}><span class="ico">${ICO[ico]}</span>
     <span><b>${titre}</b><small>${detail}</small></span>${ICO.suite}</a>`;
 }
 
@@ -247,36 +252,50 @@ function module(n, code){
   const m = n.modules.find(x => x[0] === code);
   if (!m) return niveau(n);
   const L = code[0];
-  const activites = [["Situation",1],["Activité 1",1],["Activité 2",1],["Activité 3",1],["Activité 4",0],["Activité 5",0],["Proposer des solutions",0]];
-  const corr = activites.map(([a, pret], i) => pret
-    ? `<a class="doc" href="#" data-demo><span class="etape noir">${a==="Situation"?"S":a.startsWith("Proposer")?"P":i}</span><span><b>${a}</b><small>Correction en PDF</small></span>${ICO.suite}</a>`
-    : `<div class="doc pas-encore"><span class="etape noir">${a==="Situation"?"S":a.startsWith("Proposer")?"P":i}</span><span><b>${a}</b><small>Après la séance</small></span></div>`).join("");
-  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre">
+  const c = ((window.CONTENU || {})[n.id] || {})[code];
+  const enCours = (EN_COURS[n.id] || []).some(x => x[1] === code);
+  const entete = `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
       <a class="retour" href="#/${n.id}">${ICO.retour}${n.nom}</a>
       <p>Module ${code}, ${THEMES[L].toLowerCase()}</p><h1 class="noir">${esc(m[1])}</h1>
-      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
-    <div class="cadre" style="--t:var(--${L});--tp:var(--${L}-p)">
-      <div class="probleme"><span>La problématique</span><strong>Problématique du module ${code}, reprise de la fiche élève</strong></div>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>`;
+  if (!c) return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <p class="vide-module">Les documents de ce module arrivent bientôt.</p>${maintenant(n)}</div>`;
+
+  const corr = c.corrections.map((a, i) => `<a class="doc" href="${a.url}" target="_blank" rel="noopener">
+      <span class="etape noir">${a.titre === "Situation" ? "S" : a.titre.startsWith("Proposer") ? "P" : (a.titre.match(/\d+/) || [i])[0]}</span>
+      <span><b>${esc(a.titre)}</b><small>${esc(a.detail)}</small></span>${ICO.suite}</a>`).join("");
+  const medias = c.medias.map(x => doc(x.type === "photo" ? "photo" : "video", esc(x.titre), esc(x.detail), x.url)).join("");
+  const essentiel = c.essentiel.map(x => doc("revision", esc(x.titre), esc(x.detail), x.url)).join("");
+  const quiz = c.quiz.map(x => doc("quiz", esc(x.titre), x.detail ? esc(x.detail) : "Quiz", x.url)).join("");
+  const ex = c.exercice && c.exercice.enonce ? `<section class="partie"><h2>Je m'entraîne</h2>
+      <div class="boite exo"><h3>${esc(c.exercice.titre || "")}</h3>${c.exercice.enonce}
+      ${c.exercice.corrige ? `<details><summary>Voir le corrigé</summary><div class="corrige">${c.exercice.corrige}</div></details>` : ""}</div></section>` : "";
+
+  return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><div class="colonnes">
+    <div>
       <section class="partie"><h2>Les corrections</h2><p>À recopier dans ton cours, activité par activité.</p>
-        <div class="boite">${corr}</div></section>
-      <section class="partie"><h2>Réviser</h2><div class="boite">
-        ${doc("revision","Fiche de révision","L'essentiel du module sur une page")}
-        ${doc("quiz","Quiz","10 questions, corrigé tout de suite")}</div></section>
-      <section class="partie"><h2>Le cours</h2><div class="boite">
-        ${doc("fiche","Fiche élève","Si tu as perdu ton cours")}
-        ${doc("video","Les vidéos vues en classe","Activités 1 et 3")}</div></section>
+        <div class="boite">${corr || `<div class="doc pas-encore"><span><b>Pas encore de correction</b><small>Elles arrivent après chaque séance</small></span></div>`}</div>
+        ${enCours && corr ? `<p class="note">Les corrections des activités suivantes arrivent après chaque séance.</p>` : ""}</section>
       <div class="consigne">${ICO.crayon}<span>Les corrections se recopient dans ton cours. Ne les imprime pas.</span></div>
-      ${maintenant(n)}
-    </div>`;
+      <section class="partie"><h2>Le cours</h2><div class="boite">
+        ${c.eleve ? doc("fiche", "Fiche élève", "Si tu as perdu ton cours ou si tu étais absent", c.eleve) : ""}${medias}</div></section>
+    </div>
+    <div>
+      ${essentiel ? `<section class="partie"><h2>L'essentiel</h2><div class="boite">${essentiel}</div></section>` : ""}
+      ${quiz ? `<section class="partie"><h2>Les quiz</h2><div class="boite">${quiz}</div></section>` : ""}
+      ${ex}
+    </div></div>
+    ${maintenant(n)}</div>`;
 }
 
 function methode(){
+  const liste = (window.CONTENU || {}).methode || [];
   return `<div class="cadre"><header class="haut">
       <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
       <h1 class="titre-page noir">Fiches méthode</h1>
       <p class="chapeau">À ranger à la fin de ton porte-vues, après les thématiques.</p></header>
     <div class="boite" style="--t:var(--encre);--tp:var(--fond);margin:26px 0 48px">
-      ${METHODES.map(([t,d]) => doc("fiche", t, d)).join("")}
+      ${liste.map(x => doc("fiche", esc(x.titre), esc(x.detail), x.url)).join("")}
     </div></div>`;
 }
 
