@@ -295,7 +295,7 @@ function methode(){
       <h1 class="titre-page noir">Fiches méthode</h1>
       <p class="chapeau">À ranger à la fin de ton porte-vues, après les thématiques.</p></header>
     <div class="boite" style="--t:var(--encre);--tp:var(--fond);margin:26px 0 48px">
-      ${liste.length ? liste.map(x => doc("fiche", esc(x.titre), esc(x.detail), x.url)).join("") : `<div class="doc pas-encore"><span><b>Les fiches méthode arrivent bientôt</b><small>Elles seront ici avant les vacances</small></span></div>`}
+      ${liste.length ? liste.map(x => doc("fiche", esc(x.titre), esc(x.detail), x.url)).join("") : `<div class="doc pas-encore"><span><b>Les fiches méthode arrivent bientôt</b><small>En attendant, demande-les en classe</small></span></div>`}
     </div></div>`;
 }
 
