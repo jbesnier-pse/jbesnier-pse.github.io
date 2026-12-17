@@ -277,7 +277,7 @@ function module(n, code){
 
   const corr = c.corrections.map((a, i) => `<a class="doc" href="${encodeURI(a.url)}" target="_blank" rel="noopener">
       <span class="etape noir">${a.titre === "Situation" ? "S" : a.titre.startsWith("Proposer") ? "P" : (a.titre.match(/\d+/) || [i])[0]}</span>
-      <span><b>${esc(a.titre)}</b><small>${esc(a.detail)}</small></span>${ICO.suite}</a>`).join("");
+      <span><b>${esc(a.titre === "Situation" ? "Correction de la situation" : (a.titre.match(/^Activité (\d+)$/) ? "Correction de l'activité " + a.titre.match(/\d+/)[0] : "Correction : " + a.titre))}</b><small>${esc(a.detail)}</small></span>${ICO.suite}</a>`).join("");
   const medias = c.medias.map(x => doc(x.type === "photo" ? "photo" : "video", esc(x.titre), esc(x.detail), x.url)).join("");
   const essentiel = c.essentiel.map(x => doc("revision", esc(x.titre), esc(x.detail), x.url)).join("");
   const quiz = c.quiz.map(x => doc("quiz", esc(x.titre), x.detail ? esc(x.detail) : "Quiz", x.url)).join("");
