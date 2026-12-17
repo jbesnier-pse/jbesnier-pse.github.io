@@ -364,7 +364,7 @@ window.CONTENU = {
    "exercice": {}
   },
   "C3": {
-   "eleve": null,
+   "eleve": "fichiers/premiere/C3/C3 - Fiche élève.pdf",
    "corrections": [],
    "medias": [],
    "essentiel": [
@@ -378,7 +378,7 @@ window.CONTENU = {
    "exercice": {}
   },
   "C4": {
-   "eleve": null,
+   "eleve": "fichiers/premiere/C4/C4 - Fiche élève.pdf",
    "corrections": [],
    "medias": [],
    "essentiel": [
@@ -392,7 +392,7 @@ window.CONTENU = {
    "exercice": {}
   },
   "C5": {
-   "eleve": null,
+   "eleve": "fichiers/premiere/C5/C5 - Fiche élève.pdf",
    "corrections": [],
    "medias": [],
    "essentiel": [
