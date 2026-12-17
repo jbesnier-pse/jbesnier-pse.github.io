@@ -406,19 +406,44 @@ window.CONTENU = {
    "exercice": {}
   },
   "C6": {
-   "eleve": null,
-   "corrections": [],
+   "corrections": [
+    {
+     "titre": "Document élève 1PAGORA",
+     "url": "fichiers/premiere/C6/C6 - Document élève 1PAGORA.pdf",
+     "detail": "Version pour la classe 1PAGORA (avec QR code)"
+    },
+    {
+     "titre": "Document élève 1PCIEL",
+     "url": "fichiers/premiere/C6/C6 - Document élève 1PCIEL.pdf",
+     "detail": "Version pour la classe 1PCIEL (avec QR code)"
+    },
+    {
+     "titre": "Document élève 1PLT",
+     "url": "fichiers/premiere/C6/C6 - Document élève 1PLT.pdf",
+     "detail": "Version pour la classe 1PLT (avec QR code)"
+    },
+    {
+     "titre": "Document élève 1PM2C",
+     "url": "fichiers/premiere/C6/C6 - Document élève 1PM2C.pdf",
+     "detail": "Version pour la classe 1PM2C (avec QR code)"
+    },
+    {
+     "titre": "Document élève 1PMA",
+     "url": "fichiers/premiere/C6/C6 - Document élève 1PMA.pdf",
+     "detail": "Version pour la classe 1PMA (avec QR code)"
+    }
+   ],
    "medias": [],
    "essentiel": [
     {
      "titre": "Fiche de révision C6 (AGORA, CIEL, ACCUEIL)",
      "url": "fichiers/premiere/C6/C6 - Fiche de révision C6 (AGORA, CIEL, ACCUEIL).pdf",
-     "detail": "Les risques liés aux ambiances lumineuses. Coche ce que tu sais déjà. Revois le…"
+     "detail": "Ambiances lumineuses"
     },
     {
      "titre": "Fiche de révision C6 (M2C, LT)",
      "url": "fichiers/premiere/C6/C6 - Fiche de révision C6 (M2C, LT).pdf",
-     "detail": "Les risques mécaniques. Coche ce que tu sais déjà. Revois le reste dans ton…"
+     "detail": "Risques mécaniques"
     }
    ],
    "quiz": [],
