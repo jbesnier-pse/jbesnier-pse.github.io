@@ -43,6 +43,7 @@
   /* ---------- Niveau : onglets de thématiques ---------- */
   .onglets{position:sticky;top:0;z-index:5;background:var(--fond);padding:14px 0 0;margin-top:22px}
   .onglets .cadre{display:flex;gap:6px}
+  .onglets a.methode{flex:2;font-size:15px;padding-top:12px}
   .onglets a{flex:1;text-align:center;padding:10px 0 8px;border-radius:12px 12px 0 0;color:#fff;background:var(--t);font-size:18px}
   .feuille{background:var(--papier);border-radius:0 0 16px 16px;padding:6px 0 10px;margin-bottom:30px}
   .theme{padding:22px 22px 6px;scroll-margin-top:70px}
@@ -224,7 +225,13 @@ function niveau(n){
   const vus = n.modules.filter(m => m[2] !== "av");
   const lettres = [...new Set(vus.map(m => m[0][0]))].sort();
   const avenir = n.modules.filter(m => m[2] === "av").map(m => m[0]);
-  const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("");
+  const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("")
+    + `<a class="noir methode" href="#/${n.id}" data-ancre="t-M" style="--t:var(--encre)">Méthode</a>`;
+  const meth = (window.CONTENU || {}).methode || [];
+  const blocMethode = `<section class="theme" id="t-M" style="--t:var(--encre)"><h2>Fiches méthode</h2>
+      ${meth.length ? meth.map(x => `<a class="ligne" href="${encodeURI(x.url)}" target="_blank" rel="noopener">
+        <span class="code noir">${x.code}</span><span class="nom">${esc(x.titre)}</span>${ICO.suite}</a>`).join("")
+      : `<p class="avenir" style="border:0;padding:4px 0 12px">Les fiches méthode arrivent bientôt.</p>`}</section>`;
   const blocs = lettres.map(L => {
     const mods = vus.filter(m => m[0][0] === L);
     if (!mods.length) return "";
@@ -239,6 +246,7 @@ function niveau(n){
       <h1 class="titre-page noir">${n.nom}</h1></header></div>
     <div class="onglets"><div class="cadre">${onglets}</div></div>
     <div class="cadre"><div class="feuille">${blocs}
+      ${blocMethode}
       ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
     </div>${maintenant(n)}</div>`;
 }
