@@ -44,7 +44,7 @@
   .onglets{position:sticky;top:0;z-index:5;background:var(--fond);padding:14px 0 0;margin-top:22px}
   .onglets .cadre{display:flex;gap:6px}
   .onglets a{flex:1;text-align:center;padding:10px 0 8px;border-radius:12px 12px 0 0;color:#fff;background:var(--t);font-size:18px}
-  .feuille{background:var(--papier);border-radius:0 0 16px 16px;padding:6px 0 10px;margin-bottom:40px}
+  .feuille{background:var(--papier);border-radius:0 0 16px 16px;padding:6px 0 10px;margin-bottom:30px}
   .theme{padding:22px 22px 6px;scroll-margin-top:70px}
   .theme+.theme{border-top:1px solid var(--trait)}
   .theme h2{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--t)}
@@ -84,12 +84,21 @@
   .doc.pas-encore{pointer-events:none}
   .doc.pas-encore .etape{background:var(--fond);color:var(--doux)}
   .doc.pas-encore b{color:var(--doux);font-weight:400}
-  .consigne{margin:26px 0 48px;display:flex;gap:12px;align-items:flex-start;background:var(--D-p);border-radius:16px;padding:16px 18px;color:#5b4500;font-size:15px}
+  .consigne{margin:26px 0 30px;display:flex;gap:12px;align-items:flex-start;background:var(--D-p);border-radius:16px;padding:16px 18px;color:#5b4500;font-size:15px}
   .consigne svg{width:22px;height:22px;flex:none;margin-top:1px}
 
   .bulle{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--encre);color:#fff;padding:11px 18px;border-radius:99px;font-size:15px;transition:transform .25s;z-index:20}
   .bulle.vue{transform:translate(-50%,0)}
 
+  .fin{width:22px;height:22px;flex:none;color:var(--doux);margin-left:auto}
+  .maintenant{margin:8px 0 48px}
+  .maintenant h2{margin:0 0 10px;font-size:18px;color:var(--encre)}
+  .maintenant .boite a{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--trait)}
+  .maintenant .boite a:last-child{border-bottom:0}
+  .maintenant .classe{width:92px;flex:none;font-weight:700;color:var(--encre);font-size:15px}
+  .maintenant .mod{flex:1;font-size:15px;color:var(--texte)}
+  .maintenant .mod b{color:var(--t);margin-right:6px}
+  .maintenant .boite a:hover .mod{text-decoration:underline;text-underline-offset:3px}
   @media (max-width:560px){
     body{font-size:16px}
     .titre-page{font-size:36px}
@@ -152,6 +161,15 @@ const METHODES = [
   ["Rédiger une réponse","Faire des phrases complètes"]
 ];
 
+/* Module en cours, classe par classe (à mettre à jour au fil de l'année) */
+const EN_COURS = {
+  seconde:[["2PCIEL A","A5"],["2PCIEL B","A5"],["2PM2C","A5"]],
+  premiere:[["1PAGORA1","B3"],["1PAGORA2","B3"],["1PCIEL A","B4"],["1PCIEL B","B4"],["1PLT","B4"],["1PMA","B4"],["1PM2C","B3"]],
+  terminale:[["TPCIEL A","C12"],["TPCIEL B","C12"],["TPM2C","C12"]],
+  cap1:[["EPC1","A5"],["OOL1","A7"]],
+  cap2:[["EPC2","D1"],["OOL2","C6"]]
+};
+
 const ICO = {
   retour:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
   suite:'<svg class="fin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
@@ -186,6 +204,17 @@ function accueil(){
   </div>`;
 }
 
+function maintenant(n){
+  const liste = EN_COURS[n.id] || [];
+  if (!liste.length) return "";
+  const lignes = liste.map(([classe, code]) => {
+    const m = n.modules.find(x => x[0] === code);
+    return `<a href="#/${n.id}/${code}" style="--t:var(--${code[0]})"><span class="classe">${classe}</span>
+      <span class="mod"><b class="noir">${code}</b>${m ? esc(m[1]) : ""}</span>${ICO.suite}</a>`;
+  }).join("");
+  return `<section class="maintenant"><h2>En ce moment en classe</h2><div class="boite">${lignes}</div></section>`;
+}
+
 function niveau(n){
   const vus = n.modules.filter(m => m[2] !== "av");
   const lettres = [...new Set(vus.map(m => m[0][0]))].sort();
@@ -206,7 +235,7 @@ function niveau(n){
     <div class="onglets"><div class="cadre">${onglets}</div></div>
     <div class="cadre"><div class="feuille">${blocs}
       ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
-    </div></div>`;
+    </div>${maintenant(n)}</div>`;
 }
 
 function doc(ico, titre, detail){
@@ -237,6 +266,7 @@ function module(n, code){
         ${doc("fiche","Fiche élève","Si tu as perdu ton cours")}
         ${doc("video","Les vidéos vues en classe","Activités 1 et 3")}</div></section>
       <div class="consigne">${ICO.crayon}<span>Les corrections se recopient dans ton cours. Ne les imprime pas.</span></div>
+      ${maintenant(n)}
     </div>`;
 }
 
