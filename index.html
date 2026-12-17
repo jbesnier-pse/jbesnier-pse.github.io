@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PSE – M. Besnier</title>
+<style>
+  :root{
+    --encre:#1b1f3b; --texte:#3a3f58; --doux:#767b93; --trait:#dfe3ec; --papier:#ffffff; --fond:#eef1f6;
+    --A:#e8384f; --B:#12a150; --C:#2f6feb; --D:#e6a100;
+    --A-p:#fdecef; --B-p:#e6f6ed; --C-p:#eaf1fe; --D-p:#fdf5df;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:Arial,Helvetica,sans-serif;color:var(--texte);background:var(--fond);font-size:17px;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--C);outline-offset:3px;border-radius:6px}
+  .noir{font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:900;letter-spacing:-.02em}
+  .cadre{max-width:760px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Haut de page ---------- */
+  .haut{padding:28px 0 8px}
+  .retour{display:inline-flex;align-items:center;gap:6px;font-size:15px;color:var(--doux);margin-bottom:18px}
+  .retour svg{width:18px;height:18px}
+  .signature{font-size:15px;color:var(--doux);margin:0}
+  .titre-page{margin:4px 0 0;color:var(--encre);font-size:44px;line-height:1.02}
+  .chapeau{margin:12px 0 0;max-width:34em;color:var(--texte)}
+
+  /* ---------- Accueil : les intercalaires ---------- */
+  .classeur{margin:34px 0 40px;display:flex;flex-direction:column}
+  .intercalaire{position:relative;display:block;background:var(--papier);border-radius:0 14px 14px 14px;
+    padding:20px 22px 20px;margin-top:38px;box-shadow:0 1px 0 var(--trait);border-top:6px solid var(--c)}
+  .onglet{position:absolute;top:-38px;left:var(--decal);height:38px;padding:0 18px;border-radius:12px 12px 0 0;
+    background:var(--c);color:#fff;display:flex;align-items:center;font-size:20px}
+  .intercalaire b{display:block;color:var(--encre);font-size:21px}
+  .intercalaire small{display:block;color:var(--doux);font-size:14px;margin-top:2px}
+  .intercalaire .avance{margin-top:14px;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--doux)}
+  .barre{flex:1;height:8px;border-radius:99px;background:var(--fond);overflow:hidden}
+  .barre i{display:block;height:100%;background:var(--c);border-radius:99px}
+  .intercalaire:hover b{text-decoration:underline;text-underline-offset:4px}
+  .pied{color:var(--doux);font-size:14px;padding:10px 0 50px}
+
+  /* ---------- Niveau : onglets de thématiques ---------- */
+  .onglets{position:sticky;top:0;z-index:5;background:var(--fond);padding:14px 0 0;margin-top:22px}
+  .onglets .cadre{display:flex;gap:6px}
+  .onglets a{flex:1;text-align:center;padding:10px 0 8px;border-radius:12px 12px 0 0;color:#fff;background:var(--t);font-size:18px}
+  .feuille{background:var(--papier);border-radius:0 0 16px 16px;padding:6px 0 10px;margin-bottom:40px}
+  .theme{padding:22px 22px 6px;scroll-margin-top:70px}
+  .theme+.theme{border-top:1px solid var(--trait)}
+  .theme h2{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--t)}
+  .ligne{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--trait)}
+  .ligne:last-child{border-bottom:0}
+  .ligne .code{width:62px;flex:none;font-size:30px;color:var(--t);line-height:1}
+  .ligne .nom{flex:1;color:var(--encre);font-weight:700;font-size:17px;line-height:1.3}
+  .ligne .nom em{display:block;font-style:normal;font-weight:400;font-size:14px;color:var(--doux);margin-top:3px}
+  .ligne svg{width:22px;height:22px;flex:none;color:var(--doux)}
+  .ligne:hover .nom{text-decoration:underline;text-underline-offset:3px}
+  .avenir{padding:16px 22px 18px;color:var(--doux);font-size:15px;border-top:1px solid var(--trait)}
+  .avenir b{color:var(--texte)}
+
+  /* ---------- Module ---------- */
+  .entete-module{background:var(--t);color:#fff;position:relative;overflow:hidden}
+  .entete-module .cadre{position:relative;padding-top:24px;padding-bottom:52px}
+  .entete-module .retour{color:rgba(255,255,255,.85)}
+  .geant{position:absolute;right:-6px;bottom:-34px;font-size:170px;line-height:1;color:rgba(255,255,255,.16);pointer-events:none}
+  .entete-module p{margin:0;font-size:15px;opacity:.9}
+  .entete-module h1{margin:4px 0 0;font-size:34px;line-height:1.08;max-width:15em}
+  .probleme{margin:-18px auto 0;position:relative;background:var(--papier);border-radius:16px;padding:18px 20px;border-left:6px solid var(--t)}
+  .probleme span{display:block;font-size:14px;color:var(--doux)}
+  .probleme strong{display:block;color:var(--encre);font-size:18px;margin-top:2px}
+  .partie{margin-top:30px}
+  .partie h2{margin:0 0 10px;font-size:22px;color:var(--encre)}
+  .partie>p{margin:-4px 0 12px;font-size:15px;color:var(--doux)}
+  .boite{background:var(--papier);border-radius:16px;overflow:hidden}
+  .doc{display:flex;align-items:center;gap:14px;padding:15px 18px;border-bottom:1px solid var(--trait)}
+  .doc:last-child{border-bottom:0}
+  .doc .ico{width:40px;height:40px;flex:none;border-radius:10px;background:var(--tp);color:var(--t);display:grid;place-items:center}
+  .doc .ico svg{width:22px;height:22px}
+  .doc b{display:block;color:var(--encre);font-size:16px}
+  .doc small{display:block;color:var(--doux);font-size:14px}
+  .doc .fin{margin-left:auto;width:22px;height:22px;color:var(--doux);flex:none}
+  .doc:hover b{text-decoration:underline;text-underline-offset:3px}
+  .etape{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:16px;background:var(--t);color:#fff}
+  .doc.pas-encore{pointer-events:none}
+  .doc.pas-encore .etape{background:var(--fond);color:var(--doux)}
+  .doc.pas-encore b{color:var(--doux);font-weight:400}
+  .consigne{margin:26px 0 48px;display:flex;gap:12px;align-items:flex-start;background:var(--D-p);border-radius:16px;padding:16px 18px;color:#5b4500;font-size:15px}
+  .consigne svg{width:22px;height:22px;flex:none;margin-top:1px}
+
+  .bulle{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140%);background:var(--encre);color:#fff;padding:11px 18px;border-radius:99px;font-size:15px;transition:transform .25s;z-index:20}
+  .bulle.vue{transform:translate(-50%,0)}
+
+  @media (max-width:560px){
+    body{font-size:16px}
+    .titre-page{font-size:36px}
+    .entete-module h1{font-size:27px}
+    .geant{font-size:130px}
+    .ligne .code{width:52px;font-size:25px}
+    .onglet{font-size:17px;padding:0 14px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="bulle" id="bulle" role="status">Maquette : le document sera relié ici</div>
+
+<script>
+const THEMES = {
+  A:"Ma santé",
+  B:"Mon environnement",
+  C:"Ma prévention au travail",
+  D:"Consommer malin"
+};
+
+/* état : ok = étudié, en = en cours, av = pas encore étudié */
+const NIVEAUX = [
+  { id:"seconde", nom:"Seconde bac pro", onglet:"2de", c:"var(--C)", classes:"2PCIEL A, 2PCIEL B, 2PM2C", modules:[
+    ["A1","Le système de santé","ok"],["A2","Rythmes biologiques et sommeil","ok"],["A3","L'activité physique","ok"],
+    ["A4","Les addictions","ok"],["A5","Sexualité et contraception","en"],["B1","L'alimentation écoresponsable","av"],
+    ["B2","Les risques majeurs","av"],["C1","Les enjeux de la santé et de la sécurité au travail","av"],
+    ["C2","Les notions de base en prévention des risques professionnels","av"]]},
+  { id:"premiere", nom:"Première bac pro", onglet:"1re", c:"var(--B)", classes:"1PAGORA1, 1PAGORA2, 1PCIEL A, 1PCIEL B, 1PLT, 1PMA, 1PM2C", modules:[
+    ["A6","Les infections sexuellement transmissibles","ok"],["A7","Les pratiques alimentaires","ok"],
+    ["A8","Le stress au quotidien","ok"],["B3","Le bruit au quotidien","ok"],["B4","L'eau et le développement durable","en"],
+    ["C3","Les acteurs de prévention","av"],["C4","L'assistance et le secours en milieu professionnel","av"],
+    ["C5","L'analyse des risques professionnels","av"],["C6","L'analyse d'un risque spécifique au secteur professionnel","av"]]},
+  { id:"terminale", nom:"Terminale bac pro", onglet:"Tle", c:"var(--A)", classes:"TPCIEL A, TPCIEL B, TPM2C", modules:[
+    ["A9","La sécurité alimentaire","ok"],["B5","Les ressources en énergie et le développement durable","ok"],
+    ["C7","Le suivi de la santé au travail","ok"],["C8","La déclaration et la réparation des AT et des MP","ok"],
+    ["C9","Les risques psychosociaux","en"],["C12","L'égalité de traitement au travail","en"],
+    ["C10","Les risques liés à l'activité physique","av"],["C11","L'analyse d'une situation de travail","av"]]},
+  { id:"cap1", nom:"CAP 1re année", onglet:"CAP 1", c:"var(--D)", classes:"EPC1, OOL1", modules:[
+    ["A1","Le système de santé","ok"],["A2","Le sommeil, un rythme biologique","ok"],["A3","L'activité physique","ok"],
+    ["A4","Les addictions","ok"],["A5","La sexualité et la contraception","ok"],
+    ["A6","Prévenir les infections sexuellement transmissibles","ok"],["A7","L'alimentation adaptée à son activité","en"],
+    ["B1","Les ressources en eau","av"],["B2","Les risques majeurs","av"],["B3","Les ressources en énergie","av"],
+    ["B4","Le bruit au quotidien","av"],["C1","Les différents contrats de travail","av"]]},
+  { id:"cap2", nom:"CAP 2e année", onglet:"CAP 2", c:"#7048e8", classes:"EPC2, OOL2", modules:[
+    ["C2","Les enjeux de la santé et de la sécurité au travail","ok"],["C3","La démarche de prévention","ok"],
+    ["C4","La démarche de prévention appliquée à un risque du métier","ok"],
+    ["C5","Les risques liés à l'activité physique du métier","ok"],["C6","Les organismes et acteurs de la prévention","en"],
+    ["C7","Le suivi médical des salariés et la vaccination","av"],["D1","L'assurance","av"],["D2","Le budget","av"],["D3","Les achats","av"]]}
+];
+
+const METHODES = [
+  ["Formuler une problématique","Une question, pas une phrase"],
+  ["Analyser une situation","Qui ? Quoi ? Où ? Quand ? Comment ? Pourquoi ?"],
+  ["Le schéma du PAD","Le processus d'apparition du dommage"],
+  ["Comprendre les consignes","Relever, expliquer, proposer, argumenter"],
+  ["Lire un document","Graphique, tableau, texte"],
+  ["Rédiger une réponse","Faire des phrases complètes"]
+];
+
+const ICO = {
+  retour:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
+  suite:'<svg class="fin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+  fiche:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>',
+  video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg>',
+  revision:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>',
+  quiz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>',
+  crayon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>'
+};
+
+const app = document.getElementById("app");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function accueil(){
+  const decalages = ["0px","64px","128px","192px","256px"];
+  const tiroirs = NIVEAUX.map((n,i) => {
+    const vus = n.modules.filter(m => m[2] !== "av").length;
+    return `<a class="intercalaire" href="#/${n.id}" style="--c:${n.c};--decal:min(${decalages[i]}, calc(100% - 110px))">
+      <span class="onglet noir">${n.onglet}</span>
+      <b>${n.nom}</b><small>${n.classes}</small>
+      <span class="avance"><span class="barre"><i style="width:${Math.round(vus/n.modules.length*100)}%"></i></span>${vus} modules sur ${n.modules.length}</span>
+    </a>`;
+  }).join("");
+  return `<div class="cadre">
+    <header class="haut"><p class="signature">M. Besnier, lycée Saint-Paul Bourdon Blanc</p>
+      <h1 class="titre-page noir">Mon cours de PSE</h1>
+      <p class="chapeau">Les corrections, les fiches de révision et les quiz de chaque module, au fur et à mesure des séances.</p></header>
+    <nav class="classeur" aria-label="Choisir sa classe">${tiroirs}
+      <a class="intercalaire" href="#/methode" style="--c:var(--encre);--decal:0px">
+        <span class="onglet noir">Méthode</span>
+        <b>Fiches méthode</b><small>Pour toutes les classes, bac pro et CAP</small>
+      </a></nav>
+    <p class="pied">Il te manque une correction ? Elle arrive après la séance.</p>
+  </div>`;
+}
+
+function niveau(n){
+  const vus = n.modules.filter(m => m[2] !== "av");
+  const lettres = [...new Set(vus.map(m => m[0][0]))].sort();
+  const avenir = n.modules.filter(m => m[2] === "av").map(m => m[0]);
+  const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("");
+  const blocs = lettres.map(L => {
+    const mods = vus.filter(m => m[0][0] === L);
+    if (!mods.length) return "";
+    return `<section class="theme" id="t-${L}" style="--t:var(--${L})"><h2>${THEMES[L]}</h2>
+      ${mods.map(([code, titre, e]) => `<a class="ligne" href="#/${n.id}/${code}">
+        <span class="code noir">${code}</span>
+        <span class="nom">${esc(titre)}${e==="en" ? "<em>En cours en ce moment</em>" : ""}</span>${ICO.suite}</a>`).join("")}
+    </section>`;
+  }).join("");
+  return `<div class="cadre"><header class="haut">
+      <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
+      <h1 class="titre-page noir">${n.nom}</h1></header></div>
+    <div class="onglets"><div class="cadre">${onglets}</div></div>
+    <div class="cadre"><div class="feuille">${blocs}
+      ${avenir.length ? `<div class="avenir">Pas encore étudiés : <b>${avenir.join(", ")}</b></div>` : ""}
+    </div></div>`;
+}
+
+function doc(ico, titre, detail){
+  return `<a class="doc" href="#" data-demo><span class="ico">${ICO[ico]}</span>
+    <span><b>${titre}</b><small>${detail}</small></span>${ICO.suite}</a>`;
+}
+
+function module(n, code){
+  const m = n.modules.find(x => x[0] === code);
+  if (!m) return niveau(n);
+  const L = code[0];
+  const activites = [["Situation",1],["Activité 1",1],["Activité 2",1],["Activité 3",1],["Activité 4",0],["Activité 5",0],["Proposer des solutions",0]];
+  const corr = activites.map(([a, pret], i) => pret
+    ? `<a class="doc" href="#" data-demo><span class="etape noir">${a==="Situation"?"S":a.startsWith("Proposer")?"P":i}</span><span><b>${a}</b><small>Correction en PDF</small></span>${ICO.suite}</a>`
+    : `<div class="doc pas-encore"><span class="etape noir">${a==="Situation"?"S":a.startsWith("Proposer")?"P":i}</span><span><b>${a}</b><small>Après la séance</small></span></div>`).join("");
+  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre">
+      <a class="retour" href="#/${n.id}">${ICO.retour}${n.nom}</a>
+      <p>Module ${code}, ${THEMES[L].toLowerCase()}</p><h1 class="noir">${esc(m[1])}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
+    <div class="cadre" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <div class="probleme"><span>La problématique</span><strong>Problématique du module ${code}, reprise de la fiche élève</strong></div>
+      <section class="partie"><h2>Les corrections</h2><p>À recopier dans ton cours, activité par activité.</p>
+        <div class="boite">${corr}</div></section>
+      <section class="partie"><h2>Réviser</h2><div class="boite">
+        ${doc("revision","Fiche de révision","L'essentiel du module sur une page")}
+        ${doc("quiz","Quiz","10 questions, corrigé tout de suite")}</div></section>
+      <section class="partie"><h2>Le cours</h2><div class="boite">
+        ${doc("fiche","Fiche élève","Si tu as perdu ton cours")}
+        ${doc("video","Les vidéos vues en classe","Activités 1 et 3")}</div></section>
+      <div class="consigne">${ICO.crayon}<span>Les corrections se recopient dans ton cours. Ne les imprime pas.</span></div>
+    </div>`;
+}
+
+function methode(){
+  return `<div class="cadre"><header class="haut">
+      <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
+      <h1 class="titre-page noir">Fiches méthode</h1>
+      <p class="chapeau">À ranger à la fin de ton porte-vues, après les thématiques.</p></header>
+    <div class="boite" style="--t:var(--encre);--tp:var(--fond);margin:26px 0 48px">
+      ${METHODES.map(([t,d]) => doc("fiche", t, d)).join("")}
+    </div></div>`;
+}
+
+function router(){
+  const [, id, code] = location.hash.replace(/^#/, "").split("/");
+  const n = NIVEAUX.find(x => x.id === id);
+  if (id === "methode") { app.innerHTML = methode(); window.scrollTo(0,0); return; }
+  app.innerHTML = !n ? accueil() : code ? module(n, code) : niveau(n);
+  window.scrollTo(0, 0);
+}
+
+document.addEventListener("click", e => {
+  const ancre = e.target.closest("[data-ancre]");
+  if (ancre) { e.preventDefault(); document.getElementById(ancre.dataset.ancre)?.scrollIntoView({behavior:"smooth"}); return; }
+  if (e.target.closest("[data-demo]")) {
+    e.preventDefault();
+    const b = document.getElementById("bulle");
+    b.classList.add("vue"); clearTimeout(b._t); b._t = setTimeout(() => b.classList.remove("vue"), 1800);
+  }
+});
+window.addEventListener("hashchange", router);
+router();
+</script>
+</body>
+</html>
