@@ -131,10 +131,10 @@
 <script src="donnees/contenu.js"></script>
 <script>
 const THEMES = {
-  A:"Ma santé",
-  B:"Mon environnement",
-  C:"Ma prévention au travail",
-  D:"Consommer malin"
+  A:"L'individu responsable de son capital santé",
+  B:"L'individu responsable dans son environnement",
+  C:"L'individu acteur de prévention dans son milieu professionnel",
+  D:"L'individu consommateur averti"
 };
 
 /* état : ok = étudié, en = en cours, av = pas encore étudié */
@@ -236,7 +236,7 @@ function niveau(n){
   const blocs = lettres.map(L => {
     const mods = vus.filter(m => m[0][0] === L);
     if (!mods.length) return "";
-    return `<section class="theme" id="t-${L}" style="--t:var(--${L})"><h2>${THEMES[L]}</h2>
+    return `<section class="theme" id="t-${L}" style="--t:var(--${L})"><h2>Thématique ${L} : ${THEMES[L]}</h2>
       ${mods.map(([code, titre, e]) => `<a class="ligne" href="#/${n.id}/${code}">
         <span class="code noir">${code}</span>
         <span class="nom">${esc(titre)}</span>${ICO.suite}</a>`).join("")}
@@ -264,7 +264,7 @@ function module(n, code){
   const enCours = (EN_COURS[n.id] || []).some(x => x[1] === code);
   const entete = `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
       <a class="retour" href="#/${n.id}">${ICO.retour}${n.nom}</a>
-      <p>Module ${code}, ${THEMES[L].toLowerCase()}</p><h1 class="noir">${esc(m[1])}</h1>
+      <p>Module ${code} · Thématique ${L}</p><h1 class="noir">${esc(m[1])}</h1>
       <span class="geant noir" aria-hidden="true">${code}</span></div></header>`;
   if (!c) return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)">
       <p class="vide-module">Les documents de ce module arrivent bientôt.</p>${maintenant(n)}</div>`;
