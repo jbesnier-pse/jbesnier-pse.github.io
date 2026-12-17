@@ -285,6 +285,12 @@ window.CONTENU = {
      "titre": "Le bruit du quotidien est-il dangereux pour la santé ?",
      "url": "https://www.lemonde.fr/comprendre-en-3-minutes/article/2023/08/11/le-bruit-du-quotidien-est-il-dangereux-pour-la-sante-comprendre-en-trois-minutes_6185091_6176282.html",
      "detail": "Le Monde, « Comprendre en 3 minutes ». Après la vidéo, relève un effet…"
+    },
+    {
+     "type": "video",
+     "titre": "Article : Martin Garrix et ses acouphènes",
+     "url": "https://www.guettapen.com/2025/02/13/martin-garrix-sexprime-a-son-tour-sur-ses-problemes-dacouphenes/",
+     "detail": "Situation"
     }
    ],
    "essentiel": [
