@@ -291,7 +291,7 @@ function module(n, code){
         ${enCours && corr ? `<p class="note">Les corrections des activités suivantes arrivent après chaque séance.</p>` : ""}</section>
       <div class="consigne">${ICO.crayon}<span>Les corrections se recopient dans ton cours. Ne les imprime pas.</span></div>
       <section class="partie"><h2>Le cours</h2><div class="boite">
-        ${c.eleve ? doc("fiche", "Fiche élève", "Si tu as perdu ton cours ou si tu étais absent", c.eleve) : ""}${medias}</div></section>
+        ${(c.eleves || []).map(x => doc("fiche", esc(x.titre), esc(x.detail), x.url)).join("")}${c.eleve ? doc("fiche", "Fiche élève", "Si tu as perdu ton cours ou si tu étais absent", c.eleve) : ""}${medias}</div></section>
     </div>
     <div>
       ${essentiel ? `<section class="partie"><h2>L'essentiel</h2><div class="boite">${essentiel}</div></section>` : ""}

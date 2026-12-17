@@ -406,7 +406,22 @@ window.CONTENU = {
    "exercice": {}
   },
   "C6": {
-   "corrections": [
+   "medias": [],
+   "essentiel": [
+    {
+     "titre": "Fiche de révision C6 (AGORA, CIEL, ACCUEIL)",
+     "url": "fichiers/premiere/C6/C6 - Fiche de révision C6 (AGORA, CIEL, ACCUEIL).pdf",
+     "detail": "Ambiances lumineuses"
+    },
+    {
+     "titre": "Fiche de révision C6 (M2C, LT)",
+     "url": "fichiers/premiere/C6/C6 - Fiche de révision C6 (M2C, LT).pdf",
+     "detail": "Risques mécaniques"
+    }
+   ],
+   "quiz": [],
+   "exercice": {},
+   "eleves": [
     {
      "titre": "Document élève 1PAGORA",
      "url": "fichiers/premiere/C6/C6 - Document élève 1PAGORA.pdf",
@@ -432,22 +447,7 @@ window.CONTENU = {
      "url": "fichiers/premiere/C6/C6 - Document élève 1PMA.pdf",
      "detail": "Version pour la classe 1PMA (avec QR code)"
     }
-   ],
-   "medias": [],
-   "essentiel": [
-    {
-     "titre": "Fiche de révision C6 (AGORA, CIEL, ACCUEIL)",
-     "url": "fichiers/premiere/C6/C6 - Fiche de révision C6 (AGORA, CIEL, ACCUEIL).pdf",
-     "detail": "Ambiances lumineuses"
-    },
-    {
-     "titre": "Fiche de révision C6 (M2C, LT)",
-     "url": "fichiers/premiere/C6/C6 - Fiche de révision C6 (M2C, LT).pdf",
-     "detail": "Risques mécaniques"
-    }
-   ],
-   "quiz": [],
-   "exercice": {}
+   ]
   }
  },
  "terminale": {
