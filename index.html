@@ -250,8 +250,9 @@ function niveau(n){
   return `<div class="cadre"><header class="haut">
       <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
       <h1 class="titre-page noir">${n.nom}</h1></header></div>
+    ${maintenant(n)}
     <div class="onglets"><div class="cadre">${onglets}</div></div>
-    <div class="cadre">${maintenant(n)}<div class="feuille">${blocs}${blocMethode}
+    <div class="cadre"><div class="feuille">${blocs}${blocMethode}
       ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
     </div></div>`;
 }
