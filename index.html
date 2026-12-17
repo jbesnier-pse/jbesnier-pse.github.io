@@ -114,15 +114,10 @@
   .maintenant .mod b{color:var(--t);margin-right:6px}
   .maintenant .boite a:hover .mod{text-decoration:underline;text-underline-offset:3px}
 
-  /* Fond propre à chaque niveau */
-  body{transition:background-color .3s}
-  body[data-niveau]{background-attachment:fixed}
-  body[data-niveau="seconde"]{background-color:#e9f0fd;background-image:radial-gradient(#2f6feb2e 1.6px,transparent 1.6px);background-size:22px 22px}
-  body[data-niveau="premiere"]{background-color:#e6f5ec;background-image:repeating-linear-gradient(45deg,#12a15024 0 2px,transparent 2px 18px)}
-  body[data-niveau="terminale"]{background-color:#fcebee;background-image:linear-gradient(#e8384f1f 1.5px,transparent 1.5px),linear-gradient(90deg,#e8384f1f 1.5px,transparent 1.5px);background-size:26px 26px}
-  body[data-niveau="cap1"]{background-color:#fdf4dc;background-image:radial-gradient(circle at 50% 50%,#e6a10033 0 3px,transparent 3.5px);background-size:30px 30px}
-  body[data-niveau="cap2"]{background-color:#efeafd;background-image:repeating-linear-gradient(-45deg,#7048e826 0 2px,transparent 2px 16px)}
-  body[data-niveau] .onglets{background:transparent}
+  /* Fond commun */
+  body{background:#eef1f6 url("fond.jpg") center/cover fixed}
+  body::before{content:"";position:fixed;inset:0;background:rgba(238,241,246,.62);z-index:-1}
+  .onglets{background:transparent}
   @media (max-width:560px){
     body{font-size:16px}
     .titre-page{font-size:36px}
@@ -151,30 +146,30 @@ const THEMES = {
 const NIVEAUX = [
   { id:"seconde", nom:"Seconde bac pro", onglet:"2de", c:"var(--C)", classes:"2PCIEL A, 2PCIEL B, 2PM2C", modules:[
     ["A1","Le système de santé","ok"],["A2","Rythmes biologiques et sommeil","ok"],["A3","L'activité physique","ok"],
-    ["A4","Les addictions","ok"],["A5","Sexualité et contraception","ok"],["B1","L'alimentation écoresponsable","av"],
-    ["B2","Les risques majeurs","av"],["C1","Les enjeux de la santé et de la sécurité au travail","av"],
-    ["C2","Les notions de base en prévention des risques professionnels","av"]]},
+    ["A4","Les addictions","ok"],["A5","Sexualité et contraception","ok"],["B1","L'alimentation écoresponsable","ok"],
+    ["B2","Les risques majeurs","ok"],["C1","Les enjeux de la santé et de la sécurité au travail","ok"],
+    ["C2","Les notions de base en prévention des risques professionnels","ok"]]},
   { id:"premiere", nom:"Première bac pro", onglet:"1re", c:"var(--B)", classes:"1PAGORA1, 1PAGORA2, 1PCIEL A, 1PCIEL B, 1PLT, 1PMA, 1PM2C", modules:[
     ["A6","Les infections sexuellement transmissibles","ok"],["A7","Les pratiques alimentaires","ok"],
     ["A8","Le stress au quotidien","ok"],["B3","Le bruit au quotidien","ok"],["B4","L'eau et le développement durable","ok"],
-    ["C3","Les acteurs de prévention","av"],["C4","L'assistance et le secours en milieu professionnel","av"],
-    ["C5","L'analyse des risques professionnels","av"],["C6","L'analyse d'un risque spécifique au secteur professionnel","av"]]},
+    ["C3","Les acteurs de prévention","ok"],["C4","L'assistance et le secours en milieu professionnel","ok"],
+    ["C5","L'analyse des risques professionnels","ok"],["C6","L'analyse d'un risque spécifique au secteur professionnel","ok"]]},
   { id:"terminale", nom:"Terminale bac pro", onglet:"Tle", c:"var(--A)", classes:"TPCIEL A, TPCIEL B, TPM2C", modules:[
     ["A9","La sécurité alimentaire","ok"],["B5","Les ressources en énergie et le développement durable","ok"],
     ["C7","Le suivi de la santé au travail","ok"],["C8","La déclaration et la réparation des AT et des MP","ok"],
-    ["C9","Les risques psychosociaux","av"],["C12","L'égalité de traitement au travail","ok"],
-    ["C10","Les risques liés à l'activité physique","av"],["C11","L'analyse d'une situation de travail","av"]]},
+    ["C9","Les risques psychosociaux","ok"],["C10","Les risques liés à l'activité physique","ok"],["C11","L'analyse d'une situation de travail","ok"],
+    ["C12","L'égalité de traitement au travail","ok"]]},
   { id:"cap1", nom:"CAP 1re année", onglet:"CAP 1", c:"var(--D)", classes:"EPC1, OOL1", modules:[
     ["A1","Le système de santé","ok"],["A2","Le sommeil, un rythme biologique","ok"],["A3","L'activité physique","ok"],
     ["A4","Les addictions","ok"],["A5","La sexualité et la contraception","ok"],
     ["A6","Prévenir les infections sexuellement transmissibles","ok"],["A7","L'alimentation adaptée à son activité","ok"],
-    ["B1","Les ressources en eau","av"],["B2","Les risques majeurs","av"],["B3","Les ressources en énergie","av"],
-    ["B4","Le bruit au quotidien","av"],["C1","Les différents contrats de travail","av"]]},
+    ["B1","Les ressources en eau","ok"],["B2","Les risques majeurs","ok"],["B3","Les ressources en énergie","ok"],
+    ["B4","Le bruit au quotidien","ok"],["C1","Les différents contrats de travail","ok"]]},
   { id:"cap2", nom:"CAP 2e année", onglet:"CAP 2", c:"#7048e8", classes:"EPC2, OOL2", modules:[
     ["C2","Les enjeux de la santé et de la sécurité au travail","ok"],["C3","La démarche de prévention","ok"],
     ["C4","La démarche de prévention appliquée à un risque du métier","ok"],
     ["C5","Les risques liés à l'activité physique du métier","ok"],["C6","Les organismes et acteurs de la prévention","ok"],
-    ["C7","Le suivi médical des salariés et la vaccination","ok"],["D1","L'assurance","ok"],["D2","Le budget","av"],["D3","Les achats","av"]]}
+    ["C7","Le suivi médical des salariés et la vaccination","ok"],["D1","L'assurance","ok"],["D2","Le budget","ok"],["D3","Les achats","ok"]]}
 ];
 
 /* Module en cours, classe par classe (à mettre à jour au fil de l'année) */
@@ -238,7 +233,7 @@ function niveau(n){
   const avenir = n.modules.filter(m => m[2] === "av").map(m => m[0]);
   const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("")
     + `<a class="noir methode" href="#/${n.id}" data-ancre="t-M" style="--t:var(--encre)">Méthode</a>`;
-  const meth = (window.CONTENU || {}).methode || [];
+  const meth = ((window.CONTENU || {}).methode || []).filter(x => +x.code.slice(1) <= (((window.CONTENU || {}).methode_max || {})[n.id] || 9));
   const blocMethode = `<section class="theme" id="t-M" style="--t:var(--encre)"><h2>Fiches méthode</h2>
       ${meth.length ? meth.map(x => `<a class="ligne" href="${encodeURI(x.url)}" target="_blank" rel="noopener">
         <span class="code noir">${x.code}</span><span class="nom">${esc(x.titre)}</span>${ICO.suite}</a>`).join("")
