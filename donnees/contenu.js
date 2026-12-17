@@ -2,7 +2,7 @@
 window.CONTENU = {
  "seconde": {
   "A1": {
-   "eleve": null,
+   "eleve": "fichiers/seconde/A1/1 - Fiche élève - A1.pdf",
    "corrections": [
     {
      "titre": "Situation",
@@ -67,7 +67,7 @@ window.CONTENU = {
    }
   },
   "A2": {
-   "eleve": "fichiers/seconde/A2/1 - Document élève non complété - A2.pdf",
+   "eleve": "fichiers/seconde/A2/1 - Fiche élève - A2.pdf",
    "corrections": [
     {
      "titre": "Situation",
@@ -144,7 +144,7 @@ window.CONTENU = {
    }
   },
   "A3": {
-   "eleve": null,
+   "eleve": "fichiers/seconde/A3/1 - Fiche élève - A3.pdf",
    "corrections": [
     {
      "titre": "Situation",
@@ -223,7 +223,7 @@ window.CONTENU = {
    }
   },
   "A4": {
-   "eleve": null,
+   "eleve": "fichiers/seconde/A4/1 - Fiche élève - A4.pdf",
    "corrections": [
     {
      "titre": "Situation",
@@ -287,7 +287,7 @@ window.CONTENU = {
    }
   },
   "A5": {
-   "eleve": null,
+   "eleve": "fichiers/seconde/A5/1 - Fiche élève - A5.pdf",
    "corrections": [
     {
      "titre": "Situation",
