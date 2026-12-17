@@ -103,7 +103,32 @@ window.CONTENU = {
      "detail": "Ton cours"
     }
    ],
-   "medias": [],
+   "medias": [
+    {
+     "type": "video",
+     "titre": "Vidéo : la syphilis",
+     "url": "https://www.youtube.com/watch?v=-2Cdm1TP4Dg",
+     "detail": "Activité 1"
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : l'hépatite B",
+     "url": "https://www.youtube.com/watch?v=BUIfbz3SPeA",
+     "detail": "Activité 1"
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : la chlamydia",
+     "url": "https://www.youtube.com/watch?v=zxMM87pxWHU",
+     "detail": "Activité 1"
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : le gonocoque",
+     "url": "https://www.youtube.com/watch?v=jOgF3XfSqz4",
+     "detail": "Activité 1"
+    }
+   ],
    "essentiel": [
     {
      "titre": "Fiche de révision A6",
@@ -1555,6 +1580,30 @@ window.CONTENU = {
      "titre": "Le préservatif masculin",
      "url": "https://www.youtube.com/watch?v=MGmubia2MD0&themeRefresh=1",
      "detail": "Vidéo de l’activité 2 : comment utiliser un préservatif masculin."
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : la syphilis",
+     "url": "https://www.youtube.com/watch?v=-2Cdm1TP4Dg",
+     "detail": "Activité 1"
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : l'hépatite B",
+     "url": "https://www.youtube.com/watch?v=BUIfbz3SPeA",
+     "detail": "Activité 1"
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : la chlamydia",
+     "url": "https://www.youtube.com/watch?v=zxMM87pxWHU",
+     "detail": "Activité 1"
+    },
+    {
+     "type": "video",
+     "titre": "Vidéo : le gonocoque",
+     "url": "https://www.youtube.com/watch?v=jOgF3XfSqz4",
+     "detail": "Activité 1"
     }
    ],
    "essentiel": [
