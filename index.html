@@ -113,6 +113,16 @@
   .maintenant .mod{flex:1;font-size:15px;color:var(--texte)}
   .maintenant .mod b{color:var(--t);margin-right:6px}
   .maintenant .boite a:hover .mod{text-decoration:underline;text-underline-offset:3px}
+
+  /* Fond propre à chaque niveau */
+  body{transition:background-color .3s}
+  body[data-niveau]{background-attachment:fixed}
+  body[data-niveau="seconde"]{background-color:#e9f0fd;background-image:radial-gradient(#2f6feb2e 1.6px,transparent 1.6px);background-size:22px 22px}
+  body[data-niveau="premiere"]{background-color:#e6f5ec;background-image:repeating-linear-gradient(45deg,#12a15024 0 2px,transparent 2px 18px)}
+  body[data-niveau="terminale"]{background-color:#fcebee;background-image:linear-gradient(#e8384f1f 1.5px,transparent 1.5px),linear-gradient(90deg,#e8384f1f 1.5px,transparent 1.5px);background-size:26px 26px}
+  body[data-niveau="cap1"]{background-color:#fdf4dc;background-image:radial-gradient(circle at 50% 50%,#e6a10033 0 3px,transparent 3.5px);background-size:30px 30px}
+  body[data-niveau="cap2"]{background-color:#efeafd;background-image:repeating-linear-gradient(-45deg,#7048e826 0 2px,transparent 2px 16px)}
+  body[data-niveau] .onglets{background:transparent}
   @media (max-width:560px){
     body{font-size:16px}
     .titre-page{font-size:36px}
@@ -310,6 +320,7 @@ function methode(){
 function router(){
   const [, id, code] = location.hash.replace(/^#/, "").split("/");
   const n = NIVEAUX.find(x => x.id === id);
+  if (n) document.body.dataset.niveau = n.id; else delete document.body.dataset.niveau;
   if (id === "methode") { app.innerHTML = methode(); window.scrollTo(0,0); return; }
   app.innerHTML = !n ? accueil() : code ? module(n, code) : niveau(n);
   window.scrollTo(0, 0);
