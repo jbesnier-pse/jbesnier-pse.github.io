@@ -244,7 +244,7 @@ function niveau(n){
 }
 
 function doc(ico, titre, detail, url){
-  return `<a class="doc" href="${url || "#"}" ${url ? 'target="_blank" rel="noopener"' : "data-demo"}><span class="ico">${ICO[ico]}</span>
+  return `<a class="doc" href="${url ? encodeURI(url) : "#"}" ${url ? 'target="_blank" rel="noopener"' : "data-demo"}><span class="ico">${ICO[ico]}</span>
     <span><b>${titre}</b><small>${detail}</small></span>${ICO.suite}</a>`;
 }
 
@@ -261,7 +261,7 @@ function module(n, code){
   if (!c) return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)">
       <p class="vide-module">Les documents de ce module arrivent bientôt.</p>${maintenant(n)}</div>`;
 
-  const corr = c.corrections.map((a, i) => `<a class="doc" href="${a.url}" target="_blank" rel="noopener">
+  const corr = c.corrections.map((a, i) => `<a class="doc" href="${encodeURI(a.url)}" target="_blank" rel="noopener">
       <span class="etape noir">${a.titre === "Situation" ? "S" : a.titre.startsWith("Proposer") ? "P" : (a.titre.match(/\d+/) || [i])[0]}</span>
       <span><b>${esc(a.titre)}</b><small>${esc(a.detail)}</small></span>${ICO.suite}</a>`).join("");
   const medias = c.medias.map(x => doc(x.type === "photo" ? "photo" : "video", esc(x.titre), esc(x.detail), x.url)).join("");
@@ -295,7 +295,7 @@ function methode(){
       <h1 class="titre-page noir">Fiches méthode</h1>
       <p class="chapeau">À ranger à la fin de ton porte-vues, après les thématiques.</p></header>
     <div class="boite" style="--t:var(--encre);--tp:var(--fond);margin:26px 0 48px">
-      ${liste.map(x => doc("fiche", esc(x.titre), esc(x.detail), x.url)).join("")}
+      ${liste.length ? liste.map(x => doc("fiche", esc(x.titre), esc(x.detail), x.url)).join("") : `<div class="doc pas-encore"><span><b>Les fiches méthode arrivent bientôt</b><small>Elles seront ici avant les vacances</small></span></div>`}
     </div></div>`;
 }
 
