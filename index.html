@@ -128,10 +128,25 @@
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<style>
+.lecteur{position:fixed;inset:0;z-index:50;background:#111;display:none;flex-direction:column}
+.lecteur.vue{display:flex}
+.lecteur header{display:flex;gap:.75rem;align-items:center;justify-content:space-between;padding:.6rem .9rem;background:#fff;color:#111;font:600 15px system-ui,sans-serif}
+.lecteur header a{color:#111;font-weight:400;font-size:13px}
+.lecteur button{font:600 14px system-ui,sans-serif;padding:.4rem .8rem;border:0;border-radius:6px;background:#111;color:#fff;cursor:pointer}
+.lecteur .pages{flex:1;overflow:auto;padding:.75rem;display:flex;flex-direction:column;align-items:center;gap:.75rem}
+.lecteur canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.lecteur .attente{color:#fff;font:15px system-ui,sans-serif;margin:2rem}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 </head>
 <body>
 <div id="app"></div>
 <div class="bulle" id="bulle" role="status">Maquette : le document sera relié ici</div>
+<div class="lecteur" id="lecteur" role="dialog" aria-label="Document">
+  <header><span id="lecteur-titre">Document</span><span><a id="lecteur-lien" href="#" target="_blank" rel="noopener">Ouvrir à part</a> <button id="lecteur-fermer" type="button">Fermer</button></span></header>
+  <div class="pages" id="lecteur-pages"><p class="attente">Chargement…</p></div>
+</div>
 
 <script src="donnees/contenu.js"></script>
 <script>
@@ -321,7 +336,51 @@ function router(){
   window.scrollTo(0, 0);
 }
 
+let rendu = 0;
+function ouvrirPdf(url, titre) {
+  const boite = document.getElementById("lecteur"), zone = document.getElementById("lecteur-pages");
+  const jeton = ++rendu;
+  document.getElementById("lecteur-titre").textContent = titre;
+  document.getElementById("lecteur-lien").href = url;
+  zone.innerHTML = '<p class="attente">Chargement…</p>';
+  boite.classList.add("vue");
+  document.body.style.overflow = "hidden";
+  if (!window.pdfjsLib) { zone.innerHTML = '<p class="attente">Lecteur indisponible. Utilise « Ouvrir à part ».</p>'; return; }
+  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  pdfjsLib.getDocument(url).promise.then(async pdf => {
+    zone.innerHTML = "";
+    const largeur = Math.min(zone.clientWidth - 24, 900);
+    for (let n = 1; n <= pdf.numPages; n++) {
+      if (jeton !== rendu) return;
+      const page = await pdf.getPage(n);
+      const base = page.getViewport({scale: 1});
+      const echelle = largeur / base.width * Math.min(window.devicePixelRatio || 1, 2);
+      const vue = page.getViewport({scale: echelle});
+      const canvas = document.createElement("canvas");
+      canvas.width = vue.width; canvas.height = vue.height;
+      canvas.style.width = largeur + "px";
+      zone.appendChild(canvas);
+      await page.render({canvasContext: canvas.getContext("2d"), viewport: vue}).promise;
+    }
+  }).catch(() => {
+    if (jeton === rendu) zone.innerHTML = '<p class="attente">Ce document ne s\'affiche pas ici. Utilise « Ouvrir à part ».</p>';
+  });
+}
+function fermerPdf() {
+  rendu++;
+  document.getElementById("lecteur").classList.remove("vue");
+  document.getElementById("lecteur-pages").innerHTML = "";
+  document.body.style.overflow = "";
+}
+document.getElementById("lecteur-fermer").addEventListener("click", fermerPdf);
+
 document.addEventListener("click", e => {
+  const pdf = e.target.closest("a[href]");
+  if (pdf && /\.pdf(\?|#|$)/i.test(pdf.getAttribute("href")) && !e.ctrlKey && !e.metaKey) {
+    e.preventDefault();
+    ouvrirPdf(pdf.href, pdf.textContent.trim().replace(/\s+/g, " ").slice(0, 80) || "Document");
+    return;
+  }
   const ancre = e.target.closest("[data-ancre]");
   if (ancre) { e.preventDefault(); document.getElementById(ancre.dataset.ancre)?.scrollIntoView({behavior:"smooth"}); return; }
   if (e.target.closest("[data-demo]")) {
