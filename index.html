@@ -138,7 +138,6 @@
 .lecteur canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
 .lecteur .attente{color:#fff;font:15px system-ui,sans-serif;margin:2rem}
 </style>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 </head>
 <body>
 <div id="app"></div>
@@ -336,8 +335,37 @@ function router(){
   window.scrollTo(0, 0);
 }
 
+const pdfJsUrl = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+const pdfJsWorkerUrl = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+const lecteurPdfAndroid = /Android/i.test(navigator.userAgent || "");
+let chargementPdfJs;
+
+function chargerPdfJs() {
+  if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+  if (!chargementPdfJs) {
+    chargementPdfJs = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = pdfJsUrl;
+      script.async = true;
+      script.onload = () => {
+        if (window.pdfjsLib) resolve(window.pdfjsLib);
+        else {
+          chargementPdfJs = null;
+          reject(new Error("PDF.js n'est pas disponible après son chargement."));
+        }
+      };
+      script.onerror = () => {
+        chargementPdfJs = null;
+        reject(new Error("Le chargement de PDF.js a échoué."));
+      };
+      document.head.appendChild(script);
+    });
+  }
+  return chargementPdfJs;
+}
+
 let rendu = 0;
-function ouvrirPdf(url, titre) {
+async function ouvrirPdf(url, titre) {
   const boite = document.getElementById("lecteur"), zone = document.getElementById("lecteur-pages");
   const jeton = ++rendu;
   document.getElementById("lecteur-titre").textContent = titre;
@@ -345,9 +373,12 @@ function ouvrirPdf(url, titre) {
   zone.innerHTML = '<p class="attente">Chargement…</p>';
   boite.classList.add("vue");
   document.body.style.overflow = "hidden";
-  if (!window.pdfjsLib) { zone.innerHTML = '<p class="attente">Lecteur indisponible. Utilise « Ouvrir à part ».</p>'; return; }
-  pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-  pdfjsLib.getDocument(url).promise.then(async pdf => {
+  try {
+    const pdfjsLib = await chargerPdfJs();
+    if (jeton !== rendu) return;
+    pdfjsLib.GlobalWorkerOptions.workerSrc = pdfJsWorkerUrl;
+    const pdf = await pdfjsLib.getDocument(url).promise;
+    if (jeton !== rendu) return;
     zone.innerHTML = "";
     const largeur = Math.min(zone.clientWidth - 24, 900);
     for (let n = 1; n <= pdf.numPages; n++) {
@@ -362,9 +393,10 @@ function ouvrirPdf(url, titre) {
       zone.appendChild(canvas);
       await page.render({canvasContext: canvas.getContext("2d"), viewport: vue}).promise;
     }
-  }).catch(() => {
+  } catch (error) {
+    console.error("Impossible de charger ou d'afficher le PDF avec PDF.js.", error);
     if (jeton === rendu) zone.innerHTML = '<p class="attente">Ce document ne s\'affiche pas ici. Utilise « Ouvrir à part ».</p>';
-  });
+  }
 }
 function fermerPdf() {
   rendu++;
@@ -376,7 +408,8 @@ document.getElementById("lecteur-fermer").addEventListener("click", fermerPdf);
 
 document.addEventListener("click", e => {
   const pdf = e.target.closest("a[href]");
-  if (pdf && /\.pdf(\?|#|$)/i.test(pdf.getAttribute("href")) && !e.ctrlKey && !e.metaKey) {
+  if (lecteurPdfAndroid && pdf && pdf.closest("#app") && /\.pdf(\?|#|$)/i.test(pdf.getAttribute("href"))
+      && e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
     e.preventDefault();
     ouvrirPdf(pdf.href, pdf.textContent.trim().replace(/\s+/g, " ").slice(0, 80) || "Document");
     return;
