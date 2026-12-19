@@ -142,10 +142,30 @@
 html,body{max-width:100%;overflow-x:hidden}
 #app{min-width:0}
 .navigation-laterale{display:none}
+.navigation-mobile{display:flex;gap:8px;max-width:760px;margin:0 auto;padding:10px 20px 0}
+.navigation-mobile a{display:flex;flex:1;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid var(--trait);border-radius:10px;background:rgba(255,255,255,.86);color:var(--texte);font-size:14px;font-weight:700;text-align:center}
+.navigation-mobile a[aria-current="page"]{background:var(--encre);border-color:var(--encre);color:#fff}
+.manuels-grille{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin:24px auto 48px}
+.carte-manuel{display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid var(--trait);border-radius:16px;background:rgba(255,255,255,.94);box-shadow:0 2px 12px rgba(27,31,59,.07);transition:transform .18s ease,box-shadow .18s ease}
+.carte-manuel-couverture{position:relative;display:grid;place-items:center;height:250px;padding:12px;background:linear-gradient(145deg,#fff,var(--D-p));border-bottom:1px solid var(--trait)}
+.carte-manuel-couverture img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain}
+.carte-manuel-contenu{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:8px;padding:18px}
+.carte-manuel-public{margin:0;color:var(--doux);font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.carte-manuel-titre{margin:0;color:var(--texte);font-size:17px;line-height:1.35}
+.manuel-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:auto;padding:9px 14px;border-radius:9px;background:var(--encre);color:#fff;font-size:14px;font-weight:700;text-align:center}
+.manuel-action:hover{background:#303657}
+.manuels-page .haut>.retour{display:inline-flex}
+.pied-compatibilite{grid-column:2;max-width:1480px;width:100%;margin:10px auto 24px;padding:0 clamp(20px,3vw,42px);color:var(--doux);font-size:12px;text-align:right}
+body[data-fond-niveau]{background-image:var(--fond-niveau-mobile);background-position:center top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}
+body[data-fond-niveau]::before{background:rgba(238,241,246,.82)}
 @media (min-width:1024px){
   body{display:grid;grid-template-columns:minmax(220px,250px) minmax(0,1fr);align-items:start}
   .navigation-laterale{position:sticky;top:0;display:flex;flex-direction:column;gap:18px;height:100vh;min-height:100vh;overflow-y:auto;padding:22px 14px;background:rgba(255,255,255,.94);border-right:1px solid var(--trait)}
   #app{grid-column:2}
+  .haut>.retour,.entete-module .retour{display:none}
+  .manuels-page .haut>.retour{display:inline-flex}
+  .navigation-mobile{display:none}
+  body[data-fond-niveau]{background-image:var(--fond-niveau-desktop);background-attachment:fixed}
   .cadre{max-width:1280px;padding-right:clamp(20px,3vw,42px);padding-left:clamp(20px,3vw,42px)}
   .cadre.large{max-width:1480px}
   .maintenant{max-width:1400px;margin-right:auto;margin-left:auto;padding-right:clamp(20px,3vw,42px);padding-left:clamp(20px,3vw,42px)}
@@ -159,24 +179,42 @@ html,body{max-width:100%;overflow-x:hidden}
   .nav-modules{display:grid;gap:2px;margin-top:-12px;padding-left:9px;border-left:1px solid var(--trait)}
   .nav-modules a{min-height:38px;padding:6px 8px;font-size:13px}
   .nav-modules .nav-indicateur{width:8px;height:8px}
+  .manuels-grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1200px){
+  .manuels-grille{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (min-width:720px) and (max-width:1023px){
   .classeur{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}
   .intercalaire{margin-top:38px}
   .colonnes{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+  .manuels-grille{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:719px){
   .cadre{padding-right:16px;padding-left:16px}
+  .navigation-mobile{padding-right:16px;padding-left:16px}
+  .manuels-grille{gap:14px;margin-top:18px}
+  .carte-manuel-couverture{height:230px}
+  .carte-manuel-contenu{padding:16px}
+  .carte-manuel-titre{font-size:16px}
+  .manuel-action{padding:8px 11px;font-size:13px}
   .doc{min-height:64px;padding:14px}
   .doc .ico,.etape{width:44px;height:44px}
   .ligne{min-height:52px;gap:12px}
   .exo summary{min-height:44px;padding:10px 15px}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .carte-manuel:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(27,31,59,.13)}
+}
+@media (max-width:1023px){
+  .pied-compatibilite{grid-column:auto;padding:0 16px;text-align:center}
 }
 </style>
 </head>
 <body>
 <aside id="navigation-laterale" class="navigation-laterale" aria-label="Navigation principale"></aside>
 <main id="app"></main>
+<footer class="pied-compatibilite">Tests sur appareils réels à renseigner.</footer>
 <div class="bulle" id="bulle" role="status">Maquette : le document sera relié ici</div>
 <div class="lecteur" id="lecteur" role="dialog" aria-label="Document">
   <header><span id="lecteur-titre">Document</span><span><a id="lecteur-lien" href="#" target="_blank" rel="noopener">Ouvrir à part</a> <button id="lecteur-fermer" type="button">Fermer</button></span></header>
@@ -231,6 +269,59 @@ const EN_COURS = {
   cap2:[["EPC2","D1"],["OOL2","C6"]]
 };
 
+const MANUELS = {
+  bacPro:{
+    titre:"Mon cahier de prévention santé environnement (PSE) 2de, 1re, Tle Bac Pro 2025",
+    url:"https://www.editions-delagrave.fr/livre/9782206114026-mon-cahier-de-prevention-sante-environnement-pse-2de-1re-tle-bac-pro-2025",
+    couverture:"images/manuels/delagrave-bac-pro-2025.png"
+  },
+  cap1:{
+    titre:"Mon cahier de prévention santé environnement (PSE) CAP 2026",
+    url:"https://www.editions-delagrave.fr/livre/9782206117805-mon-cahier-de-prevention-sante-environnement-pse-cap-2026-pochette-eleve",
+    couverture:"images/manuels/delagrave-cap-2026.png"
+  },
+  cap2:{
+    titre:"Acteurs de prévention — PSE CAP (Nathan)",
+    url:"https://www.nathan.fr/catalogue/prevention-sante-environnement-pse-cap-coll-acteurs-de-prevention-livre-licence-numerique-9782095035143",
+    couverture:"images/manuels/nathan-cap2-acteurs-prevention.png"
+  }
+};
+// Renseigner les chemins d'images WebP/AVIF; les chaînes vides conservent le fond.jpg actuel.
+const FONDS_NIVEAUX = {
+  seconde:{mobile:"", desktop:""},
+  premiere:{mobile:"", desktop:""},
+  terminale:{mobile:"", desktop:""},
+  cap1:{mobile:"", desktop:""},
+  cap2:{mobile:"", desktop:""}
+};
+// Ne déclarer une plateforme vérifiée qu’après un essai sur un appareil réel.
+const PLATEFORMES_TESTEES_REELLES = {iOS:false, Android:false, Windows:false, macOS:false};
+
+function appliquerFondNiveau(n){
+  const fonds = n ? FONDS_NIVEAUX[n.id] : null;
+  const mobile = fonds?.mobile || fonds?.desktop;
+  const desktop = fonds?.desktop || fonds?.mobile;
+  if (!mobile) {
+    delete document.body.dataset.fondNiveau;
+    document.body.style.removeProperty("--fond-niveau-mobile");
+    document.body.style.removeProperty("--fond-niveau-desktop");
+    return;
+  }
+  document.body.style.setProperty("--fond-niveau-mobile", `url(${JSON.stringify(mobile)})`);
+  document.body.style.setProperty("--fond-niveau-desktop", `url(${JSON.stringify(desktop)})`);
+  document.body.dataset.fondNiveau = n.id;
+}
+
+function afficherPlateformesTestees(){
+  const plateformes = Object.entries(PLATEFORMES_TESTEES_REELLES)
+    .filter(([, verifiee]) => verifiee)
+    .map(([nom]) => nom);
+  const pied = document.querySelector(".pied-compatibilite");
+  pied.textContent = plateformes.length
+    ? `Plateformes vérifiées sur appareil réel : ${plateformes.join(" · ")}`
+    : "Tests sur appareils réels à renseigner.";
+}
+
 const ICO = {
   retour:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
   suite:'<svg class="fin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
@@ -278,6 +369,38 @@ function maintenant(n){
   return `<section class="maintenant"><h2>En ce moment en classe</h2><div class="boite">${lignes}</div></section>`;
 }
 
+function navigationPrincipaleMobile(id){
+  return `<nav class="navigation-mobile" aria-label="Navigation principale">
+    <a href="#/" ${!id ? 'aria-current="page"' : ""}>Accueil</a>
+    <a href="#/manuels" ${id === "manuels" ? 'aria-current="page"' : ""}>Mon manuel</a>
+  </nav>`;
+}
+
+function manuels(){
+  const cartes = [
+    ["cap1","CAP 1re année"],
+    ["cap2","CAP 2e année"],
+    ["bacPro","Seconde · Première · Terminale bac pro"]
+  ].map(([cle, publicVise]) => {
+    const manuel = MANUELS[cle];
+    return `<article class="carte-manuel">
+      <div class="carte-manuel-couverture"><img src="${esc(manuel.couverture)}" alt="Couverture du manuel : ${esc(manuel.titre)}" loading="lazy" decoding="async"></div>
+      <div class="carte-manuel-contenu"><p class="carte-manuel-public">${publicVise}</p>
+        <h2 class="carte-manuel-titre">${esc(manuel.titre)}</h2>
+        <a class="manuel-action" href="${esc(manuel.url)}" target="_blank" rel="noopener noreferrer">Consulter le manuel</a>
+      </div>
+    </article>`;
+  }).join("");
+  return `<section class="manuels-page"><div class="cadre large">
+    <header class="haut">
+      <a class="retour" href="#/">${ICO.retour}Accueil</a>
+      <h1 class="titre-page noir">Mon manuel</h1>
+      <p class="chapeau">Les manuels utilisés en CAP et en baccalauréat professionnel.</p>
+    </header>
+    <div class="manuels-grille">${cartes}</div>
+  </div></section>`;
+}
+
 function niveau(n){
   const vus = n.modules.filter(m => m[2] !== "av");
   const lettres = [...new Set(vus.map(m => m[0][0]))].sort();
@@ -321,7 +444,9 @@ function rendreNavigationLaterale(n, code, id){
       <span class="nav-indicateur"></span><span>${moduleCode} · ${esc(titre)}</span></a>`).join("")}</div>` : "";
   navigationLaterale.innerHTML = `<a class="nav-marque" href="#/"><span class="nav-sigle">PSE</span><span>Ressources<br>pédagogiques</span></a>
     <p class="nav-section">Niveaux</p><div>${niveaux}</div>${modules}
-    <p class="nav-section">Outils</p><a href="#/methode" ${id === "methode" ? 'aria-current="page"' : ""} style="--nav-c:var(--encre)">
+    <p class="nav-section">Outils</p><a href="#/manuels" ${id === "manuels" ? 'aria-current="page"' : ""} style="--nav-c:var(--encre)">
+      <span class="nav-indicateur"></span><span>Mon manuel</span></a>
+    <a href="#/methode" ${id === "methode" ? 'aria-current="page"' : ""} style="--nav-c:var(--encre)">
       <span class="nav-indicateur"></span><span>Fiches méthode</span></a>`;
 }
 
@@ -379,9 +504,12 @@ function router(){
   const [, id, code] = location.hash.replace(/^#/, "").split("/");
   const n = NIVEAUX.find(x => x.id === id);
   if (n) document.body.dataset.niveau = n.id; else delete document.body.dataset.niveau;
+  appliquerFondNiveau(n);
   rendreNavigationLaterale(n, code, id);
-  if (id === "methode") { app.innerHTML = methode(); window.scrollTo(0,0); return; }
-  app.innerHTML = !n ? accueil() : code ? module(n, code) : niveau(n);
+  const page = id === "methode" ? methode()
+    : id === "manuels" ? manuels()
+    : !n ? accueil() : code ? module(n, code) : niveau(n);
+  app.innerHTML = `${navigationPrincipaleMobile(id)}${page}`;
   window.scrollTo(0, 0);
 }
 
@@ -473,6 +601,7 @@ document.addEventListener("click", e => {
   }
 });
 window.addEventListener("hashchange", router);
+afficherPlateformesTestees();
 router();
 </script>
 </body>
