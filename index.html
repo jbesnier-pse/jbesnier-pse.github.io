@@ -157,7 +157,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .manuels-page .haut>.retour{display:inline-flex}
 .pied-compatibilite{grid-column:2;max-width:1480px;width:100%;margin:10px auto 24px;padding:0 clamp(20px,3vw,42px);color:var(--doux);font-size:12px;text-align:right}
 body[data-fond-niveau]{background-image:var(--fond-niveau-mobile);background-position:center top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}
-body[data-fond-niveau]::before{background:rgba(238,241,246,.82)}
+body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
 @media (min-width:1024px){
   body{display:grid;grid-template-columns:minmax(220px,250px) minmax(0,1fr);align-items:start}
   .navigation-laterale{position:sticky;top:0;display:flex;flex-direction:column;gap:18px;height:100vh;min-height:100vh;overflow-y:auto;padding:22px 14px;background:rgba(255,255,255,.94);border-right:1px solid var(--trait)}
@@ -286,13 +286,13 @@ const MANUELS = {
     couverture:"images/manuels/nathan-cap2-acteurs-prevention.png"
   }
 };
-// Renseigner les chemins d'images WebP/AVIF; les chaînes vides conservent le fond.jpg actuel.
+// Les chaînes vides conservent le fond actuel; une seule image de niveau est chargée à la fois.
 const FONDS_NIVEAUX = {
-  seconde:{mobile:"", desktop:""},
-  premiere:{mobile:"", desktop:""},
-  terminale:{mobile:"", desktop:""},
-  cap1:{mobile:"", desktop:""},
-  cap2:{mobile:"", desktop:""}
+  seconde:{mobile:"backgrounds/fond-seconde.png", desktop:"backgrounds/fond-seconde.png"},
+  premiere:{mobile:"backgrounds/fond-premiere.png", desktop:"backgrounds/fond-premiere.png"},
+  terminale:{mobile:"backgrounds/fond-terminale.png", desktop:"backgrounds/fond-terminale.png"},
+  cap1:{mobile:"backgrounds/fond-cap1.png", desktop:"backgrounds/fond-cap1.png"},
+  cap2:{mobile:"backgrounds/fond-cap2.png", desktop:"backgrounds/fond-cap2.png"}
 };
 // Ne déclarer une plateforme vérifiée qu’après un essai sur un appareil réel.
 const PLATEFORMES_TESTEES_REELLES = {iOS:false, Android:false, Windows:false, macOS:false};
