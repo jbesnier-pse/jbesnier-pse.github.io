@@ -138,9 +138,45 @@
 .lecteur canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
 .lecteur .attente{color:#fff;font:15px system-ui,sans-serif;margin:2rem}
 </style>
+<style>
+html,body{max-width:100%;overflow-x:hidden}
+#app{min-width:0}
+.navigation-laterale{display:none}
+@media (min-width:1024px){
+  body{display:grid;grid-template-columns:minmax(220px,250px) minmax(0,1fr);align-items:start}
+  .navigation-laterale{position:sticky;top:0;display:flex;flex-direction:column;gap:18px;height:100vh;min-height:100vh;overflow-y:auto;padding:22px 14px;background:rgba(255,255,255,.94);border-right:1px solid var(--trait)}
+  #app{grid-column:2}
+  .cadre{max-width:1280px;padding-right:clamp(20px,3vw,42px);padding-left:clamp(20px,3vw,42px)}
+  .cadre.large{max-width:1480px}
+  .maintenant{max-width:1400px;margin-right:auto;margin-left:auto;padding-right:clamp(20px,3vw,42px);padding-left:clamp(20px,3vw,42px)}
+  .navigation-laterale a{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;border-radius:9px;color:var(--texte);font-size:14px;line-height:1.25}
+  .navigation-laterale a:hover,.navigation-laterale a[aria-current="page"]{background:var(--fond);color:var(--encre)}
+  .navigation-laterale a[aria-current="page"]{font-weight:700}
+  .navigation-laterale .nav-marque{min-height:58px;padding:7px 10px;font-size:17px;font-weight:800;color:var(--encre)}
+  .nav-sigle{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:12px;background:var(--encre);color:#fff;font-size:15px}
+  .nav-section{margin:2px 10px 0;color:var(--doux);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .nav-indicateur{width:10px;height:10px;flex:none;border-radius:50%;background:var(--nav-c,var(--encre))}
+  .nav-modules{display:grid;gap:2px;margin-top:-12px;padding-left:9px;border-left:1px solid var(--trait)}
+  .nav-modules a{min-height:38px;padding:6px 8px;font-size:13px}
+  .nav-modules .nav-indicateur{width:8px;height:8px}
+}
+@media (min-width:720px) and (max-width:1023px){
+  .classeur{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}
+  .intercalaire{margin-top:38px}
+  .colonnes{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+}
+@media (max-width:719px){
+  .cadre{padding-right:16px;padding-left:16px}
+  .doc{min-height:64px;padding:14px}
+  .doc .ico,.etape{width:44px;height:44px}
+  .ligne{min-height:52px;gap:12px}
+  .exo summary{min-height:44px;padding:10px 15px}
+}
+</style>
 </head>
 <body>
-<div id="app"></div>
+<aside id="navigation-laterale" class="navigation-laterale" aria-label="Navigation principale"></aside>
+<main id="app"></main>
 <div class="bulle" id="bulle" role="status">Maquette : le document sera relié ici</div>
 <div class="lecteur" id="lecteur" role="dialog" aria-label="Document">
   <header><span id="lecteur-titre">Document</span><span><a id="lecteur-lien" href="#" target="_blank" rel="noopener">Ouvrir à part</a> <button id="lecteur-fermer" type="button">Fermer</button></span></header>
@@ -207,6 +243,7 @@ const ICO = {
 };
 
 const app = document.getElementById("app");
+const navigationLaterale = document.getElementById("navigation-laterale");
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 function accueil(){
@@ -276,6 +313,18 @@ function doc(ico, titre, detail, url){
     <span><b>${titre}</b><small>${detail}</small></span>${ICO.suite}</a>`;
 }
 
+function rendreNavigationLaterale(n, code, id){
+  const niveaux = NIVEAUX.map(niveau => `<a href="#/${niveau.id}" ${n === niveau && !code ? 'aria-current="page"' : ""} style="--nav-c:${niveau.c}">
+    <span class="nav-indicateur"></span><span>${esc(niveau.nom)}</span></a>`).join("");
+  const modules = n ? `<p class="nav-section">Modules · ${esc(n.nom)}</p><div class="nav-modules">${n.modules.map(([moduleCode, titre]) =>
+    `<a href="#/${n.id}/${moduleCode}" ${code === moduleCode ? 'aria-current="page"' : ""} style="--nav-c:var(--${moduleCode[0]})">
+      <span class="nav-indicateur"></span><span>${moduleCode} · ${esc(titre)}</span></a>`).join("")}</div>` : "";
+  navigationLaterale.innerHTML = `<a class="nav-marque" href="#/"><span class="nav-sigle">PSE</span><span>Ressources<br>pédagogiques</span></a>
+    <p class="nav-section">Niveaux</p><div>${niveaux}</div>${modules}
+    <p class="nav-section">Outils</p><a href="#/methode" ${id === "methode" ? 'aria-current="page"' : ""} style="--nav-c:var(--encre)">
+      <span class="nav-indicateur"></span><span>Fiches méthode</span></a>`;
+}
+
 function module(n, code){
   const m = n.modules.find(x => x[0] === code);
   if (!m) return niveau(n);
@@ -330,6 +379,7 @@ function router(){
   const [, id, code] = location.hash.replace(/^#/, "").split("/");
   const n = NIVEAUX.find(x => x.id === id);
   if (n) document.body.dataset.niveau = n.id; else delete document.body.dataset.niveau;
+  rendreNavigationLaterale(n, code, id);
   if (id === "methode") { app.innerHTML = methode(); window.scrollTo(0,0); return; }
   app.innerHTML = !n ? accueil() : code ? module(n, code) : niveau(n);
   window.scrollTo(0, 0);
