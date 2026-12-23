@@ -2171,22 +2171,21 @@ SUMMARY:🖨️ 1PCIEL B · B4 act. 1-2 + début act. 3 (vidéo)
 LOCATION:A08
 DESCRIPTION:Séance précédente : Fin B3 / B4 situation + act. 1 (vidéo
  \, q. 3 p. 65)\nCette séance : B4 act. 1-2 + début act. 3 (vidéo)\nS
- éance suivante : C3 situation (15 min) / éval B3/B4\n🖨️ À imprim
- er pour la séance suivante :\nC3 : 17 normales + 5 Arial 14\néval B3/B
- 4 : 17 normales + 5 Arial 14
+ éance suivante : C3 situation (15 min)\n🖨️ À imprimer pour la sé
+ ance suivante :\nC3 : 17 normales + 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-af7933d29c5d0fbb9cae1f92b2fbba23@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270104T125500
 DTEND;TZID=Europe/Paris:20270104T135000
-SUMMARY:🖨️ 1PCIEL B · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PCIEL B · C3 situation (15 min)
 LOCATION:A08
 DESCRIPTION:Séance précédente : B4 act. 1-2 + début act. 3 (vidéo)\n
- Prévu : C3 situation (15 min) / éval B3/B4\nSéance suivante : C3 tabl
+ Prévu : C3 situation (15 min)\nSéance suivante : Éval B3/B4 / C3 tabl
  eau en binôme + bilan (début C4 si le temps)\n🖨️ À imprimer (cet
- te séance) :\nC3 : 17 normales + 5 Arial 14\néval B3/B4 : 17 normales 
- + 5 Arial 14\n🖨️ À imprimer pour la séance suivante :\nC4 : 17 no
+ te séance) :\nC3 : 17 normales + 5 Arial 14\n🖨️ À imprimer pour l
+ a séance suivante :\nC4 : 17 normales + 5 Arial 14\nÉval B3/B4 : 17 no
  rmales + 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
@@ -2194,13 +2193,13 @@ UID:suivipse-68c5f57c160e7b01788ab090fce57ff2@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270111T125500
 DTEND;TZID=Europe/Paris:20270111T135000
-SUMMARY:🖨️ 1PCIEL B · C3 tableau en binôme + bilan (début C4 si l
- e temps)
+SUMMARY:🖨️ 1PCIEL B · Éval B3/B4 / C3 tableau en binôme + bilan (
+ début C4 si le temps)
 LOCATION:A08
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
+DESCRIPTION:Séance précédente : C3 situation (15 min)\nPrévu : Éval 
+ B3/B4 / C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
  uivante : C4 (séance 1)\n🖨️ À imprimer (cette séance) :\nC4 : 17
-  normales + 5 Arial 14
+  normales + 5 Arial 14\nÉval B3/B4 : 17 normales + 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-c00762a527dec90dc1f9474111c0da7c@pse
@@ -2209,8 +2208,9 @@ DTSTART;TZID=Europe/Paris:20270118T125500
 DTEND;TZID=Europe/Paris:20270118T135000
 SUMMARY:1PCIEL B · C4 (séance 1)
 LOCATION:A08
-DESCRIPTION:Séance précédente : C3 tableau en binôme + bilan (début 
- C4 si le temps)\nPrévu : C4 (séance 1)\nSéance suivante : C4
+DESCRIPTION:Séance précédente : Éval B3/B4 / C3 tableau en binôme + 
+ bilan (début C4 si le temps)\nPrévu : C4 (séance 1)\nSéance suivante
+  : C4
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-3c052e8b53a2ccf606d3a1af75860d2f@pse
