@@ -1,0 +1,183 @@
+/* Confort de lecture : réglages choisis par l'élève */
+@font-face{font-family:"Atkinson";src:url(polices/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Atkinson";src:url(polices/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:"OpenDys";src:url(polices/opendyslexic-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"OpenDys";src:url(polices/opendyslexic-latin-700-normal.woff2) format("woff2");font-weight:700 900;font-display:swap}
+
+/* taille : zoom sur la page, tous les textes grandissent */
+html[data-taille="1"] #app,html[data-taille="1"] #navigation-laterale{zoom:1.15}
+html[data-taille="2"] #app,html[data-taille="2"] #navigation-laterale{zoom:1.3}
+
+html[data-espace] #app *,html[data-espace] #navigation-laterale *{line-height:1.8!important;letter-spacing:.05em!important;word-spacing:.16em!important}
+html[data-espace] .geant{line-height:1!important}
+
+html[data-police="atkinson"] body,html[data-police="atkinson"] #app,html[data-police="atkinson"] #app *,html[data-police="atkinson"] #navigation-laterale *,html[data-police="atkinson"] .confort *{font-family:"Atkinson",Arial,sans-serif!important}
+html[data-police="dys"] body,html[data-police="dys"] #app,html[data-police="dys"] #app *,html[data-police="dys"] #navigation-laterale *,html[data-police="dys"] .confort *{font-family:"OpenDys",Arial,sans-serif!important}
+
+html[data-creme]{--papier:#fbf3dc;--fond:#f3ead0;--texte:#1f2233;--encre:#14172b;--doux:#4a4f66;--trait:#ddd1ac;
+  --A:#b81f37;--B:#0b6b31;--C:#1d4fb8;--D:#855d00;--A-p:#f8e2d8;--B-p:#e4edd2;--C-p:#e3e8e6;--D-p:#f6e8bd}
+
+/* panneau */
+.confort{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 54px);z-index:40;
+  width:min(320px,calc(100vw - 24px));max-height:70vh;overflow:auto;padding:14px;border-radius:14px;background:var(--papier);color:var(--encre);
+  border:1px solid var(--trait);box-shadow:0 12px 34px rgba(0,0,0,.4);font:16px/1.4 Arial,Helvetica,sans-serif}
+.confort[hidden]{display:none}
+.confort h2{margin:0 0 8px;font-size:18px}
+.confort p{margin:12px 0 6px;font-weight:700;font-size:14px}
+.confort .rang{display:flex;gap:6px;flex-wrap:wrap}
+.confort button{flex:1;min-height:44px;padding:6px 8px;border:2px solid var(--trait);border-radius:10px;background:var(--papier);color:var(--encre);font:inherit;cursor:pointer}
+.confort button[aria-pressed="true"]{border-color:var(--C);background:var(--C-p);font-weight:700}
+.confort .colonne{flex-direction:column}
+.confort .zero{width:100%;margin-top:12px}
+
+.regle{position:fixed;left:0;right:0;top:40vh;height:58px;transform:translateY(-50%);z-index:60;pointer-events:none;display:none;
+  border-top:2px solid #2f6feb;border-bottom:2px solid #2f6feb;box-shadow:0 0 0 100vmax rgba(0,0,0,.38)}
+html[data-regle] .regle{display:block}
+
+.ecouter{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin:0 8px 0 0;padding:0;border:2px solid var(--C);
+  border-radius:50%;background:var(--papier);color:var(--C);font-size:16px;cursor:pointer;vertical-align:middle;flex:none}
+.ecouter[aria-pressed="true"]{background:var(--C);color:var(--papier)}
+.lecteur .page-ecoute{align-self:center}
+.lecteur button.page-ecoute{background:#fff;color:#111}
+
+/* fond uni et textes foncés dès qu'une aide est active */
+html[data-aide] body::before,html[data-aide] body[data-fond-niveau]::before{display:none!important}
+html[data-aide] body{background:var(--fond)!important}
+html[data-aide] #app .partie>p,html[data-aide] #app .consigne{color:var(--texte)!important;text-shadow:none!important}
+
+/* bouton « Aa Lire mieux » */
+.lecture-toggle{width:auto!important;padding:0 16px!important;border-radius:99px!important}
+@media print{.lecture-toggle,.confort,.regle,.ecouter{display:none!important}}
+.confort .dys{width:100%;margin:0;border-color:var(--C);font-weight:700}
+.confort .dys[aria-pressed="true"]{background:var(--C);color:var(--papier)}
+#app{padding-bottom:70px}
+
+/* anciens navigateurs sans zoom (Firefox avant 2024) : on agrandit les textes un par un */
+@supports not (zoom:1){
+  html[data-taille="1"] #app p,html[data-taille="1"] #app li,html[data-taille="1"] #app b,html[data-taille="1"] #app .nom,html[data-taille="1"] #app small,html[data-taille="1"] #app button{font-size:20px!important}
+  html[data-taille="2"] #app p,html[data-taille="2"] #app li,html[data-taille="2"] #app b,html[data-taille="2"] #app .nom,html[data-taille="2"] #app small,html[data-taille="2"] #app button{font-size:23px!important}
+}
+
+/* menu de gauche (grand écran) : il grandit un peu, sans être coupé ni dépasser l'écran */
+@media (min-width:1024px){
+  html[data-taille] #navigation-laterale{zoom:1}
+  html[data-taille] #navigation-laterale a{font-size:16px}
+  html[data-taille] #navigation-laterale .nav-section{font-size:13px}
+  html[data-espace] #navigation-laterale *{line-height:1.5!important;letter-spacing:.03em!important;word-spacing:.1em!important}
+  html[data-creme] #navigation-laterale{background:var(--papier)}
+}
+.confort{max-height:calc(100vh - 90px)}
+
+/* titres : Arial gras plutôt qu'Arial Black */
+html[data-aide]:not([data-police]) .noir{font-family:Arial,Helvetica,sans-serif!important;font-weight:700}
+
+/* fiches de révision en page web */
+.fiche-web{padding-top:20px;max-width:800px}
+.bouton-pdf{display:inline-block;margin:0 0 18px;padding:11px 16px;border:2px solid var(--t);border-radius:12px;background:var(--papier);color:var(--t);font-weight:700}
+.fiche-sec{margin:0 0 18px;padding:18px 20px}
+.fiche-sec h2{margin:0 0 12px;font-size:20px;line-height:1.3;color:var(--t)}
+.fiche-sec p{margin:0 0 10px}
+.fiche-sec ul{margin:0;padding-left:20px}
+.fiche-sec li{margin:0 0 10px}
+.fiche-sec li::marker{color:var(--t)}
+.fiche-sec dl{margin:0 0 14px}
+.fiche-sec dl div{margin:0 0 8px;padding:10px 14px;border-left:4px solid var(--t);border-radius:0 10px 10px 0;background:var(--tp)}
+.fiche-sec dt{color:var(--encre)}
+.fiche-sec dd{margin:2px 0 0}
+.defile{overflow-x:auto;margin:0 0 14px}
+.fiche-sec table{border-collapse:collapse;width:100%}
+.fiche-sec td{border:1px solid var(--trait);padding:8px 10px;vertical-align:top;min-width:60px}
+
+/* corrigés en page web : code couleur des feuilles de correction */
+:root{--vert:#1a6b2e;--rouge:#b30000}
+.corrige-sec .v{color:var(--vert)}
+.corrige-sec .r{color:var(--rouge)}
+.corrige-sec h2{margin:-18px -20px 14px;padding:12px 20px;border-bottom:2px solid var(--encre);color:var(--encre);font-size:18px}
+.corrige-sec h2.manuel{background:#7a3e00;border-bottom-color:#7a3e00;color:#fff}
+.corrige-sec{overflow:hidden}
+.corrige-sec p+ul,.corrige-sec ul+p{margin-top:10px}
+.corrige-sec dl div{background:none;border:1px solid var(--trait);border-left:4px solid var(--encre)}
+.corrige-sec th{border:1px solid var(--trait);padding:8px 10px;text-align:left;vertical-align:top;color:var(--encre)}
+.corrige-sec img{display:block;max-width:100%;height:auto;margin:0 auto 14px;background:#fff;border-radius:8px}
+.signature-corrige{font-size:15px;color:var(--texte)}
+.pas-imprimer{display:none}
+@media print{.corrige-web{display:none!important}.pas-imprimer{display:block;padding:40px;font-size:20px}}
+
+/* tableaux larges : sur téléphone, une carte par ligne */
+@media (max-width:640px){
+  .empile,.empile tbody,.empile tr,.empile td{display:block;width:auto}
+  .empile tr:first-child{display:none}
+  .empile tr{margin:0 0 12px;border:1px solid var(--trait);border-left:4px solid var(--encre);border-radius:0 10px 10px 0;padding:8px 12px}
+  .fiche-sec .empile td{border:0;padding:3px 0}
+  .empile td+td::before{content:attr(data-t) " : ";color:var(--doux)}
+}
+
+/* quiz : réponses lisibles sur tous les fonds */
+.bj.juste,.ligne-jeu select.juste{color:#0c3d1d}
+.bj.faux,.ligne-jeu select.faux{color:#5c0b18}
+.jeu .retour-jeu .bj.suite{margin-top:4px}
+
+/* outils de révision */
+.raccourcis{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.raccourcis a{padding:11px 16px;border-radius:12px;background:var(--papier);border:2px solid var(--trait);color:var(--encre);font-weight:700}
+.outils-barre{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.outils-barre input,.outils-barre select{font:inherit;font-size:17px;min-height:48px;padding:8px 14px;border:2px solid var(--trait);border-radius:12px;background:var(--papier);color:var(--encre)}
+.outils-barre input{flex:1 1 180px;min-width:0}
+.outils-barre{margin-top:0}
+.outils-barre :focus-visible,.tete-rev input:focus-visible{outline:3px solid var(--C);outline-offset:2px}
+.avance{margin:0 0 14px;font-weight:700;color:var(--encre)}
+.etape-rev{margin:0 0 16px;overflow:hidden}
+.tete-rev{display:flex;align-items:center;gap:12px;padding:16px 18px 6px;color:var(--encre);font-size:18px;cursor:pointer}
+.tete-rev input{width:26px;height:26px;flex:none;margin:0;accent-color:var(--t)}
+.etape-rev.faite .tete-rev b{color:var(--doux)}
+.aide-rev{margin:0;padding:0 18px 8px 56px;font-size:16px}
+.etape-rev summary{cursor:pointer;font-weight:700;color:var(--t);padding:6px 0}
+.bilan-revision{margin:0}
+#hors-ligne{position:fixed;top:0;left:0;right:0;z-index:30;margin:0;padding:8px 16px;background:#fff3c4;color:#4a3800;text-align:center;font-size:15px}
+.sans-reseau{padding-top:40px}
+
+/* panneaux latéraux : glossaire et manuels */
+.panneau{position:fixed;top:0;bottom:0;left:0;z-index:35;width:100%;display:flex;flex-direction:column;padding:16px 16px 0;background:var(--papier);color:var(--texte);border-right:1px solid var(--trait);box-shadow:0 0 40px rgba(0,0,0,.35)}
+.panneau[hidden]{display:none}
+.panneau header{display:flex;align-items:center;justify-content:space-between;margin:0 0 12px}
+.panneau h2{margin:0;font-size:24px;color:var(--encre)}
+.panneau .fermer{font:inherit;font-weight:700;min-height:44px;padding:6px 16px;border:2px solid var(--trait);border-radius:12px;background:var(--papier);color:var(--encre);cursor:pointer}
+.panneau .avance{margin:4px 0 8px;font-size:15px}
+.lettres{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 8px}
+.lettres button{min-width:34px;min-height:36px;padding:4px;border:1px solid var(--trait);border-radius:8px;background:var(--fond);color:var(--encre);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.entrees{flex:1;overflow-y:auto;margin:0 -16px;padding:0 16px 80px;overscroll-behavior:contain}
+.entrees h3{margin:0 -16px;padding:6px 16px;background:var(--fond);color:var(--encre);font-size:17px}
+.entrees article{padding:12px 0;border-bottom:1px solid var(--trait)}
+.entrees h4{margin:0 0 4px;font-size:18px;color:var(--encre)}
+.entrees p{margin:0 0 6px}
+.entrees .ou{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.entrees .ou a{padding:3px 9px;border-radius:99px;background:var(--fond);color:var(--encre);font-size:14px}
+.entrees .ecouter{float:right;margin:0 0 0 10px}
+.ouvrir-panneau{right:auto;left:max(12px,env(safe-area-inset-left))}
+.ouvrir-panneau+.ouvrir-panneau{left:calc(max(12px,env(safe-area-inset-left)) + 106px)}
+@media (max-width:1023px){.ouvrir-panneau,#toggle-lecture{padding-left:12px;padding-right:12px;font-size:14px}}
+.manuel{display:flex;gap:14px;align-items:flex-start}
+.manuel img{width:92px;height:auto;flex:none;border:1px solid var(--trait);border-radius:6px;background:#fff}
+.manuel .manuel-action{margin-top:4px}
+@media (max-width:1023px){.panneau-ouvert{overflow:hidden}.panneau-ouvert .lecture-toggle.ouvrir-panneau{display:none}}
+@media (min-width:1024px){.ouvrir-panneau{display:none}.panneau{left:250px;width:400px}}
+@media print{.panneau{display:none!important}}
+html[data-taille="1"] .panneau .entrees{font-size:20px}
+html[data-taille="2"] .panneau .entrees{font-size:23px}
+html[data-taille] .panneau h4{font-size:1.1em}
+html[data-espace] .panneau .entrees *{line-height:1.8!important;letter-spacing:.05em!important;word-spacing:.16em!important}
+html[data-police="atkinson"] .panneau *{font-family:"Atkinson",Arial,sans-serif!important}
+html[data-police="dys"] .panneau *{font-family:"OpenDys",Arial,sans-serif!important}
+@media (min-width:1300px){.panneau-ouvert #app{padding-left:400px}.panneau-ouvert .colonnes{grid-template-columns:1fr}html[data-taille="1"] .panneau-ouvert #app{padding-left:348px}html[data-taille="2"] .panneau-ouvert #app{padding-left:308px}}
+
+/* fiche élève : liens vers les versions Arial 14 et 16 */
+.fiche-eleve{border-bottom:1px solid var(--trait)}
+.fiche-eleve:last-child{border-bottom:0}
+.fiche-eleve .doc{border-bottom:0}
+.aide-fiche{margin:0;padding:16px 18px 6px;color:var(--encre)}
+.versions{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:-6px 0 0;padding:0 18px 8px 72px;font-size:14px;color:var(--doux)}
+.versions em{flex-basis:100%}
+.versions a{padding:9px 0;color:var(--t);font-weight:700;font-size:16px;text-decoration:underline}
+
+@media (max-width:1023px){.lecture-toggle{transition:transform .2s}
+  body.boutons-caches .lecture-toggle:not(:focus-visible):not([aria-expanded="true"]):not([aria-pressed="true"]){transform:translateY(200%)}}

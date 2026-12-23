@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PSE</title>
+<meta name="description" content="Ressources de Prévention Santé Environnement : corrections, cours, fiches de révision, quiz et fiches méthode pour les classes de bac pro et CAP.">
+<style>
+  :root{
+    --encre:#1b1f3b; --texte:#3a3f58; --doux:#4a4f66; --trait:#dfe3ec; --papier:#ffffff; --fond:#eef1f6;
+    --A:#e8384f; --B:#12a150; --C:#2f6feb; --D:#e6a100;
+    --A-p:#fdecef; --B-p:#e6f6ed; --C-p:#eaf1fe; --D-p:#fdf5df;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:var(--texte);background:var(--fond);font-size:17px;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--C);outline-offset:3px;border-radius:6px}
+  .noir{font-family:"Arial Black",Arial,Helvetica,sans-serif;font-weight:900;letter-spacing:-.02em}
+  .cadre{max-width:760px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Haut de page ---------- */
+  .haut{padding:28px 0 8px}
+  .retour{display:inline-flex;align-items:center;gap:6px;font-size:15px;color:var(--doux);margin-bottom:18px}
+  .retour svg{width:18px;height:18px}
+  .signature{font-size:15px;color:var(--doux);margin:0}
+  .titre-page{margin:4px 0 0;color:var(--encre);font-size:44px;line-height:1.02}
+  .chapeau{margin:12px 0 0;max-width:34em;color:var(--texte)}
+
+  /* ---------- Accueil : les intercalaires ---------- */
+  .classeur{margin:34px 0 40px;display:flex;flex-direction:column}
+  .intercalaire{position:relative;display:block;background:var(--papier);border-radius:0 14px 14px 14px;
+    padding:20px 22px 20px;margin-top:38px;box-shadow:0 1px 0 var(--trait);border-top:6px solid var(--c)}
+  .onglet{position:absolute;top:-38px;left:var(--decal);height:38px;padding:0 18px;border-radius:12px 12px 0 0;
+    background:var(--c);color:#fff;display:flex;align-items:center;font-size:20px}
+  .intercalaire b{display:block;color:var(--encre);font-size:21px}
+  .intercalaire small{display:block;color:var(--doux);font-size:14px;margin-top:2px}
+  .intercalaire .avance{margin-top:14px;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--doux)}
+  .barre{flex:1;height:8px;border-radius:99px;background:var(--fond);overflow:hidden}
+  .barre i{display:block;height:100%;background:var(--c);border-radius:99px}
+  .intercalaire:hover b{text-decoration:underline;text-underline-offset:4px}
+  .pied{color:var(--doux);font-size:14px;padding:10px 0 50px}
+
+  /* ---------- Niveau : onglets de thématiques ---------- */
+  .onglets{position:sticky;top:0;z-index:5;background:var(--fond);padding:14px 0 0;margin-top:22px}
+  .onglets .cadre{display:flex;gap:6px}
+  .onglets a.methode{flex:2;font-size:15px;padding-top:12px}
+  .onglets a{flex:1;text-align:center;padding:10px 0 8px;border-radius:12px 12px 0 0;color:#fff;background:var(--t);font-size:18px}
+  .feuille{background:var(--papier);border-radius:0 0 16px 16px;padding:6px 0 10px;margin-bottom:30px}
+  .theme{padding:22px 22px 6px;scroll-margin-top:70px}
+  .theme+.theme{border-top:1px solid var(--trait)}
+  #t-M{padding-bottom:14px}
+  .theme h2{margin:0 0 8px;font-size:15px;font-weight:700;color:var(--t)}
+  .ligne{display:flex;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid var(--trait)}
+  .ligne:last-child{border-bottom:0}
+  .ligne .code{width:62px;flex:none;font-size:30px;color:var(--t);line-height:1}
+  .ligne .nom{flex:1;color:var(--encre);font-weight:700;font-size:17px;line-height:1.3}
+  .ligne .nom em{display:block;font-style:normal;font-weight:400;font-size:14px;color:var(--doux);margin-top:3px}
+  .ligne svg{width:22px;height:22px;flex:none;color:var(--doux)}
+  .ligne:hover .nom{text-decoration:underline;text-underline-offset:3px}
+  .avenir{padding:16px 22px 18px;color:var(--doux);font-size:15px;border-top:1px solid var(--trait)}
+  .avenir b{color:var(--texte)}
+
+  /* ---------- Module ---------- */
+  .entete-module{background:var(--t);color:#fff;position:relative;overflow:hidden}
+  .entete-module .cadre{position:relative;padding-top:24px;padding-bottom:52px}
+  .entete-module .retour{color:rgba(255,255,255,.85)}
+  .geant{position:absolute;right:-6px;bottom:-34px;font-size:170px;line-height:1;color:rgba(255,255,255,.16);pointer-events:none}
+  .entete-module p{margin:0;font-size:15px;opacity:.9}
+  .entete-module h1{margin:4px 0 0;font-size:34px;line-height:1.08;max-width:15em}
+  .probleme-inutilise{margin:-18px auto 0;position:relative;background:var(--papier);border-radius:16px;padding:18px 20px;border-left:6px solid var(--t)}
+  .probleme span{display:block;font-size:14px;color:var(--doux)}
+  .probleme strong{display:block;color:var(--encre);font-size:18px;margin-top:2px}
+  .partie{margin-top:30px}
+  .partie h2{margin:0 0 10px;font-size:22px;color:var(--encre)}
+  .partie>p{margin:-4px 0 12px;font-size:15px;color:var(--doux)}
+  .boite{background:var(--papier);border-radius:16px;overflow:hidden}
+  .doc{display:flex;align-items:center;gap:14px;padding:15px 18px;border-bottom:1px solid var(--trait)}
+  .doc:last-child{border-bottom:0}
+  .doc .ico{width:40px;height:40px;flex:none;border-radius:10px;background:var(--tp);color:var(--t);display:grid;place-items:center}
+  .doc .ico svg{width:22px;height:22px}
+  .doc b{display:block;color:var(--encre);font-size:16px}
+  .doc small{display:block;color:var(--doux);font-size:14px}
+  .doc .fin{margin-left:auto;width:22px;height:22px;color:var(--doux);flex:none}
+  .doc:hover b{text-decoration:underline;text-underline-offset:3px}
+  .galerie-dispositifs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:16px;padding:16px}
+  .dispositif-photo{display:flex;min-width:0;flex-direction:column;gap:8px;color:var(--texte)}
+  .dispositif-photo img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border-radius:10px}
+  .dispositif-photo span{text-align:center}
+  .dispositif-photo b{display:block;color:var(--encre);font-size:15px}
+  .dispositif-photo small{display:block;margin-top:4px;color:var(--doux);font-size:13px}
+  .dispositif-photo:hover b{text-decoration:underline;text-underline-offset:3px}
+  .etape{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:16px;background:var(--t);color:#fff}
+  .doc.pas-encore{pointer-events:none}
+  .doc.pas-encore .etape{background:var(--fond);color:var(--doux)}
+  .doc.pas-encore b{color:var(--doux);font-weight:400}
+  .consigne{margin:26px 0 30px;display:flex;gap:12px;align-items:flex-start;background:var(--D-p);border-radius:16px;padding:16px 18px;color:#5b4500;font-size:15px}
+  .consigne svg{width:22px;height:22px;flex:none;margin-top:1px}
+
+  .bulle{position:fixed;left:50%;bottom:20px;transform:translate(-50%,300%);background:var(--encre);color:#fff;padding:11px 18px;border-radius:99px;font-size:15px;transition:transform .25s;z-index:20}
+  .bulle.vue{transform:translate(-50%,0)}
+
+  .cadre.large{max-width:1060px}
+  .colonnes{display:grid;grid-template-columns:1fr;gap:0 28px}
+  @media (min-width:900px){.colonnes{grid-template-columns:1.1fr 1fr}}
+  .note{margin:10px 2px 0;font-size:14px;color:var(--doux)}
+  .vide-module{margin:40px 0;color:var(--doux)}
+  /* ---------- Quiz du site ---------- */
+  .jeu{padding:20px;font-size:17px}
+  .jeu h3{margin:0 0 14px;font-size:20px;color:var(--encre)}
+  .jeu .prog{margin:0 0 6px;font-size:14px;color:var(--doux)}
+  .jeu .choix{display:grid;gap:10px;margin:0 0 14px}
+  .bj{font:inherit;text-align:left;min-height:48px;padding:11px 16px;border-radius:12px;border:2px solid var(--trait);background:var(--papier);color:var(--encre);cursor:pointer}
+  .bj:hover:not(:disabled){border-color:var(--t)}
+  .bj.juste{border-color:#12a150;background:#e6f6ed}
+  .bj.faux{border-color:#e8384f;background:#fdecef}
+  .bj.suite{background:var(--t);border-color:var(--t);color:#fff;font-weight:700}
+  .bj:disabled{cursor:default}
+  .jeu .retour-jeu p{margin:0 0 12px}
+  .carte{display:flex;flex-direction:column;justify-content:center;gap:10px;width:100%;min-height:170px;margin:0 0 14px;padding:20px;border-radius:16px;border:2px solid var(--t);background:var(--tp);font:inherit;color:var(--encre);cursor:pointer;text-align:center}
+  .carte b{font-size:22px}
+  .carte small{color:var(--doux);font-size:15px}
+  .ligne-jeu{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--trait)}
+  .ligne-jeu .txt{flex:1 1 220px;color:var(--encre)}
+  .ligne-jeu .bj{min-height:44px;padding:8px 12px;text-align:center}
+  .ligne-jeu select{font:inherit;min-height:44px;padding:6px 8px;border-radius:10px;border:2px solid var(--trait);max-width:100%}
+  .ligne-jeu select.juste{border-color:#12a150;background:#e6f6ed}
+  .ligne-jeu select.faux{border-color:#e8384f;background:#fdecef}
+  .score-jeu{margin:14px 0 0;font-weight:700;color:var(--encre)}
+  .exo{padding:18px 20px;font-size:16px}
+  .exo h3{margin:0 0 8px;font-size:17px;color:var(--encre)}
+  .exo p{margin:0 0 8px}
+  .exo details{margin-top:12px;border-top:1px solid var(--trait);padding-top:12px}
+  .exo summary{cursor:pointer;font-weight:700;color:var(--t);list-style:none;display:inline-block;padding:8px 14px;border-radius:99px;background:var(--tp)}
+  .exo summary::-webkit-details-marker{display:none}
+  .exo .corrige{margin-top:12px}
+  .fin{width:22px;height:22px;flex:none;color:var(--doux);margin-left:auto}
+  .maintenant{margin:34px 0 48px}
+  .maintenant h2{margin:0 0 10px;font-size:18px;color:var(--encre)}
+  .maintenant .boite a{display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid var(--trait)}
+  .maintenant .boite a:last-child{border-bottom:0}
+  .maintenant .mod{display:grid;gap:3px;flex:1;font-size:15px;color:var(--texte)}
+  .maintenant .mod b{color:var(--t)}
+  .maintenant .classes{font-size:13px;color:var(--doux)}
+  .maintenant .boite a:hover .mod{text-decoration:underline;text-underline-offset:3px}
+
+  /* Fond commun */
+  body{background:#eef1f6 url("fond.jpg") center/cover fixed}
+  body::before{content:"";position:fixed;inset:0;background:rgba(238,241,246,.62);z-index:-1}
+  .onglets{background:transparent}
+  @media (max-width:560px){
+    body{font-size:16px}
+    .titre-page{font-size:36px}
+    .entete-module h1{font-size:27px}
+    .geant{font-size:130px}
+    .ligne .code{width:52px;font-size:25px}
+    .onglet{font-size:17px;padding:0 14px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<style>
+.lecteur{position:fixed;inset:0;z-index:50;background:#111;display:none;flex-direction:column}
+.lecteur.vue{display:flex}
+.lecteur header{display:flex;gap:.75rem;align-items:center;justify-content:space-between;padding:.6rem .9rem;background:#fff;color:#111;font:600 15px system-ui,sans-serif}
+.lecteur header a{color:#111;font-weight:400;font-size:13px}
+.lecteur button{font:600 14px system-ui,sans-serif;padding:.4rem .8rem;border:0;border-radius:6px;background:#111;color:#fff;cursor:pointer}
+.lecteur .pages{flex:1;overflow:auto;padding:.75rem;display:flex;flex-direction:column;align-items:center;gap:.75rem}
+.lecteur canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+.lecteur .attente{color:#fff;font:15px system-ui,sans-serif;margin:2rem}
+</style>
+<style>
+html,body{max-width:100%;overflow-x:hidden}
+#app{min-width:0}
+.navigation-laterale{display:none}
+.manuel-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:auto;padding:9px 14px;border-radius:9px;background:var(--encre);color:#fff;font-size:14px;font-weight:700;text-align:center}
+.manuel-action:hover{background:#303657}
+body[data-fond-niveau]{background-image:var(--fond-niveau-mobile);background-position:center top;background-size:cover;background-repeat:no-repeat;background-attachment:scroll}
+body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
+@media (min-width:1024px){
+  body{display:grid;grid-template-columns:minmax(220px,250px) minmax(0,1fr);align-items:start}
+  .navigation-laterale{position:sticky;top:0;display:flex;flex-direction:column;gap:18px;height:100vh;min-height:100vh;overflow-y:auto;padding:22px 14px;background:rgba(255,255,255,.94);border-right:1px solid var(--trait)}
+  #app{grid-column:2}
+  .haut>.retour,.entete-module .retour{display:none}
+  body[data-fond-niveau]{background-image:var(--fond-niveau-desktop);background-attachment:fixed}
+  .cadre{max-width:1280px;padding-right:clamp(20px,3vw,42px);padding-left:clamp(20px,3vw,42px)}
+  .cadre.large{max-width:1480px}
+  .maintenant{max-width:1400px;margin-right:auto;margin-left:auto;padding-right:clamp(20px,3vw,42px);padding-left:clamp(20px,3vw,42px)}
+  .navigation-laterale a{display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 10px;border-radius:9px;color:var(--texte);font-size:14px;line-height:1.25}
+  .navigation-laterale a:hover,.navigation-laterale a[aria-current="page"]{background:var(--fond);color:var(--encre)}
+  .navigation-laterale a[aria-current="page"]{font-weight:700}
+  .navigation-laterale .nav-marque{min-height:58px;padding:7px 10px;font-size:17px;font-weight:800;color:var(--encre)}
+  .nav-sigle{display:grid;place-items:center;width:40px;height:40px;flex:none;border-radius:12px;background:var(--encre);color:#fff;font-size:15px}
+  .nav-section{margin:2px 10px 0;color:var(--doux);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .nav-indicateur{width:10px;height:10px;flex:none;border-radius:50%;background:var(--nav-c,var(--encre))}
+  .nav-modules{display:grid;gap:2px;margin-top:-12px;padding-left:9px;border-left:1px solid var(--trait)}
+  .nav-modules a{min-height:38px;padding:6px 8px;font-size:13px}
+  .nav-modules .nav-indicateur{width:8px;height:8px}
+}
+@media (min-width:1200px){
+}
+@media (min-width:720px) and (max-width:1023px){
+  .classeur{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 18px}
+  .intercalaire{margin-top:38px}
+  .colonnes{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+}
+@media (max-width:719px){
+  .cadre{padding-right:16px;padding-left:16px}
+  .manuel-action{padding:8px 11px;font-size:13px}
+  .doc{min-height:64px;padding:14px}
+  .doc .ico,.etape{width:44px;height:44px}
+  .ligne{min-height:52px;gap:12px}
+  .exo summary{min-height:44px;padding:10px 15px}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+}
+.lecture-toggle{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:25;
+  width:44px;height:44px;padding:0;border:1px solid var(--trait);border-radius:50%;background:var(--papier);color:var(--encre);
+  box-shadow:0 2px 8px rgba(27,31,59,.12);font:700 15px Arial,Helvetica,sans-serif;cursor:pointer}
+.lecture-toggle[aria-expanded="true"]{border-color:var(--C);box-shadow:0 0 0 2px var(--C)}
+</style>
+<style id="theme-sombre" media="(prefers-color-scheme:dark)">
+  :root{
+    --encre:#f1f3fc;--texte:#d9dced;--doux:#abb2c7;--trait:#3b425a;--papier:#20263a;--fond:#141a2a;
+    --A:#ff7182;--B:#42ce80;--C:#80adff;--D:#ffd15f;
+    --A-p:#46232e;--B-p:#1e3c30;--C-p:#202f4d;--D-p:#43371d;
+  }
+  body{background-color:var(--fond)}
+  body::before,body[data-fond-niveau]::before{background:rgba(10,13,23,.72)}
+  .navigation-laterale{background:var(--papier)}
+  .navigation-laterale{border-right-color:var(--trait)}
+  .onglet-manuel{color:var(--fond)}
+  .onglets a.methode{color:var(--fond)}
+  .intercalaire,.feuille,.boite{box-shadow:0 10px 26px rgba(0,0,0,.32),0 0 0 1px rgba(255,255,255,.08)}
+  .manuel-action,.nav-sigle{color:var(--fond)}
+  .consigne{color:#ffe7a8}
+  .bulle{color:var(--fond)}
+  html[data-aide]{--doux:#c9cfe0!important}
+  html:root{--vert:#7fdc97;--rouge:#ff9d9d}
+</style>
+<link rel="stylesheet" href="confort.css?v=16">
+<style>@media (min-width:1024px){.pied-page{grid-column:2}}@media print{.pied-page{display:none}}</style>
+</head>
+<body>
+<aside id="navigation-laterale" class="navigation-laterale" aria-label="Navigation principale"></aside>
+<main id="app"></main>
+<p class="pied-page" style="text-align:center;font-size:13px;margin:0;padding:8px 16px 96px"><a href="#/confidentialite" style="display:inline-block;padding:10px;color:inherit;text-decoration:underline">Confidentialité</a></p>
+<button class="lecture-toggle ouvrir-panneau" type="button" data-panneau="glossaire">Lexique</button>
+<button class="lecture-toggle ouvrir-panneau" type="button" data-panneau="manuels">Manuel</button>
+<button id="toggle-lecture" class="lecture-toggle" type="button" aria-pressed="false">Aa Lire mieux</button>
+<div class="bulle" id="bulle" role="status">Maquette : le document sera relié ici</div>
+<div class="lecteur" id="lecteur" role="dialog" aria-label="Document">
+  <header><span id="lecteur-titre">Document</span><span><a id="lecteur-lien" href="#" target="_blank" rel="noopener">Ouvrir à part</a> <button id="lecteur-fermer" type="button">Fermer</button></span></header>
+  <div class="pages" id="lecteur-pages"><p class="attente">Chargement…</p></div>
+</div>
+
+<script src="donnees/contenu.js"></script>
+<script src="donnees/fiches.js"></script>
+<script src="donnees/corriges/liste.js"></script>
+<script src="donnees/definitions.js?v=5"></script>
+<script src="outils.js?v=7"></script>
+<script>
+/* une rubrique oubliée dans contenu.js ne doit pas bloquer la page */
+for (const niv of Object.values(window.CONTENU || {})) if (niv && typeof niv === "object" && !Array.isArray(niv))
+  for (const m of Object.values(niv)) for (const k of ["corrections", "medias", "essentiel", "quiz"]) m[k] = m[k] || [];
+
+const THEMES = {
+  A:"L'individu responsable de son capital santé",
+  B:"L'individu responsable dans son environnement",
+  C:"L'individu acteur de prévention dans son milieu professionnel",
+  D:"L'individu consommateur averti"
+};
+
+/* état : ok = étudié, en = en cours, av = pas encore étudié */
+const NIVEAUX = [
+  { id:"seconde", nom:"Seconde bac pro", onglet:"2de", c:"var(--C)", classes:"2PCIEL A, 2PCIEL B, 2PM2C", modules:[
+    ["A1","Le système de santé","ok"],["A2","Rythmes biologiques et sommeil","ok"],["A3","L'activité physique","ok"],
+    ["A4","Les addictions","ok"],["A5","Sexualité et contraception","ok"],["B1","L'alimentation écoresponsable","ok"],
+    ["B2","Les risques majeurs","ok"],["C1","Les enjeux de la santé et de la sécurité au travail","ok"],
+    ["C2","Les notions de base en prévention des risques professionnels","ok"]]},
+  { id:"premiere", nom:"Première bac pro", onglet:"1re", c:"var(--B)", classes:"1PAGORA1, 1PAGORA2, 1PCIEL A, 1PCIEL B, 1PLT, 1PMA, 1PM2C", modules:[
+    ["A6","Les infections sexuellement transmissibles","ok"],["A7","Les pratiques alimentaires","ok"],
+    ["A8","Le stress au quotidien","ok"],["B3","Le bruit au quotidien","ok"],["B4","L'eau et le développement durable","ok"],
+    ["C3","Les acteurs de prévention","ok"],["C4","L'assistance et le secours en milieu professionnel","ok"],
+    ["C5","L'analyse des risques professionnels","ok"],["C6","L'analyse d'un risque spécifique au secteur professionnel","ok"]]},
+  { id:"terminale", nom:"Terminale bac pro", onglet:"Tle", c:"var(--A)", classes:"TPCIEL A, TPCIEL B, TPM2C", modules:[
+    ["A9","La sécurité alimentaire","ok"],["B5","Les ressources en énergie et le développement durable","ok"],
+    ["C7","Le suivi de la santé au travail","ok"],["C8","La déclaration et la réparation des AT et des MP","ok"],
+    ["C9","Les risques psychosociaux","ok"],["C10","Les risques liés à l'activité physique","ok"],
+    ["C11","L'analyse d'une situation de travail","ok"],["C12","L'égalité de traitement au travail","ok"]]},
+  { id:"cap1", nom:"CAP 1re année", onglet:"CAP 1", c:"var(--D)", classes:"EPC1, OOL1", modules:[
+    ["A1","Le système de santé","ok"],["A2","Le sommeil, un rythme biologique","ok"],["A3","L'activité physique","ok"],
+    ["A4","Les addictions","ok"],["A5","La sexualité et la contraception","ok"],
+    ["A6","Prévenir les infections sexuellement transmissibles","ok"],["A7","L'alimentation adaptée à son activité","ok"],
+    ["B1","Les ressources en eau","ok"],["B2","Les risques majeurs","ok"],["B3","Les ressources en énergie","ok"],
+    ["B4","Le bruit au quotidien","ok"],["C1","Les différents contrats de travail","ok"]]},
+  { id:"cap2", nom:"CAP 2e année", onglet:"CAP 2", c:"#7048e8", classes:"EPC2, OOL2", modules:[
+    ["C2","Les enjeux de la santé et de la sécurité au travail","ok"],["C3","La démarche de prévention","ok"],
+    ["C4","La démarche de prévention appliquée à un risque du métier","ok"],
+    ["C5","Les risques liés à l'activité physique du métier","ok"],["C6","Les organismes et acteurs de la prévention","ok"],
+    ["C7","Le suivi médical des salariés et la vaccination","ok"],["D1","L'assurance","ok"],["D2","Le budget","ok"],["D3","Les achats","ok"]]}
+];
+
+/* Module en cours, classe par classe (à mettre à jour au fil de l'année) */
+const EN_COURS = {
+  seconde:[["2PCIEL A","A5"],["2PCIEL B","A5"],["2PM2C","A5"]],
+  premiere:[["1PAGORA1","B3"],["1PAGORA2","B3"],["1PCIEL A","B4"],["1PCIEL B","B4"],["1PLT","B4"],["1PMA","B4"],["1PM2C","B3"]],
+  terminale:[["TPCIEL A","C12"],["TPCIEL B","C7"],["TPM2C","C12"]],
+  cap1:[["EPC1","A5"],["OOL1","A7"]],
+  cap2:[["EPC2","D1"],["OOL2","C6"]]
+};
+
+const MANUELS = {
+  bacPro:{
+    titre:"Mon cahier de prévention santé environnement (PSE) 2de, 1re, Tle Bac Pro 2025",
+    amazon:"https://www.amazon.fr/dp/220611402X",
+    fnac:"https://www.fnac.com/a21237266/Kevin-Basso-Mon-cahier-Prevention-Sante-Environnement-PSE-2de-1re-Tle-Bac-Pro-2025-Pochette-eleve",
+    couverture:"images/manuels/delagrave-bac-pro-2025.webp"
+  },
+  cap1:{
+    titre:"Mon cahier de prévention santé environnement (PSE) CAP 2026",
+    amazon:"https://www.amazon.fr/s?k=9782206117805",
+    fnac:"https://www.fnac.com/a22607604/Jef-Guillaud-Mon-Cahier-de-Prevention-Sante-Environnement-PSE-CAP-2026-Pochette-eleve",
+    couverture:"images/manuels/delagrave-cap-2026.webp"
+  },
+  cap2:{
+    titre:"Acteurs de prévention — PSE CAP (Nathan)",
+    amazon:"https://www.amazon.fr/dp/2095035143",
+    fnac:"https://www.fnac.com/a20759085/Jerome-Boutin-Acteurs-de-prevention-Prevention-Sante-Environnement-CAP-2024-Pochette-eleve-iManuel",
+    couverture:"images/manuels/nathan-cap2-acteurs-prevention.webp"
+  }
+};
+// Les chaînes vides conservent le fond actuel; une seule image de niveau est chargée à la fois.
+const FONDS_NIVEAUX = {
+  seconde:{mobile:"backgrounds/fond-seconde.webp", desktop:"backgrounds/fond-seconde.webp"},
+  premiere:{mobile:"backgrounds/fond-premiere.webp", desktop:"backgrounds/fond-premiere.webp"},
+  terminale:{mobile:"backgrounds/fond-terminale.webp", desktop:"backgrounds/fond-terminale.webp"},
+  cap1:{mobile:"backgrounds/fond-cap1.webp", desktop:"backgrounds/fond-cap1.webp"},
+  cap2:{mobile:"backgrounds/fond-cap2.webp", desktop:"backgrounds/fond-cap2.webp"}
+};
+function appliquerFondNiveau(n){
+  const fonds = n ? FONDS_NIVEAUX[n.id] : null;
+  const mobile = fonds?.mobile || fonds?.desktop;
+  const desktop = fonds?.desktop || fonds?.mobile;
+  if (!mobile) {
+    delete document.body.dataset.fondNiveau;
+    document.body.style.removeProperty("--fond-niveau-mobile");
+    document.body.style.removeProperty("--fond-niveau-desktop");
+    return;
+  }
+  document.body.style.setProperty("--fond-niveau-mobile", `url(${JSON.stringify(mobile)})`);
+  document.body.style.setProperty("--fond-niveau-desktop", `url(${JSON.stringify(desktop)})`);
+  document.body.dataset.fondNiveau = n.id;
+}
+
+const ICO = {
+  retour:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>',
+  suite:'<svg class="fin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',
+  fiche:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>',
+  video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg>',
+  revision:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>',
+  quiz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>',
+  photo:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>',
+  crayon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>'
+};
+
+const app = document.getElementById("app");
+const navigationLaterale = document.getElementById("navigation-laterale");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function accueil(){
+  const decalages = ["0px","64px","128px","192px","256px"];
+  const tiroirs = NIVEAUX.map((n,i) => {
+    return `<a class="intercalaire" href="#/${n.id}" style="--c:${n.c};--decal:min(${decalages[i]}, calc(100% - 110px))">
+      <span class="onglet noir">${n.onglet}</span>
+      <b>${n.nom}</b><small>${n.classes}</small>
+    </a>`;
+  }).join("");
+  return `<div class="cadre">
+    <header class="haut"><p class="signature">M. Besnier, lycée Saint-Paul Bourdon Blanc</p>
+      <h1 class="titre-page noir">Prévention Santé Environnement</h1>
+      <p class="chapeau">Les corrections, les fiches de révision et les quiz de chaque module, au fur et à mesure des séances.</p></header>
+    <nav class="classeur" aria-label="Choisir une classe, ouvrir le lexique ou les manuels">${tiroirs}
+      <a class="intercalaire" href="#/manuels" data-panneau="manuels" role="button" style="--c:var(--encre);--decal:0px">
+        <span class="onglet onglet-manuel noir">Manuels</span>
+        <b>Mon manuel</b><small>Les manuels utilisés en CAP et en bac pro</small>
+      </a>
+      <a class="intercalaire" href="#/" data-panneau="glossaire" role="button" style="--c:var(--encre);--decal:64px">
+        <span class="onglet onglet-manuel noir">Lexique</span>
+        <b>Lexique</b><small>Les mots clés de tous les modules</small>
+      </a></nav>
+  </div>`;
+}
+
+function maintenant(n){
+  const liste = EN_COURS[n.id] || [];
+  if (!liste.length) return "";
+  const groupes = new Map();
+  liste.forEach(([classe, code]) => {
+    if (!groupes.has(code)) groupes.set(code, []);
+    groupes.get(code).push(classe);
+  });
+  const lignes = [...groupes].map(([code, classes]) => {
+    const m = n.modules.find(x => x[0] === code);
+    return `<a href="#/${n.id}/${code}" style="--t:var(--${code[0]})">
+      <span class="mod"><span><b class="noir">${code}</b> · ${m ? esc(m[1]) : ""}</span>
+        <small class="classes">Classes : ${classes.map(esc).join(", ")}</small></span>${ICO.suite}</a>`;
+  }).join("");
+  return `<section class="maintenant"><h2>En ce moment en classe</h2><div class="boite">${lignes}</div></section>`;
+}
+
+function confidentialite(){
+  return `<div class="cadre"><header class="haut"><a class="retour" href="#/">${ICO.retour}Accueil</a>
+      <h1 class="titre-page noir">Confidentialité</h1></header>
+    <section class="boite" style="padding:18px 20px">
+      <p style="margin:0 0 10px">Ce site utilise GoatCounter pour mesurer la fréquentation des ressources pédagogiques, sans déposer de cookies.</p>
+      <p style="margin:0 0 10px">Les statistiques servent uniquement à analyser la consultation du site, sans finalité publicitaire. Elles ne permettent pas de savoir qui a consulté une page.</p>
+      <p style="margin:0">Les réglages de lecture et les cases cochées restent seulement sur ton appareil.</p></section></div>`;
+}
+
+function niveau(n){
+  const vus = n.modules.filter(m => m[2] !== "av");
+  const lettres = [...new Set(vus.map(m => m[0][0]))].sort();
+  const avenir = n.modules.filter(m => m[2] === "av").map(m => m[0]);
+  const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("")
+    + `<a class="noir methode" href="#/${n.id}" data-ancre="t-M" style="--t:var(--encre)">Fiches méthode</a>`;
+  const meth = ((window.CONTENU || {}).methode || []).filter(x => +x.code.slice(1) <= (((window.CONTENU || {}).methode_max || {})[n.id] || 9));
+  const blocMethode = `<section class="theme" id="t-M" style="--t:var(--encre)"><h2>Fiches méthode</h2>
+      ${meth.length ? meth.map(x => `<a class="ligne" href="${encodeURI(x.url)}" target="_blank" rel="noopener">
+        <span class="code noir">${x.code}</span><span class="nom">${esc(x.titre)}</span>${ICO.suite}</a>`).join("")
+      : `<p class="avenir" style="border:0;padding:4px 0 12px">Les fiches méthode arrivent bientôt.</p>`}</section>`;
+  const blocs = lettres.map(L => {
+    const mods = vus.filter(m => m[0][0] === L);
+    if (!mods.length) return "";
+    return `<section class="theme" id="t-${L}" style="--t:var(--${L})"><h2>Thématique ${L} : ${THEMES[L]}</h2>
+      ${mods.map(([code, titre, e]) => `<a class="ligne" href="#/${n.id}/${code}">
+        <span class="code noir">${code}</span>
+        <span class="nom">${esc(titre)}</span>${ICO.suite}</a>`).join("")}
+    </section>`;
+  }).join("");
+  return `<div class="cadre"><header class="haut">
+      <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
+      <h1 class="titre-page noir">${n.nom}</h1></header></div>
+    ${maintenant(n)}
+    <div class="onglets"><div class="cadre">${onglets}</div></div>
+    <div class="cadre"><div class="feuille">${blocs}${blocMethode}
+      ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
+    </div></div>`;
+}
+
+function doc(ico, titre, detail, url){
+  return `<a class="doc" href="${url ? encodeURI(url) : "#"}" ${url ? (url[0] === "#" ? "" : 'target="_blank" rel="noopener"') : "data-demo"}><span class="ico">${ICO[ico]}</span>
+    <span><b>${titre}</b>${detail ? `<small>${detail}</small>` : ""}</span>${ICO.suite}</a>`;
+}
+
+function rendreNavigationLaterale(n, code, id){
+  const niveaux = NIVEAUX.map(niveau => `<a href="#/${niveau.id}" ${n === niveau && !code ? 'aria-current="page"' : ""} style="--nav-c:${niveau.c}">
+    <span class="nav-indicateur"></span><span>${esc(niveau.nom)}</span></a>`).join("");
+  const modules = n ? `<p class="nav-section">Modules · ${esc(n.nom)}</p><div class="nav-modules">${n.modules.map(([moduleCode, titre]) =>
+    `<a href="#/${n.id}/${moduleCode}" ${code === moduleCode ? 'aria-current="page"' : ""} style="--nav-c:var(--${moduleCode[0]})">
+      <span class="nav-indicateur"></span><span>${moduleCode} · ${esc(titre)}</span></a>`).join("")}</div>` : "";
+  navigationLaterale.innerHTML = `<a class="nav-marque" href="#/"><span class="nav-sigle">PSE</span><span>Ressources<br>pédagogiques</span></a>
+    <p class="nav-section">Niveaux</p><div>${niveaux}</div>${modules}
+    <p class="nav-section">Outils</p><a href="#/" data-panneau="glossaire" role="button" style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Lexique</span></a>${n ? "" : `
+    <a href="#/manuels" data-panneau="manuels" role="button" style="--nav-c:var(--encre)">
+      <span class="nav-indicateur"></span><span>Mon manuel</span></a>`}`;
+  document.querySelector('.ouvrir-panneau[data-panneau="manuels"]').hidden = !!n; /* manuels : sur l'accueil seulement */
+}
+
+function module(n, code){
+  const m = n.modules.find(x => x[0] === code);
+  if (!m) return niveau(n);
+  const L = code[0];
+  const c = ((window.CONTENU || {})[n.id] || {})[code];
+  const enCours = (EN_COURS[n.id] || []).some(x => x[1] === code);
+  const solutionsPubliees = c?.corrections.some(a => a.titre.startsWith("Proposer des solutions"));
+  const entete = `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
+      <a class="retour" href="#/${n.id}">${ICO.retour}${n.nom}</a>
+      <p>Module ${code} · Thématique ${L}</p><h1 class="noir">${esc(m[1])}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>`;
+  if (!c) return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <p class="vide-module">Les documents de ce module arrivent bientôt.</p></div>`;
+
+  const corr = c.corrections.map((a, i) => `<a class="doc" ${corrigeWeb(a) ? `href="#/${n.id}/${code}/corrige/${i}"` : `href="${encodeURI(a.url)}" target="_blank" rel="noopener"`}>
+      <span class="etape noir">${a.titre === "Situation" ? "S" : a.titre.startsWith("Proposer") ? "P" : a.titre.startsWith("Carte mentale") ? "M" : (a.titre.match(/\d+/) || [i])[0]}</span>
+      <span><b>${esc(a.titre === "Situation" ? "Correction de la situation" : a.titre === "Carte mentale A4" ? a.titre : (a.titre.match(/^Activité (\d+)$/) ? "Correction de l'activité " + a.titre.match(/\d+/)[0] : "Correction : " + a.titre))}</b>${a.detail ? `<small>${esc(a.detail)}</small>` : ""}</span>${ICO.suite}</a>`).join("");
+  const blocCorrections = corr
+    ? `<section class="partie"><h2>Les corrections</h2><p>À recopier dans ton cours, activité par activité. Ne les imprime pas.</p>
+        <div class="boite">${corr}</div>
+        ${enCours && !solutionsPubliees ? `<p class="note">Les corrections des activités suivantes arriveront après chaque séance.</p>` : ""}</section>`
+    : "";
+  const reponses = (c.reponses || []).length
+    ? `<section class="partie"><h2>Les réponses des groupes</h2><div class="boite exo">${c.reponses.map(r => `<details><summary>${esc(r.titre)}</summary><div class="corrige">${r.html}</div></details>`).join("")}</div></section>` : "";
+  const dv = c.devoir
+    ? `<section class="partie"><h2>À rendre</h2><div class="boite exo"><h3>${esc(c.devoir.titre)}</h3>${c.devoir.consigne}
+        <details><summary>Je prépare</summary><div class="corrige">${c.devoir.prepare}</div></details>
+        <details><summary>Je vérifie avant de rendre</summary><div class="corrige">${c.devoir.verifie}</div></details></div></section>` : "";
+  const galerieA5 = n.id === "seconde" && code === "A5";
+  const medias = c.medias
+    .filter(x => !(galerieA5 && x.type === "photo"))
+    .map(x => doc(x.type === "photo" ? "photo" : "video", esc(x.titre), x.detail ? esc(x.detail) : "", x.url)).join("");
+  const lienDispositifs = galerieA5 && c.medias.some(x => x.type === "photo")
+    ? `<a class="doc" href="#/seconde/A5/dispositifs"><span class="ico">${ICO.photo}</span>
+        <span><b>Activité 5 : les dispositifs contraceptifs</b><small>Voir les photos et leurs noms</small></span>${ICO.suite}</a>`
+    : "";
+  const cours = [
+    ...(c.eleves || []).filter(x => !classeFiche(x)).map(x => doc("fiche", esc(x.titre), x.detail ? esc(x.detail) : "", x.url)),
+    blocFiche(n, code, c),
+    medias,
+    lienDispositifs
+  ].join("");
+  const essentiel = c.essentiel.map((x, i) => ficheWeb(x) ? doc("revision", esc(x.titre), "À lire ici ou à imprimer (PDF).", `#/${n.id}/${code}/fiche/${i}`)
+    : doc("revision", esc(x.titre), esc(x.detail), x.url)).join("");
+  const sectionEssentiel = essentiel ? `<section class="partie"><h2>L'essentiel</h2><div class="boite">${peutReviser(c) ? doc("revision", "Réviser avant l'éval", "Le parcours complet, étape par étape", `#/${n.id}/${code}/reviser`) : ""}${essentiel}</div></section>` : "";
+  const sectionCours = cours ? `<section class="partie"><h2>Le cours</h2><div class="boite">${cours}</div></section>` : "";
+  const contenuGauche = sectionCours + blocCorrections + reponses;
+  const quiz = c.quiz.map((x, i) => doc("quiz", esc(x.titre), x.detail ? esc(x.detail) : "Quiz", x.jeu ? `#/${n.id}/${code}/quiz/${i}` : x.url)).join("");
+  const ex = c.exercice && c.exercice.enonce ? `<section class="partie"><h2>Je m'entraîne</h2>
+      <div class="boite exo"><h3>${esc(c.exercice.titre || "")}</h3>${c.exercice.enonce}
+      ${c.exercice.corrige ? `<details><summary>Voir le corrigé</summary><div class="corrige">${c.exercice.corrige}</div></details>` : ""}</div></section>` : "";
+
+  return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><div class="colonnes">
+    <div>
+      ${contenuGauche || sectionEssentiel}
+    </div>
+    <div>
+      ${contenuGauche ? sectionEssentiel : ""}
+      ${quiz ? `<section class="partie"><h2>Les quiz</h2><div class="boite">${quiz}</div></section>` : ""}
+      ${dv}
+      ${ex}
+    </div></div></div>`;
+}
+
+function pageDispositifsA5(n){
+  const c = ((window.CONTENU || {})[n.id] || {}).A5;
+  const photos = c?.medias.filter(x => x.type === "photo") || [];
+  const cartes = photos.map(x =>
+    `<a class="dispositif-photo" href="${encodeURI(x.url)}" target="_blank" rel="noopener" aria-label="${esc(x.titre)} — ouvrir la photo">
+      <img src="${encodeURI(x.url)}" alt="" loading="lazy">
+      <span><b>${esc(x.titre)}</b>${x.detail ? `<small>${esc(x.detail)}</small>` : ""}</span></a>`
+  ).join("");
+  return `<header class="entete-module" style="--t:var(--A)"><div class="cadre large">
+      <a class="retour" href="#/${n.id}/A5">${ICO.retour}Module A5</a>
+      <p>Activité 5 · Thématique A</p><h1 class="noir">Les dispositifs contraceptifs</h1>
+      <span class="geant noir" aria-hidden="true">A5</span></div></header>
+    <div class="cadre large"><section class="partie">
+      <h2>Les dispositifs</h2><div class="boite galerie-dispositifs">${cartes}</div>
+    </section></div>`;
+}
+
+/* fiche de révision en page web (donnees/fiches.js, fabriqué par scripts/fiches_web.py) */
+const typo = h => h.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+function ficheWeb(x){ return (window.FICHES || {})[x.url]; }
+function pageFiche(n, code, idx){
+  const c = ((window.CONTENU || {})[n.id] || {})[code];
+  const x = c && c.essentiel[idx], h = x && ficheWeb(x);
+  if (!h) return module(n, code);
+  const L = code[0], m = n.modules.find(y => y[0] === code);
+  const parties = typo(h).split(/(?=<h2[ >])/).filter(Boolean).map(p => `<section class="boite exo fiche-sec">${p}</section>`).join("");
+  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
+      <a class="retour" href="#/${n.id}/${code}">${ICO.retour}Module ${code}</a>
+      <p>${esc(x.titre)}</p><h1 class="noir">${esc(m[1])}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
+    <div class="cadre fiche-web" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <a class="bouton-pdf" href="${encodeURI(x.url)}" target="_blank" rel="noopener">Ouvrir le PDF pour l'imprimer</a>${parties}</div>`;
+}
+
+/* corrigé en page web (donnees/corriges/, fabriqué par scripts/corriges_web.py), chargé module par module */
+function corrigeWeb(a){ return (window.CORRIGES_WEB || []).includes(a.url); }
+function pageCorrige(n, code, idx){
+  const c = ((window.CONTENU || {})[n.id] || {})[code];
+  const a = c && c.corrections[idx];
+  if (!a || !corrigeWeb(a)) return module(n, code);
+  const L = code[0], x = (window.CORRIGES || {})[a.url];
+  let corps;
+  if (x) {
+    const suivant = c.corrections[idx + 1];
+    corps = typo(x.html).split(/(?=<h2[ >])/).filter(Boolean).map(p => `<section class="boite exo fiche-sec corrige-sec">${p}</section>`).join("")
+      + `<p class="signature-corrige">Correction – J. Besnier · à recopier dans ton cours et ton manuel, ne pas imprimer</p>`
+      + (suivant && corrigeWeb(suivant) ? `<a class="bouton-pdf" href="#/${n.id}/${code}/corrige/${idx + 1}">Suite : ${esc(suivant.titre)}</a>` : "");
+  } else {
+    corps = `<p class="vide-module" id="attente-corrige">Chargement…</p>`;
+    const s = document.createElement("script"), ici = location.hash;
+    s.src = `donnees/corriges/${n.id}-${code}.js?v=${encodeURIComponent((window.CORRIGES_VERSION || ""))}`;
+    s.onload = () => { if (location.hash === ici && (window.CORRIGES || {})[a.url]) router(); };
+    s.onerror = () => { const z = document.getElementById("attente-corrige"); if (z) z.textContent = "La page ne se charge pas. Ouvre le PDF."; };
+    document.head.appendChild(s);
+  }
+  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
+      <a class="retour" href="#/${n.id}/${code}">${ICO.retour}Module ${code}</a>
+      <p>Correction · ${esc(a.titre)}</p><h1 class="noir">${esc((x && x.titre) || a.titre)}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
+    <div class="cadre fiche-web corrige-web" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <a class="bouton-pdf" href="${encodeURI(a.url)}" target="_blank" rel="noopener">Ouvrir le PDF</a>${corps}</div>
+    <p class="pas-imprimer">Ce corrigé est à recopier : il ne s'imprime pas.</p>`;
+}
+
+let jeuEnCours = null;
+function pageJeu(n, code, idx){
+  const c = ((window.CONTENU || {})[n.id] || {})[code];
+  const j = c && c.quiz[idx];
+  if (!j || !j.jeu) return module(n, code);
+  const L = code[0];
+  jeuEnCours = j;
+  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
+      <a class="retour" href="#/${n.id}/${code}">${ICO.retour}Module ${code}</a>
+      <p>${esc(j.detail || "Quiz")} · Module ${code}</p><h1 class="noir">${esc(j.titre)}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
+    <div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><section class="partie">
+      <div class="boite jeu" id="jeu"></div></section></div>`;
+}
+function demarrerJeu(el, j){
+  ({qcm: jeuQcm, cartes: jeuCartes, trier: jeuTrier, completer: jeuCompleter})[j.jeu](el, j);
+}
+function finJeu(el, texte, rejouer, nbErreurs, refaire){
+  el.innerHTML = `<h3>${texte}</h3><div class="choix">${nbErreurs ? `<button class="bj suite" data-e>Refaire ${nbErreurs > 1 ? `mes ${nbErreurs} erreurs` : "mon erreur"}</button>` : ""}
+    <button class="bj ${nbErreurs ? "" : "suite"}" data-r>${nbErreurs ? "Tout recommencer" : "Recommencer"}</button></div>`;
+  el.querySelector("[data-r]").onclick = rejouer;
+  if (nbErreurs) el.querySelector("[data-e]").onclick = refaire;
+}
+function jeuQcm(el, j){
+  let Q = j.questions, i = 0, score = 0, rates = [];
+  function voir(){
+    if (i >= Q.length) return finJeu(el, `Terminé : ${score} / ${Q.length}${score === Q.length ? " · Parfait !" : " · relis les explications, puis refais tes erreurs."}`,
+      () => { Q = j.questions; i = 0; score = 0; rates = []; voir(); }, rates.length, () => { Q = rates; i = 0; score = 0; rates = []; voir(); });
+    const q = Q[i];
+    el.innerHTML = `<p class="prog">Question ${i + 1} / ${Q.length}</p><h3>${esc(q.q)}</h3>
+      <div class="choix">${q.choix.map((c, k) => `<button class="bj" data-k="${k}">${esc(c)}</button>`).join("")}</div><div class="retour-jeu"></div>`;
+    el.querySelectorAll(".choix button").forEach(b => b.onclick = () => {
+      const k = +b.dataset.k, ok = k === q.bonne; if (ok) score++; else rates.push(q);
+      el.querySelectorAll(".choix button").forEach((x, m) => { x.disabled = true; if (m === q.bonne) x.classList.add("juste"); else if (x === b) x.classList.add("faux"); });
+      el.querySelector(".retour-jeu").innerHTML = `<p><b>${ok ? "Bravo !" : "Pas tout à fait."}</b> ${esc(q.explication || "")}</p>
+        <button class="bj suite" data-s>${i + 1 < Q.length ? "Question suivante" : "Voir mon score"}</button>`;
+      el.querySelector("[data-s]").onclick = () => { i++; voir(); };
+    });
+  }
+  voir();
+}
+function jeuCartes(el, j){
+  let C = j.cartes, i = 0, face = false, revoir = [];
+  function voir(){
+    if (i >= C.length) {
+      finJeu(el, revoir.length ? "À revoir : " + revoir.map(x => esc(x.recto)).join(", ") : "Tu connais tous les mots !",
+        () => { C = j.cartes; i = 0; face = false; revoir = []; voir(); }, revoir.length, () => { C = revoir; i = 0; face = false; revoir = []; voir(); });
+      if (revoir.length) el.querySelector("[data-e]").textContent = revoir.length > 1 ? `Revoir ces ${revoir.length} mots` : "Revoir ce mot";
+      return;
+    }
+    const c = C[i];
+    el.innerHTML = `<p class="prog">Carte ${i + 1} / ${C.length}</p>
+      <button class="carte" data-f>${face ? `<small>${esc(c.recto)}</small><b>${esc(c.verso)}</b>` : `<b>${esc(c.recto)}</b><small>Touche la carte pour voir la définition</small>`}</button>
+      ${face ? `<div class="choix"><button class="bj juste" data-o>Je savais</button><button class="bj" data-n>À revoir</button></div>` : ""}`;
+    el.querySelector("[data-f]").onclick = () => { face = !face; voir(); };
+    if (face) {
+      el.querySelector("[data-o]").onclick = () => { i++; face = false; voir(); };
+      el.querySelector("[data-n]").onclick = () => { revoir.push(c); i++; face = false; voir(); };
+    }
+  }
+  voir();
+}
+function jeuTrier(el, j){
+  const I = j.items, rates = []; let bons = 0, faits = 0;
+  el.innerHTML = `<p>${esc(j.consigne || "Choisis la bonne catégorie pour chaque élément.")}</p>` + I.map((x, k) =>
+    `<div class="ligne-jeu" data-k="${k}"><span class="txt">${esc(x.t)}</span>${j.categories.map(c => `<button class="bj" data-c="${esc(c)}">${esc(c)}</button>`).join("")}</div>`).join("") + `<p class="score-jeu"></p>`;
+  el.querySelectorAll(".ligne-jeu").forEach(l => l.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const ok = b.dataset.c === I[+l.dataset.k].cat; faits++; if (ok) bons++; else rates.push(I[+l.dataset.k]);
+    l.querySelectorAll("button").forEach(x => { x.disabled = true; if (x.dataset.c === I[+l.dataset.k].cat) x.classList.add("juste"); else if (x === b) x.classList.add("faux"); });
+    el.querySelector(".score-jeu").textContent = faits === I.length ? `Score : ${bons} / ${I.length}` : `${faits} / ${I.length}`;
+    if (faits === I.length) {
+      const z = document.createElement("div"); z.className = "choix"; el.append(z);
+      const bouton = (t, items, cl) => { const x = document.createElement("button"); x.className = "bj " + cl; x.textContent = t; x.onclick = () => { jeuTrier(el, {...j, items, tous: j.tous || I}); el.scrollIntoView({block: "start"}); }; z.append(x); };
+      if (rates.length) bouton(rates.length > 1 ? `Refaire mes ${rates.length} erreurs` : "Refaire mon erreur", rates, "suite");
+      bouton("Tout recommencer", j.tous || I, rates.length ? "" : "suite");
+    }
+  }));
+}
+function jeuCompleter(el, j){
+  const P = j.phrases, banque = j.banque.slice().sort(() => Math.random() - .5);
+  el.innerHTML = `<p>${esc(j.consigne || "Choisis le mot qui complète chaque phrase.")}</p>` + P.map(p => {
+    const [a, b] = p.texte.split("___");
+    return `<div class="ligne-jeu"><span class="txt">${esc(a)}<select><option value="">…</option>${banque.map(m => `<option>${esc(m)}</option>`).join("")}</select>${esc(b)}</span></div>`;
+  }).join("") + `<button class="bj suite" data-v>Vérifier</button><p class="score-jeu"></p>`;
+  el.querySelector("[data-v]").onclick = () => {
+    let bons = 0;
+    el.querySelectorAll("select").forEach((s, k) => { const ok = s.value === P[k].reponse; if (ok) bons++; s.classList.toggle("juste", ok); s.classList.toggle("faux", !ok); });
+    el.querySelector(".score-jeu").textContent = `Score : ${bons} / ${P.length}` + (bons === P.length ? " · Bravo !" : " · corrige les cases en rouge puis revérifie.");
+  };
+}
+
+function router(){
+  const [, id, code, sousPage, numJeu] = location.hash.replace(/^#/, "").split("/");
+  jeuEnCours = null;
+  const n = NIVEAUX.find(x => x.id === id);
+  if (n) document.body.dataset.niveau = n.id; else delete document.body.dataset.niveau;
+  appliquerFondNiveau(n);
+  rendreNavigationLaterale(n, code, id);
+  const outil = pageOutil(n, id, code, sousPage);
+  const page = outil ? outil
+    : id === "confidentialite" ? confidentialite()
+    : !n ? accueil()
+    : n.id === "seconde" && code === "A5" && sousPage === "dispositifs" ? pageDispositifsA5(n)
+    : code && sousPage === "quiz" ? pageJeu(n, code, +numJeu)
+    : code && sousPage === "corrige" ? pageCorrige(n, code, +numJeu)
+    : code && sousPage === "fiche" ? pageFiche(n, code, +numJeu)
+    : code ? module(n, code) : niveau(n);
+  app.innerHTML = page;
+  if (jeuEnCours && document.getElementById("jeu")) demarrerJeu(document.getElementById("jeu"), jeuEnCours);
+  window.scrollTo(0, 0);
+  brancherOutils();
+}
+
+const pdfJsUrl = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+const pdfJsWorkerUrl = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+const lecteurPdfAndroid = /Android/i.test(navigator.userAgent || "");
+let chargementPdfJs;
+
+function chargerPdfJs() {
+  if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
+  if (!chargementPdfJs) {
+    chargementPdfJs = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = pdfJsUrl;
+      script.async = true;
+      script.onload = () => {
+        if (window.pdfjsLib) resolve(window.pdfjsLib);
+        else {
+          chargementPdfJs = null;
+          reject(new Error("PDF.js n'est pas disponible après son chargement."));
+        }
+      };
+      script.onerror = () => {
+        chargementPdfJs = null;
+        reject(new Error("Le chargement de PDF.js a échoué."));
+      };
+      document.head.appendChild(script);
+    });
+  }
+  return chargementPdfJs;
+}
+
+let rendu = 0;
+async function ouvrirPdf(url, titre) {
+  const boite = document.getElementById("lecteur"), zone = document.getElementById("lecteur-pages");
+  const jeton = ++rendu;
+  document.getElementById("lecteur-titre").textContent = titre;
+  document.getElementById("lecteur-lien").href = url;
+  zone.innerHTML = '<p class="attente">Chargement…</p>';
+  boite.classList.add("vue");
+  document.body.style.overflow = "hidden";
+  try {
+    const pdfjsLib = await chargerPdfJs();
+    if (jeton !== rendu) return;
+    pdfjsLib.GlobalWorkerOptions.workerSrc = pdfJsWorkerUrl;
+    const pdf = await pdfjsLib.getDocument(url).promise;
+    if (jeton !== rendu) return;
+    zone.innerHTML = "";
+    const largeur = Math.min(zone.clientWidth - 24, 900);
+    for (let n = 1; n <= pdf.numPages; n++) {
+      if (jeton !== rendu) return;
+      const page = await pdf.getPage(n);
+      const base = page.getViewport({scale: 1});
+      const echelle = largeur / base.width * Math.min(window.devicePixelRatio || 1, 2);
+      const vue = page.getViewport({scale: echelle});
+      const canvas = document.createElement("canvas");
+      canvas.width = vue.width; canvas.height = vue.height;
+      canvas.style.width = largeur + "px";
+      zone.appendChild(canvas);
+      await page.render({canvasContext: canvas.getContext("2d"), viewport: vue}).promise;
+    }
+  } catch (error) {
+    console.error("Impossible de charger ou d'afficher le PDF avec PDF.js.", error);
+    if (jeton === rendu) zone.innerHTML = '<p class="attente">Ce document ne s\'affiche pas ici. Utilise « Ouvrir à part ».</p>';
+  }
+}
+function fermerPdf() {
+  rendu++;
+  document.getElementById("lecteur").classList.remove("vue");
+  document.getElementById("lecteur-pages").innerHTML = "";
+  document.body.style.overflow = "";
+}
+document.getElementById("lecteur-fermer").addEventListener("click", fermerPdf);
+
+
+document.addEventListener("click", e => {
+  const pdf = e.target.closest("a[href]");
+  if (lecteurPdfAndroid && pdf && pdf.closest("#app") && /\.pdf(\?|#|$)/i.test(pdf.getAttribute("href"))
+      && e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+    e.preventDefault();
+    ouvrirPdf(pdf.href, pdf.textContent.trim().replace(/\s+/g, " ").slice(0, 80) || "Document");
+    return;
+  }
+  const ancre = e.target.closest("[data-ancre]");
+  if (ancre) { e.preventDefault(); document.getElementById(ancre.dataset.ancre)?.scrollIntoView({behavior:"smooth"}); return; }
+  if (e.target.closest("[data-demo]")) {
+    e.preventDefault();
+    const b = document.getElementById("bulle");
+    b.classList.add("vue"); clearTimeout(b._t); b._t = setTimeout(() => b.classList.remove("vue"), 1800);
+  }
+});
+window.addEventListener("hashchange", router);
+router();
+</script>
+<script src="confort.js?v=14"></script>
+<script src="visites.js?v=2"></script>
+<script>
+/* sur téléphone, les boutons flottants s'effacent quand on descend et reviennent quand on remonte */
+(() => { let avant = scrollY;
+  addEventListener("scroll", () => { const y = Math.max(0, scrollY); if (Math.abs(y - avant) < 8) return;
+    document.body.classList.toggle("boutons-caches", y > avant && y > 60); avant = y; }, {passive:true});
+  addEventListener("hashchange", () => document.body.classList.remove("boutons-caches"));
+})();
+</script>
+</body>
+</html>

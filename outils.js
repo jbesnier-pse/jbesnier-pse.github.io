@@ -1,0 +1,233 @@
+/* Outils de révision : parcours « Réviser avant l'éval », glossaire, manuels, hors connexion.
+   Rien n'est envoyé : les cases cochées restent sur l'appareil de l'élève. */
+const memo = {
+  lire(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
+  ecrire(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* stockage refusé */ } }
+};
+const norme = t => t.toLowerCase().replace(/œ/g, "oe").replace(/[’']/g, " ").normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+const sections = h => h.split(/(?=<h2[ >])/).filter(Boolean);
+const contenuDe = (n, code) => ((window.CONTENU || {})[n.id] || {})[code];
+const enteteSimple = (retour, texte, titre) => `<div class="cadre"><header class="haut"><a class="retour" href="${retour}">${ICO.retour}${texte}</a><h1 class="titre-page noir">${titre}</h1></header></div>`;
+
+/* ---------- Fiche élève : le fichier classique, et dessous les liens directs vers les versions Arial 14 et 16 ---------- */
+const classeFiche = x => (x.titre.match(/^(?:Document élève|Fiche élève à compléter ◆) (\S+)$/) || [])[1] || "";
+function blocFiche(n, code, c){
+  const F = new Map(), ligne = k => F.get(k) || F.set(k, {url: "", versions: []}).get(k);
+  if (c.eleve) ligne("").url = c.eleve;
+  (c.eleves || []).forEach(x => { const k = classeFiche(x); if (k) ligne(k).url = x.url; });
+  (c.adaptes || []).forEach(x => ligne(classeFiche(x)).versions.push([x.police || 14, x.url]));
+  return [...F].map(([k, f]) => {
+    const liens = f.versions.sort((a, b) => a[0] - b[0]).map(([p, u]) => `<a href="${encodeURI(u)}" target="_blank" rel="noopener">Arial ${p}</a>`).join("");
+    const titre = "Fiche élève à compléter" + (k ? " · " + esc(k) : "");
+    return `<div class="fiche-eleve">${f.url ? doc("fiche", titre, "", f.url) : `<p class="aide-fiche"><b>${titre}</b></p>`}${liens ? `<p class="versions"><em>Pour les élèves bénéficiant d'aménagements :</em> ${liens}</p>` : ""}</div>`;
+  }).join("");
+}
+
+/* ---------- Réviser avant l'éval ---------- */
+function peutReviser(c){ return !!c && ((c.essentiel || []).length > 0 && (c.quiz || []).length > 0); }
+function etapesRevision(n, code){
+  const c = contenuDe(n, code), base = `#/${n.id}/${code}`;
+  const lienQuiz = (x, i) => x.jeu ? doc("quiz", esc(x.titre), esc(x.detail || ""), `${base}/quiz/${i}`) : doc("quiz", esc(x.titre), esc(x.detail || ""), x.url);
+  const mots = x => x.jeu === "cartes" || /mots? cl[ée]s|vocabulaire|d[ée]finition/i.test(x.titre);
+  const q = c.quiz.map((x, i) => [x, i]);
+  const e = [["fiche", "Je lis la fiche de révision", "Lis une partie, cache-la, puis redis-la avec tes mots.",
+    c.essentiel.map((x, i) => ficheWeb(x) ? doc("revision", esc(x.titre), "", `${base}/fiche/${i}`) : doc("revision", esc(x.titre), "PDF", x.url)).join("")]];
+  const m = q.filter(([x]) => mots(x)), r = q.filter(([x]) => !mots(x));
+  if (m.length) e.push(["mots", "J'apprends les mots clés", "", m.map(([x, i]) => lienQuiz(x, i)).join("")]);
+  if (r.length) e.push(["quiz", "Je me teste avec les quiz", "Si tu te trompes, relis la fiche et recommence.", r.map(([x, i]) => lienQuiz(x, i)).join("")]);
+  if (c.exercice && c.exercice.enonce) e.push(["exercice", "Je m'entraîne", "Écris tes réponses avant d'ouvrir le corrigé.",
+    `<details class="exo"><summary>Ouvrir l'exercice : ${esc(c.exercice.titre || "")}</summary>${c.exercice.enonce}${c.exercice.corrige ? `<details><summary>Voir le corrigé</summary><div class="corrige">${c.exercice.corrige}</div></details>` : ""}</details>`]);
+  const bilan = c.essentiel.map(x => sections(ficheWeb(x) || "").filter(p => /<h2>[^<]*vérifie/i.test(p)).map(p => p.replace(/<h2>.*?<\/h2>/, "")).join("")).join("");
+  if (bilan) e.push(["bilan", "Je vérifie que je sais", "Tu bloques sur une ligne ? Reviens à la fiche.", `<div class="exo fiche-sec bilan-revision">${typo(bilan)}</div>`]);
+  return e;
+}
+function pageReviser(n, code){
+  const c = contenuDe(n, code);
+  if (!peutReviser(c)) return module(n, code);
+  const L = code[0], m = n.modules.find(x => x[0] === code), faits = memo.lire("pse-revision", {})[`${n.id}/${code}`] || [];
+  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
+      <a class="retour" href="#/${n.id}/${code}">${ICO.retour}Module ${code}</a>
+      <p>Réviser avant l'éval · ${code}</p><h1 class="noir">${esc(m[1])}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
+    <div class="cadre fiche-web revision" data-cle="${n.id}/${code}" style="--t:var(--${L});--tp:var(--${L}-p)">
+      <p class="avance" role="status"></p>
+      ${etapesRevision(n, code).map(([cle, titre, aide, h], i) => `<section class="boite etape-rev">
+        <label class="tete-rev"><input type="checkbox" value="${cle}" ${faits.includes(cle) ? "checked" : ""}><b>${i + 1}. ${titre}</b></label>
+        ${aide ? `<p class="aide-rev">${aide}</p>` : ""}${h}</section>`).join("")}
+      <p class="note">Les cases cochées restent seulement sur ton appareil.</p></div>`;
+}
+function brancherRevision(z){
+  const cases = [...z.querySelectorAll(".tete-rev input")];
+  const voir = () => {
+    const f = cases.filter(x => x.checked).length;
+    z.querySelector(".avance").textContent = f === cases.length ? "Tout est fait, bravo !" : f ? `${f} étape${f > 1 ? "s" : ""} sur ${cases.length}` : `${cases.length} étapes. Coche chaque étape terminée.`;
+    cases.forEach(x => x.closest(".etape-rev").classList.toggle("faite", x.checked));
+  };
+  cases.forEach(x => x.onchange = () => {
+    const t = memo.lire("pse-revision", {}); t[z.dataset.cle] = cases.filter(y => y.checked).map(y => y.value);
+    memo.ecrire("pse-revision", t); voir();
+  });
+  voir();
+}
+
+/* ---------- Glossaire : un panneau commun à toutes les classes ----------
+   Une seule définition par mot : celle de donnees/definitions.js si le mot y est, sinon celle du module. */
+const HORS_GLOSSAIRE = /^(effets|vertèbres|social|équipe|responsable|18 \/ 15|112 \/ 114|instructions, formations|posture, économie d.effort|protection collective, individuelle|supprimer, réduire le risque|sauveteur|acteurs? (in|ex)ternes?)$/i;
+function motsDuModule(n, code){
+  const c = contenuDe(n, code), vus = new Set(), out = [];
+  if (!c) return out;
+  const ajouter = (mot, def) => {
+    mot = mot.replace(/(\S)- (?=\S)/g, "$1-").trim(); def = def.trim(); const k = cleMot(mot).plein;
+    if (!k || !def || vus.has(k) || HORS_GLOSSAIRE.test(mot)) return;
+    vus.add(k); out.push({mot: mot[0].toUpperCase() + mot.slice(1), def: def[0].toUpperCase() + def.slice(1), code, n});
+  };
+  (c.quiz || []).filter(x => x.jeu === "cartes").forEach(x => x.cartes.forEach(k => ajouter(k.recto, k.verso)));
+  (c.essentiel || []).forEach(x => {
+    for (const p of sections(ficheWeb(x) || "")) {
+      if (/^<h2[^>]*>[^<]*(vérifie|proposer)/i.test(p)) continue;
+      const d = document.createElement("div"); d.innerHTML = p;
+      for (const div of d.querySelectorAll("dl div")) {
+        const t = div.querySelector("dt"), mot = t.textContent;
+        if (/vérifie|Compétence|☐|^\s*C\d\b/.test(mot)) break;
+        if (/^\s*\d+[a-z]?[.)]/.test(mot) || !t.querySelector("b")) continue;
+        ajouter(mot, div.querySelector("dd").textContent);
+      }
+    }
+  });
+  return out;
+}
+/* « TMS », « Troubles musculo-squelettiques (TMS) » et « Nutriments / Nutriment » : même entrée */
+function cleMot(mot){
+  const sigle = (mot.match(/\(([A-Z]{2,})\)/) || [])[1];
+  const plein = norme(mot.replace(/\(.*?\)/g, "")).replace(/[^a-z0-9 ]/g, "").split(" ").filter(x => x && x !== "l" && x !== "d").map(x => x.replace(/(.{3})[sx]$/, "$1")).join("");
+  return {plein, sigle: sigle && plein[0] === sigle[0].toLowerCase() ? sigle.toLowerCase() : ""};
+}
+let glossaire = null;
+function construireGlossaire(){
+  const tous = NIVEAUX.flatMap(n => n.modules.filter(m => m[2] !== "av").flatMap(m => motsDuModule(n, m[0])));
+  const alias = {}; tous.forEach(m => { const k = cleMot(m.mot); if (k.sigle) alias[k.sigle] = k.plein; });
+  const G = new Map(), jetons = t => new Set(norme(t).match(/[a-z0-9]{3,}/g) || []);
+  tous.forEach(m => {
+    let k = cleMot(m.mot).plein; k = alias[k] || k;
+    if (!G.has(k)) G.set(k, {mot: m.mot, defs: []});
+    const e = G.get(k), J = jetons(m.def);
+    if (/\([A-Z]{2,}\)/.test(m.mot) && !/\(/.test(e.mot)) e.mot = m.mot;
+    const proche = e.defs.find(d => { const K = jetons(d.def); let c = 0; J.forEach(x => K.has(x) && c++); return c / Math.max(1, Math.min(J.size, K.size)) > .75; });
+    if (proche) { if (!proche.ou.some(o => o.n === m.n && o.code === m.code)) proche.ou.push(m); }
+    else e.defs.push({def: m.def, ou: [m]});
+  });
+  /* définitions communes : elles remplacent celles des modules et ajoutent les mots des manuels */
+  const plein = m => { const k = cleMot(m).plein; return alias[k] || k; };
+  (window.DEFINITIONS || []).forEach(d => {
+    const ks = [...new Set([d.mot, ...(d.aussi || [])].flatMap(m => [plein(m), cleMot(m).plein]))], ou = [];
+    const mettre = (n, code) => { if (!ou.some(o => o.n === n && o.code === code)) ou.push({n, code}); };
+    ks.forEach(k => { const e = G.get(k); if (e) { e.defs.forEach(x => x.ou.forEach(o => mettre(o.n, o.code))); G.delete(k); } });
+    (d.ou || []).forEach(x => { const [i, code] = x.split("/"), n = NIVEAUX.find(y => y.id === i); if (n && n.modules.some(m => m[0] === code && m[2] !== "av")) mettre(n, code); });
+    ou.sort((a, b) => a.code.localeCompare(b.code));
+    if (ou.length) G.set(ks[0], {mot: d.mot, defs: [{def: d.def, ou}]});
+  });
+  G.forEach(e => { if (e.defs.length > 1) e.defs = [{def: e.defs[0].def, ou: e.defs.flatMap(d => d.ou)}]; });
+  return [...G.values()].map(e => ({...e, cle: norme(e.mot + " " + e.defs.map(d => d.def).join(" ")), cleMot: norme(e.mot), lettre: norme(e.mot)[0].toUpperCase()})).sort((a, b) => a.mot.localeCompare(b.mot, "fr"));
+}
+function panneauGlossaire(){
+  let z = document.getElementById("glossaire");
+  if (z) return z;
+  z = document.createElement("aside"); z.id = "glossaire"; z.className = "panneau"; z.hidden = true;
+  z.setAttribute("role", "dialog"); z.setAttribute("aria-label", "Lexique");
+  z.innerHTML = `<header><h2>Lexique</h2><button type="button" class="fermer" aria-label="Fermer le lexique">Fermer</button></header>
+    <div class="outils-barre"><input type="search" placeholder="Chercher un mot" aria-label="Chercher un mot" autocomplete="off">
+    <select aria-label="Classe"><option value="">Toutes les classes</option>${NIVEAUX.map(n => `<option value="${n.id}">${esc(n.nom)}</option>`).join("")}</select></div>
+    <p class="avance" role="status"></p><nav class="lettres" aria-label="Aller à une lettre"></nav><div class="entrees" tabindex="-1"></div>`;
+  document.body.append(z);
+  z.querySelector("input").oninput = voirGlossaire; z.querySelector("select").onchange = () => { voirGlossaire(); z.querySelector(".entrees").scrollTop = 0; };
+  z.querySelector(".fermer").onclick = fermerPanneaux;
+  z.addEventListener("click", e => {
+    const L = e.target.closest("[data-lettre]");
+    if (L) { const c = z.querySelector(".entrees"), h = c.querySelector(`[data-debut="${L.dataset.lettre}"]`); if (h) c.scrollTop += h.getBoundingClientRect().top - c.getBoundingClientRect().top; }
+    if (e.target.closest(".entrees a") && innerWidth < 1024) fermerPanneaux();
+  });
+  return z;
+}
+function voirGlossaire(){
+  const z = panneauGlossaire(), q = norme(z.querySelector("input").value).trim(), niv = z.querySelector("select").value;
+  glossaire = glossaire || construireGlossaire();
+  const L = glossaire.map(e => niv ? {...e, defs: e.defs.map(d => ({...d, ou: d.ou.filter(o => o.n.id === niv)})).filter(d => d.ou.length)} : e)
+    .filter(e => e.defs.length && (!q || e.cleMot.includes(q) || (q.length > 2 && e.cle.includes(q))));
+  if (q) L.sort((a, b) => b.cleMot.startsWith(q) - a.cleMot.startsWith(q) || b.cleMot.includes(q) - a.cleMot.includes(q));
+  z.querySelector(".avance").textContent = L.length ? `${L.length} mot${L.length > 1 ? "s" : ""}` : "Aucun mot trouvé.";
+  const lettres = q ? [] : [...new Set(L.map(e => e.lettre))];
+  z.querySelector(".lettres").innerHTML = lettres.map(x => `<button type="button" data-lettre="${x}">${x}</button>`).join("");
+  const ou = d => NIVEAUX.map(n => { const m = d.ou.filter(o => o.n === n); return m.length ? m.map(o => `<a href="#/${n.id}/${o.code}">${esc(n.onglet)} · ${o.code}</a>`).join("") : ""; }).join("");
+  let avant = "";
+  const zone = z.querySelector(".entrees");
+  zone.innerHTML = L.map(e => {
+    const t = !q && e.lettre !== avant ? `<h3 data-debut="${avant = e.lettre}">${e.lettre}</h3>` : "";
+    return t + `<article><h4>${esc(e.mot)}</h4>${e.defs.map(d => `<p>${typo(esc(d.def))}</p><div class="ou">${ou(d)}</div>`).join("")}</article>`;
+  }).join("");
+  if (window.boutonEcoute) zone.querySelectorAll("article").forEach(a => {
+    const x = window.boutonEcoute(() => a.querySelector("h4").textContent + ". " + [...a.querySelectorAll("p")].map(p => p.textContent).join(". ")); if (x) a.prepend(x);
+  });
+}
+
+/* ---------- Manuels : le même panneau que le glossaire ---------- */
+function panneauManuels(){
+  let z = document.getElementById("manuels");
+  if (z) return z;
+  z = document.createElement("aside"); z.id = "manuels"; z.className = "panneau"; z.hidden = true;
+  z.setAttribute("role", "dialog"); z.setAttribute("aria-label", "Mon manuel");
+  document.body.append(z);
+  z.addEventListener("click", e => { if (e.target.closest(".fermer")) fermerPanneaux(); });
+  return z;
+}
+function voirManuels(){
+  const id = location.hash.replace(/^#/, "").split("/")[1], ici = /^cap/.test(id) ? id : /^(seconde|premiere|terminale)$/.test(id) ? "bacPro" : "";
+  const L = [["cap1", "CAP 1re année"], ["cap2", "CAP 2e année"], ["bacPro", "Seconde · Première · Terminale bac pro"]].sort((a, b) => (b[0] === ici) - (a[0] === ici));
+  panneauManuels().innerHTML = `<header><h2>Mon manuel</h2><button type="button" class="fermer" aria-label="Fermer les manuels">Fermer</button></header>
+    <div class="entrees" tabindex="-1">${L.map(([k, public_]) => { const m = MANUELS[k]; return `<article class="manuel"><img src="${esc(m.couverture)}" alt="" loading="lazy" decoding="async">
+      <div><h4>${public_}</h4><p>${esc(m.titre)}</p><p class="boutiques"><a class="manuel-action" href="${esc(m.fnac)}" target="_blank" rel="noopener noreferrer" aria-label="Voir ce manuel sur Fnac">Fnac</a> <a class="manuel-action" href="${esc(m.amazon)}" target="_blank" rel="noopener noreferrer" aria-label="Voir ce manuel sur Amazon">Amazon</a></p></div></article>`; }).join("")}</div>`;
+}
+
+/* ---------- Ouverture et fermeture des panneaux ---------- */
+let avantPanneau = null;
+const panneauOuvert = () => document.querySelector(".panneau:not([hidden])");
+function ouvrirPanneau(nom, niv){
+  const z = nom === "manuels" ? panneauManuels() : panneauGlossaire(), autre = panneauOuvert();
+  if (!autre) avantPanneau = document.activeElement; else if (autre !== z) autre.hidden = true;
+  if (nom === "manuels") voirManuels(); else if (niv !== undefined) z.querySelector("select").value = niv;
+  z.hidden = false; document.body.classList.add("panneau-ouvert"); if (nom !== "manuels") voirGlossaire();
+  if (innerWidth >= 1024 && nom !== "manuels") z.querySelector("input").focus(); else z.querySelector(".fermer").focus();
+}
+function fermerPanneaux(){
+  const z = panneauOuvert(); if (!z) return;
+  z.hidden = true; document.body.classList.remove("panneau-ouvert"); if (avantPanneau && avantPanneau.isConnected) avantPanneau.focus();
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-panneau]"); if (!a) return;
+  e.preventDefault(); const o = panneauOuvert();
+  if (o && o.id === a.dataset.panneau && !a.dataset.niveau) fermerPanneaux(); else ouvrirPanneau(a.dataset.panneau, a.dataset.niveau);
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") fermerPanneaux(); });
+document.addEventListener("reglages-lecture", () => { const o = panneauOuvert(); if (o && o.id === "glossaire") voirGlossaire(); });
+
+/* ---------- Aiguillage, appelé par router() ---------- */
+function pageOutil(n, id, code, sousPage){
+  if (n && code && sousPage === "reviser") return pageReviser(n, code);
+  return null;
+}
+function brancherOutils(){
+  const r = document.querySelector("#app .revision"), [, id, code] = location.hash.replace(/^#/, "").split("/");
+  if (r) brancherRevision(r);
+  if (code === "mots") ouvrirPanneau("glossaire", id);
+  if (id === "manuels") ouvrirPanneau("manuels");
+}
+
+/* ---------- Hors connexion ---------- */
+if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "127.0.0.1"))
+  addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(e => console.warn("Hors connexion indisponible.", e)));
+function etatReseau(){
+  let b = document.getElementById("hors-ligne");
+  document.body.classList.toggle("sans-reseau", !navigator.onLine);
+  if (navigator.onLine) { if (b) b.remove(); return; }
+  if (!b) { b = document.createElement("p"); b.id = "hors-ligne"; b.setAttribute("role", "status"); b.textContent = "Hors connexion : dernière version enregistrée"; document.body.prepend(b); }
+}
+addEventListener("online", etatReseau); addEventListener("offline", etatReseau); etatReseau();

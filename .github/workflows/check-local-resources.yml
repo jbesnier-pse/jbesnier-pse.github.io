@@ -1,0 +1,16 @@
+name: Check local resources
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-local-resources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check local files referenced by the site
+        run: python3 scripts/check_local_resources.py
