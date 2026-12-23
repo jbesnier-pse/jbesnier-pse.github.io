@@ -149,7 +149,7 @@ UID:suivipse-02149dee3647f58f93c3116b8acdda0a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270118T101000
 DTEND;TZID=Europe/Paris:20270118T110500
-SUMMARY:EPC1 · A6
+SUMMARY:🖨️ EPC1 · A6
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : EVARS\nPrévu : A6\nSéance suivante :
   Eval a5/a6
@@ -159,7 +159,7 @@ UID:suivipse-760ce52c6e05bd56c277c7f3d487ad80@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270125T101000
 DTEND;TZID=Europe/Paris:20270125T110500
-SUMMARY:EPC1 · Eval a5/a6
+SUMMARY:🖨️ EPC1 · Eval a5/a6
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : A6\nPrévu : Eval a5/a6\nSéance suiva
  nte : B1
@@ -169,7 +169,7 @@ UID:suivipse-5d284ef92abffbb6fdfbd338050421b4@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270201T101000
 DTEND;TZID=Europe/Paris:20270201T110500
-SUMMARY:EPC1 · B1
+SUMMARY:🖨️ EPC1 · B1
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : Eval a5/a6\nPrévu : B1\nSéance suiva
  nte : B1/B2
@@ -179,7 +179,7 @@ UID:suivipse-3d88627f2deb033805425538ef860830@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270208T101000
 DTEND;TZID=Europe/Paris:20270208T110500
-SUMMARY:EPC1 · B1/B2
+SUMMARY:🖨️ EPC1 · B1/B2
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B1\nPrévu : B1/B2\nSéance suivante :
   B2
@@ -199,7 +199,7 @@ UID:suivipse-9a614d85b7ec64e7e4cfb9ff5a0c3b9f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270308T101000
 DTEND;TZID=Europe/Paris:20270308T110500
-SUMMARY:EPC1 · B2
+SUMMARY:🖨️ EPC1 · B2
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B2\nPrévu : B2\nSéance suivante : Ev
  al B1/B2
@@ -209,7 +209,7 @@ UID:suivipse-2f9f775381311fd6cc5576adea49a25d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270315T101000
 DTEND;TZID=Europe/Paris:20270315T110500
-SUMMARY:EPC1 · Eval B1/B2
+SUMMARY:🖨️ EPC1 · Eval B1/B2
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B2\nPrévu : Eval B1/B2\nSéance suiva
  nte : B3
@@ -219,7 +219,7 @@ UID:suivipse-0c27aca1265407028ec0e7231e133a80@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270322T101000
 DTEND;TZID=Europe/Paris:20270322T110500
-SUMMARY:EPC1 · B3
+SUMMARY:🖨️ EPC1 · B3
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : Eval B1/B2\nPrévu : B3\nSéance suiva
  nte : B3
@@ -229,7 +229,7 @@ UID:suivipse-f3d84de9906f750eb833dbbee1892c31@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270405T101000
 DTEND;TZID=Europe/Paris:20270405T110500
-SUMMARY:EPC1 · B3
+SUMMARY:🖨️ EPC1 · B3
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B3\nPrévu : B3\nSéance suivante : B4
 END:VEVENT
@@ -238,7 +238,7 @@ UID:suivipse-acd1ee22bbac9f7df0926597a626ad68@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270412T101000
 DTEND;TZID=Europe/Paris:20270412T110500
-SUMMARY:EPC1 · B4
+SUMMARY:🖨️ EPC1 · B4
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B3\nPrévu : B4\nSéance suivante : B4
 END:VEVENT
@@ -247,7 +247,7 @@ UID:suivipse-962c50707e7f532a4d4d1a7c4b9619cd@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270503T101000
 DTEND;TZID=Europe/Paris:20270503T110500
-SUMMARY:EPC1 · B4
+SUMMARY:🖨️ EPC1 · B4
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C1
 END:VEVENT
@@ -256,7 +256,7 @@ UID:suivipse-fa696602e2aae5956f90cc08dbe2d63b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270510T101000
 DTEND;TZID=Europe/Paris:20270510T110500
-SUMMARY:EPC1 · C1
+SUMMARY:🖨️ EPC1 · C1
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : B4\nPrévu : C1
 END:VEVENT
@@ -399,7 +399,7 @@ UID:suivipse-a5a1be2d76110db55e27cf2a6a4c5779@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20261218T110500
 DTEND;TZID=Europe/Paris:20261218T120000
-SUMMARY:EPC2 · D1 terminé (éval au prochain cours)
+SUMMARY:🖨️ EPC2 · D1 terminé (éval au prochain cours)
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : QCM C6/C7 + D1 situation\, act. 1-2 (v
  en. 11/12)\nCette séance : D1 terminé (éval au prochain cours)\nSéan
@@ -410,7 +410,7 @@ UID:suivipse-b2ebee65c1bb94932a81c42f69b42dca@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270108T110500
 DTEND;TZID=Europe/Paris:20270108T120000
-SUMMARY:EPC2 · D2 + QCM D1
+SUMMARY:🖨️ EPC2 · D2 + QCM D1
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : D1 terminé (éval au prochain cours)\
  nPrévu : D2 + QCM D1\nSéance suivante : CINEMA
@@ -430,7 +430,7 @@ UID:suivipse-c70797653e26230da579ca2134ba8690@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270212T110500
 DTEND;TZID=Europe/Paris:20270212T120000
-SUMMARY:EPC2 · D2
+SUMMARY:🖨️ EPC2 · D2
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : CINEMA\nPrévu : D2\nSéance suivante 
  : D3 + QCM D2
@@ -440,7 +440,7 @@ UID:suivipse-a93e62a53a71aaee9af2db392099a55f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270219T110500
 DTEND;TZID=Europe/Paris:20270219T120000
-SUMMARY:EPC2 · D3 + QCM D2
+SUMMARY:🖨️ EPC2 · D3 + QCM D2
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : D2\nPrévu : D3 + QCM D2\nSéance suiv
  ante : D3
@@ -460,7 +460,7 @@ UID:suivipse-4fb0caf19bf51c910270b338bb1b9309@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270416T110500
 DTEND;TZID=Europe/Paris:20270416T120000
-SUMMARY:EPC2 · EVARS
+SUMMARY:🖨️ EPC2 · EVARS
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : D3\nPrévu : EVARS\nSéance suivante :
   QCM D3 + révision CCF
@@ -470,7 +470,7 @@ UID:suivipse-382fe8300ad87a6b603aa6118eb031f5@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270514T110500
 DTEND;TZID=Europe/Paris:20270514T120000
-SUMMARY:EPC2 · QCM D3 + révision CCF
+SUMMARY:🖨️ EPC2 · QCM D3 + révision CCF
 LOCATION:G24 atel commerce
 DESCRIPTION:Séance précédente : EVARS\nPrévu : QCM D3 + révision CCF
  \nSéance suivante : CINEMA
@@ -613,7 +613,8 @@ UID:suivipse-6191c3c1e85f3efb782b64de86e1ec78@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20261216T101000
 DTEND;TZID=Europe/Paris:20261216T110500
-SUMMARY:OOL1 · Fin A6 (act. 3 + Proposer des solutions) / A7 situation
+SUMMARY:🖨️ OOL1 · Fin A6 (act. 3 + Proposer des solutions) / A7 sit
+ uation
 LOCATION:G33
 DESCRIPTION:Séance précédente : A6 situation + act. 1-2\nCette séance
   : Fin A6 (act. 3 + Proposer des solutions) / A7 situation\nSéance suiv
@@ -624,7 +625,7 @@ UID:suivipse-6b436e821c6348bac3666dbff9832369@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270106T101000
 DTEND;TZID=Europe/Paris:20270106T110500
-SUMMARY:OOL1 · Éval A4/A5/A6 / suite A7
+SUMMARY:🖨️ OOL1 · Éval A4/A5/A6 / suite A7
 LOCATION:G33
 DESCRIPTION:Séance précédente : Fin A6 (act. 3 + Proposer des solution
  s) / A7 situation\nPrévu : Éval A4/A5/A6 / suite A7\nSéance suivante 
@@ -663,7 +664,7 @@ UID:suivipse-7945c8c0ff02417e5fc2a0ea224ddf96@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270310T101000
 DTEND;TZID=Europe/Paris:20270310T110500
-SUMMARY:OOL1 · B2
+SUMMARY:🖨️ OOL1 · B2
 LOCATION:G33
 DESCRIPTION:Séance précédente : B2\nPrévu : B2\nSéance suivante : Ev
  al B1/B2
@@ -673,7 +674,7 @@ UID:suivipse-aa26e59373d92a1fd2115fd63914c37c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270317T101000
 DTEND;TZID=Europe/Paris:20270317T110500
-SUMMARY:OOL1 · Eval B1/B2
+SUMMARY:🖨️ OOL1 · Eval B1/B2
 LOCATION:G33
 DESCRIPTION:Séance précédente : B2\nPrévu : Eval B1/B2\nSéance suiva
  nte : B3
@@ -683,7 +684,7 @@ UID:suivipse-0444c1472338bb9b9a109ad071086592@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270324T101000
 DTEND;TZID=Europe/Paris:20270324T110500
-SUMMARY:OOL1 · B3
+SUMMARY:🖨️ OOL1 · B3
 LOCATION:G33
 DESCRIPTION:Séance précédente : Eval B1/B2\nPrévu : B3\nSéance suiva
  nte : B3
@@ -693,7 +694,7 @@ UID:suivipse-4964eb97aee641f81ed275fba48ae3ff@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270331T101000
 DTEND;TZID=Europe/Paris:20270331T110500
-SUMMARY:OOL1 · B3
+SUMMARY:🖨️ OOL1 · B3
 LOCATION:G33
 DESCRIPTION:Séance précédente : B3\nPrévu : B3\nSéance suivante : B4
 END:VEVENT
@@ -702,7 +703,7 @@ UID:suivipse-2448b43c5eb702d8bfd895cb3577f743@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270407T101000
 DTEND;TZID=Europe/Paris:20270407T110500
-SUMMARY:OOL1 · B4
+SUMMARY:🖨️ OOL1 · B4
 LOCATION:G33
 DESCRIPTION:Séance précédente : B3\nPrévu : B4\nSéance suivante : B4
 END:VEVENT
@@ -711,7 +712,7 @@ UID:suivipse-d1ef8a49cf4c1b0088b0af5c33d63af1@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270414T101000
 DTEND;TZID=Europe/Paris:20270414T110500
-SUMMARY:OOL1 · B4
+SUMMARY:🖨️ OOL1 · B4
 LOCATION:G33
 DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C1
 END:VEVENT
@@ -720,7 +721,7 @@ UID:suivipse-4bb471902e313b37e7756154aecd7c6b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270505T101000
 DTEND;TZID=Europe/Paris:20270505T110500
-SUMMARY:OOL1 · C1
+SUMMARY:🖨️ OOL1 · C1
 LOCATION:G33
 DESCRIPTION:Séance précédente : B4\nPrévu : C1\nSéance suivante : C1
 END:VEVENT
@@ -838,7 +839,7 @@ UID:suivipse-d93442d8b59ea306d2bf43b481c6ce01@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270105T110500
 DTEND;TZID=Europe/Paris:20270105T120000
-SUMMARY:OOL2 · C7
+SUMMARY:🖨️ OOL2 · C7
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C6 act. 2-4\nPrévu : C7\nSéance suiv
  ante : Éval C6/C7
@@ -848,7 +849,7 @@ UID:suivipse-c38dd57b466066678ed0cf7a1ab56397@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270112T110500
 DTEND;TZID=Europe/Paris:20270112T120000
-SUMMARY:OOL2 · Éval C6/C7
+SUMMARY:🖨️ OOL2 · Éval C6/C7
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C7\nPrévu : Éval C6/C7\nSéance suiv
  ante : D1
@@ -868,7 +869,7 @@ UID:suivipse-35bd0c3b022d39caf63adb6d4ea4ecb3@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270126T110500
 DTEND;TZID=Europe/Paris:20270126T120000
-SUMMARY:OOL2 · D2
+SUMMARY:🖨️ OOL2 · D2
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : D1\nPrévu : D2\nSéance suivante : D3
 END:VEVENT
@@ -877,7 +878,7 @@ UID:suivipse-35f4501b2703ce26ec9ea0bf3ea8959c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270202T110500
 DTEND;TZID=Europe/Paris:20270202T120000
-SUMMARY:OOL2 · D3
+SUMMARY:🖨️ OOL2 · D3
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : D2\nPrévu : D3\nSéance suivante : li
  bre
@@ -1098,7 +1099,7 @@ UID:suivipse-3342a229845f0873b1ff6b33d117a4bc@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270112T150000
 DTEND;TZID=Europe/Paris:20270112T155500
-SUMMARY:2PM2C · A5
+SUMMARY:🖨️ 2PM2C · A5
 LOCATION:A09
 DESCRIPTION:Séance précédente : A5\nPrévu : A5\nSéance suivante : Ev
  al A5
@@ -1108,7 +1109,7 @@ UID:suivipse-1032c6977ede2a2ab3f34fc600fc701f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270119T150000
 DTEND;TZID=Europe/Paris:20270119T155500
-SUMMARY:2PM2C · Eval A5
+SUMMARY:🖨️ 2PM2C · Eval A5
 LOCATION:A09
 DESCRIPTION:Séance précédente : A5\nPrévu : Eval A5\nSéance suivante
   : B1
@@ -1128,7 +1129,7 @@ UID:suivipse-fa948f0ffc1cf73b3ded913bee0b4d67@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270216T150000
 DTEND;TZID=Europe/Paris:20270216T155500
-SUMMARY:2PM2C · B1
+SUMMARY:🖨️ 2PM2C · B1
 LOCATION:A09
 DESCRIPTION:Séance précédente : B1\nPrévu : B1\nSéance suivante : B2
 END:VEVENT
@@ -1137,7 +1138,7 @@ UID:suivipse-e21fcc330d13c5cbd2d10b996a4c66a6@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270309T150000
 DTEND;TZID=Europe/Paris:20270309T155500
-SUMMARY:2PM2C · B2
+SUMMARY:🖨️ 2PM2C · B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : B1\nPrévu : B2\nSéance suivante : Fi
  n B2 + éval flash B1/B2
@@ -1147,7 +1148,7 @@ UID:suivipse-94fa13180c599bb8f5bf706ef084c6b2@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270323T150000
 DTEND;TZID=Europe/Paris:20270323T155500
-SUMMARY:2PM2C · Fin B2 + éval flash B1/B2
+SUMMARY:🖨️ 2PM2C · Fin B2 + éval flash B1/B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : B2\nPrévu : Fin B2 + éval flash B1/B
  2\nSéance suivante : C1
@@ -1157,7 +1158,7 @@ UID:suivipse-7ba3a2533c95cbe5cd9fcdbdff031c20@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270330T150000
 DTEND;TZID=Europe/Paris:20270330T155500
-SUMMARY:2PM2C · C1
+SUMMARY:🖨️ 2PM2C · C1
 LOCATION:A09
 DESCRIPTION:Séance précédente : Fin B2 + éval flash B1/B2\nPrévu : C
  1\nSéance suivante : C1
@@ -1176,7 +1177,7 @@ UID:suivipse-02d90275e62f886486bc5f3528ae3024@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270413T150000
 DTEND;TZID=Europe/Paris:20270413T155500
-SUMMARY:2PM2C · C1
+SUMMARY:🖨️ 2PM2C · C1
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1\nPrévu : C1\nSéance suivante : C2
 END:VEVENT
@@ -1185,7 +1186,7 @@ UID:suivipse-530efe83f31b71cfd7994c7ea6566ace@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270504T150000
 DTEND;TZID=Europe/Paris:20270504T155500
-SUMMARY:2PM2C · C2
+SUMMARY:🖨️ 2PM2C · C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1\nPrévu : C2\nSéance suivante : C2
 END:VEVENT
@@ -1194,7 +1195,7 @@ UID:suivipse-e9fdc2b81619c3a8ef9f5e0b91e7c9b8@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270511T150000
 DTEND;TZID=Europe/Paris:20270511T155500
-SUMMARY:2PM2C · C2
+SUMMARY:🖨️ 2PM2C · C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C2\nPrévu : C2\nSéance suivante : Ev
  al C1/C2
@@ -1204,7 +1205,7 @@ UID:suivipse-39c115d570994a204f00f982acab4c6c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270518T150000
 DTEND;TZID=Europe/Paris:20270518T155500
-SUMMARY:2PM2C · Eval C1/C2
+SUMMARY:🖨️ 2PM2C · Eval C1/C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C2\nPrévu : Eval C1/C2
 END:VEVENT
@@ -1344,8 +1345,8 @@ UID:suivipse-41f75cd6c535431ac45cab97aee0adf2@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270111T090000
 DTEND;TZID=Europe/Paris:20270111T095500
-SUMMARY:2PCIEL A · A5 act. 5-6 (sans tableau comparatif ni Proposer des 
- solutions)
+SUMMARY:🖨️ 2PCIEL A · A5 act. 5-6 (sans tableau comparatif ni Propo
+ ser des solutions)
 LOCATION:A09
 DESCRIPTION:Séance précédente : A5 act. 3-4\nPrévu : A5 act. 5-6 (san
  s tableau comparatif ni Proposer des solutions)\nSéance suivante : Éva
@@ -1356,7 +1357,7 @@ UID:suivipse-7cc3861fe43b90578f0710b7c4d5b6ea@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270118T090000
 DTEND;TZID=Europe/Paris:20270118T095500
-SUMMARY:2PCIEL A · Éval A5 + B1 situation
+SUMMARY:🖨️ 2PCIEL A · Éval A5 + B1 situation
 LOCATION:A09
 DESCRIPTION:Séance précédente : A5 act. 5-6 (sans tableau comparatif n
  i Proposer des solutions)\nPrévu : Éval A5 + B1 situation\nSéance sui
@@ -1377,7 +1378,7 @@ UID:suivipse-53641542695f1a13c41a5285836bf16a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270201T090000
 DTEND;TZID=Europe/Paris:20270201T095500
-SUMMARY:2PCIEL A · Fin B1
+SUMMARY:🖨️ 2PCIEL A · Fin B1
 LOCATION:A09
 DESCRIPTION:Séance précédente : B1\nPrévu : Fin B1\nSéance suivante 
  : B2
@@ -1387,7 +1388,7 @@ UID:suivipse-e404e11aa5129c4789a4ff37c53e3bf0@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270208T090000
 DTEND;TZID=Europe/Paris:20270208T095500
-SUMMARY:2PCIEL A · B2
+SUMMARY:🖨️ 2PCIEL A · B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : Fin B1\nPrévu : B2\nSéance suivante 
  : Fin B2
@@ -1397,7 +1398,7 @@ UID:suivipse-23b40589500aab526edc27fef495b67b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270215T090000
 DTEND;TZID=Europe/Paris:20270215T095500
-SUMMARY:2PCIEL A · Fin B2
+SUMMARY:🖨️ 2PCIEL A · Fin B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : B2\nPrévu : Fin B2\nSéance suivante 
  : Éval B1/B2 / C1 situation
@@ -1407,7 +1408,7 @@ UID:suivipse-52aff08b3cb3ff95808f98b276b9d68a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270308T090000
 DTEND;TZID=Europe/Paris:20270308T095500
-SUMMARY:2PCIEL A · Éval B1/B2 / C1 situation
+SUMMARY:🖨️ 2PCIEL A · Éval B1/B2 / C1 situation
 LOCATION:A09
 DESCRIPTION:Séance précédente : Fin B2\nPrévu : Éval B1/B2 / C1 situ
  ation\nSéance suivante : C1
@@ -1417,7 +1418,7 @@ UID:suivipse-19538484f7c69cd381dc53621108f74d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270315T090000
 DTEND;TZID=Europe/Paris:20270315T095500
-SUMMARY:2PCIEL A · C1
+SUMMARY:🖨️ 2PCIEL A · C1
 LOCATION:A09
 DESCRIPTION:Séance précédente : Éval B1/B2 / C1 situation\nPrévu : C
  1\nSéance suivante : C1/C2
@@ -1427,7 +1428,7 @@ UID:suivipse-fa20b6648735e74db2dfd669ac4ebeae@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270322T090000
 DTEND;TZID=Europe/Paris:20270322T095500
-SUMMARY:2PCIEL A · C1/C2
+SUMMARY:🖨️ 2PCIEL A · C1/C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1\nPrévu : C1/C2\nSéance suivante :
   C2
@@ -1437,7 +1438,7 @@ UID:suivipse-a139918dc5c9a76b072becbf90d57fad@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270405T090000
 DTEND;TZID=Europe/Paris:20270405T095500
-SUMMARY:2PCIEL A · C2
+SUMMARY:🖨️ 2PCIEL A · C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1/C2\nPrévu : C2\nSéance suivante :
   Fin C2 + éval flash C1/C2
@@ -1447,7 +1448,7 @@ UID:suivipse-7a63d706ea892f540f893c467c702ccd@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270503T090000
 DTEND;TZID=Europe/Paris:20270503T095500
-SUMMARY:2PCIEL A · Fin C2 + éval flash C1/C2
+SUMMARY:🖨️ 2PCIEL A · Fin C2 + éval flash C1/C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C2\nPrévu : Fin C2 + éval flash C1/C
  2
@@ -1601,8 +1602,8 @@ UID:suivipse-7389ccd7e77a246b908953cd246ee3e0@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270108T135000
 DTEND;TZID=Europe/Paris:20270108T144500
-SUMMARY:2PCIEL B · Fin A5 (act. 6 + Proposer des solutions) / B1 situati
- on
+SUMMARY:🖨️ 2PCIEL B · Fin A5 (act. 6 + Proposer des solutions) / B1
+  situation
 LOCATION:A09
 DESCRIPTION:Séance précédente : A5 act. 4-5 (act. 5 faite) · tableau 
  comparatif à faire\nPrévu : Fin A5 (act. 6 + Proposer des solutions) /
@@ -1613,7 +1614,7 @@ UID:suivipse-4cb6147b5cbb8e4b0627529bdb75e212@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270115T135000
 DTEND;TZID=Europe/Paris:20270115T144500
-SUMMARY:2PCIEL B · Éval A4/A5 (30 min) / B1 (suite)
+SUMMARY:🖨️ 2PCIEL B · Éval A4/A5 (30 min) / B1 (suite)
 LOCATION:A09
 DESCRIPTION:Séance précédente : Fin A5 (act. 6 + Proposer des solution
  s) / B1 situation\nPrévu : Éval A4/A5 (30 min) / B1 (suite)\nSéance s
@@ -1634,7 +1635,7 @@ UID:suivipse-763bdbdcb77ac6f9fdd90fefdd2b023a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270129T135000
 DTEND;TZID=Europe/Paris:20270129T144500
-SUMMARY:2PCIEL B · B1
+SUMMARY:🖨️ 2PCIEL B · B1
 LOCATION:A09
 DESCRIPTION:Séance précédente : B1\nPrévu : B1\nSéance suivante : B2
 END:VEVENT
@@ -1643,7 +1644,7 @@ UID:suivipse-78f8c3b90a67f6258224ce3e036aaf40@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270205T135000
 DTEND;TZID=Europe/Paris:20270205T144500
-SUMMARY:2PCIEL B · B2
+SUMMARY:🖨️ 2PCIEL B · B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : B1\nPrévu : B2\nSéance suivante : B2
 END:VEVENT
@@ -1652,7 +1653,7 @@ UID:suivipse-f35aea84b3f381181f7ba811a9a86f65@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270212T135000
 DTEND;TZID=Europe/Paris:20270212T144500
-SUMMARY:2PCIEL B · B2
+SUMMARY:🖨️ 2PCIEL B · B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : B2\nPrévu : B2\nSéance suivante : Ev
  al B1/B2
@@ -1662,7 +1663,7 @@ UID:suivipse-73e23206c9ce771ccf5341922fb2d2fa@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270219T135000
 DTEND;TZID=Europe/Paris:20270219T144500
-SUMMARY:2PCIEL B · Eval B1/B2
+SUMMARY:🖨️ 2PCIEL B · Eval B1/B2
 LOCATION:A09
 DESCRIPTION:Séance précédente : B2\nPrévu : Eval B1/B2\nSéance suiva
  nte : C1
@@ -1672,7 +1673,7 @@ UID:suivipse-4fbead97aa981d9ddcae670e05dd3fef@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270312T135000
 DTEND;TZID=Europe/Paris:20270312T144500
-SUMMARY:2PCIEL B · C1
+SUMMARY:🖨️ 2PCIEL B · C1
 LOCATION:A09
 DESCRIPTION:Séance précédente : Eval B1/B2\nPrévu : C1\nSéance suiva
  nte : C1
@@ -1682,7 +1683,7 @@ UID:suivipse-66e40d44717f82d2ec13c33439fedf06@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270319T135000
 DTEND;TZID=Europe/Paris:20270319T144500
-SUMMARY:2PCIEL B · C1
+SUMMARY:🖨️ 2PCIEL B · C1
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1\nPrévu : C1\nSéance suivante : C1
  /C2
@@ -1692,7 +1693,7 @@ UID:suivipse-e5699e4609fe1aa67c06cf0dc7e83b00@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270326T135000
 DTEND;TZID=Europe/Paris:20270326T144500
-SUMMARY:2PCIEL B · C1/C2
+SUMMARY:🖨️ 2PCIEL B · C1/C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1\nPrévu : C1/C2\nSéance suivante :
   Fin C2 + éval flash C1/C2
@@ -1702,7 +1703,7 @@ UID:suivipse-266df71ebe0e631c2e4abe01e9a2e2fd@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270402T135000
 DTEND;TZID=Europe/Paris:20270402T144500
-SUMMARY:2PCIEL B · Fin C2 + éval flash C1/C2
+SUMMARY:🖨️ 2PCIEL B · Fin C2 + éval flash C1/C2
 LOCATION:A09
 DESCRIPTION:Séance précédente : C1/C2\nPrévu : Fin C2 + éval flash C
  1/C2\nSéance suivante : Journée de l'air
@@ -1853,7 +1854,7 @@ UID:suivipse-032e683faf08a5971eeb2d362081c91c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20261218T125500
 DTEND;TZID=Europe/Paris:20261218T135000
-SUMMARY:1PCIEL A · B4 terminé
+SUMMARY:🖨️ 1PCIEL A · B4 terminé
 LOCATION:D11
 DESCRIPTION:Séance précédente : B4\nCette séance : B4 terminé\nSéan
  ce suivante : C3 situation (15 min) / éval B3/B4
@@ -1863,7 +1864,7 @@ UID:suivipse-a20d9b7e4003261024c2ee274531e45a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270108T125500
 DTEND;TZID=Europe/Paris:20270108T135000
-SUMMARY:1PCIEL A · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PCIEL A · C3 situation (15 min) / éval B3/B4
 LOCATION:D11
 DESCRIPTION:Séance précédente : B4 terminé\nPrévu : C3 situation (15
   min) / éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (d
@@ -1874,7 +1875,8 @@ UID:suivipse-b1163546db9bd6f42f511df251bf192d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270115T125500
 DTEND;TZID=Europe/Paris:20270115T135000
-SUMMARY:1PCIEL A · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PCIEL A · C3 tableau en binôme + bilan (début C4 si l
+ e temps)
 LOCATION:D11
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -1906,7 +1908,7 @@ UID:suivipse-59be1ee548deea6f06c26b9eda83ec7f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270514T125500
 DTEND;TZID=Europe/Paris:20270514T135000
-SUMMARY:1PCIEL A · Fin C4
+SUMMARY:🖨️ 1PCIEL A · Fin C4
 LOCATION:D11
 DESCRIPTION:Séance précédente : Journée de l'air\nPrévu : Fin C4\nS
  éance suivante : C5
@@ -1916,7 +1918,7 @@ UID:suivipse-4cf97d8112fbcd160583d05d4aa78e9c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270521T125500
 DTEND;TZID=Europe/Paris:20270521T135000
-SUMMARY:1PCIEL A · C5
+SUMMARY:🖨️ 1PCIEL A · C5
 LOCATION:D11
 DESCRIPTION:Séance précédente : Fin C4\nPrévu : C5\nSéance suivante 
  : C5
@@ -1935,7 +1937,7 @@ UID:suivipse-8837d9ad0965e58c4af5d1e2f7192634@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270604T125500
 DTEND;TZID=Europe/Paris:20270604T135000
-SUMMARY:1PCIEL A · C5
+SUMMARY:🖨️ 1PCIEL A · C5
 LOCATION:D11
 DESCRIPTION:Séance précédente : C5\nPrévu : C5\nSéance suivante : Ev
  al c3/c4/C5
@@ -1945,7 +1947,7 @@ UID:suivipse-d705d46c301ad0005885638f09f87590@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270611T125500
 DTEND;TZID=Europe/Paris:20270611T135000
-SUMMARY:1PCIEL A · Eval c3/c4/C5
+SUMMARY:🖨️ 1PCIEL A · Eval c3/c4/C5
 LOCATION:D11
 DESCRIPTION:Séance précédente : C5\nPrévu : Eval c3/c4/C5\nSéance su
  ivante : C6
@@ -1955,7 +1957,7 @@ UID:suivipse-de564735fe5c63d93f833525c0fc8281@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270618T125500
 DTEND;TZID=Europe/Paris:20270618T135000
-SUMMARY:1PCIEL A · C6
+SUMMARY:🖨️ 1PCIEL A · C6
 LOCATION:D11
 DESCRIPTION:Séance précédente : Eval c3/c4/C5\nPrévu : C6
 END:VEVENT
@@ -2076,7 +2078,7 @@ UID:suivipse-19f5b358de2e47053ca777534a239460@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20261214T125500
 DTEND;TZID=Europe/Paris:20261214T135000
-SUMMARY:1PCIEL B · B4 act. 1-2 + début act. 3 (vidéo)
+SUMMARY:🖨️ 1PCIEL B · B4 act. 1-2 + début act. 3 (vidéo)
 LOCATION:A08
 DESCRIPTION:Séance précédente : Fin B3 / B4 situation + act. 1 (vidéo
  \, q. 3 p. 65)\nCette séance : B4 act. 1-2 + début act. 3 (vidéo)\nS
@@ -2087,7 +2089,7 @@ UID:suivipse-af7933d29c5d0fbb9cae1f92b2fbba23@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270104T125500
 DTEND;TZID=Europe/Paris:20270104T135000
-SUMMARY:1PCIEL B · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PCIEL B · C3 situation (15 min) / éval B3/B4
 LOCATION:A08
 DESCRIPTION:Séance précédente : B4 act. 1-2 + début act. 3 (vidéo)\n
  Prévu : C3 situation (15 min) / éval B3/B4\nSéance suivante : C3 tabl
@@ -2098,7 +2100,8 @@ UID:suivipse-68c5f57c160e7b01788ab090fce57ff2@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270111T125500
 DTEND;TZID=Europe/Paris:20270111T135000
-SUMMARY:1PCIEL B · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PCIEL B · C3 tableau en binôme + bilan (début C4 si l
+ e temps)
 LOCATION:A08
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -2119,7 +2122,7 @@ UID:suivipse-3c052e8b53a2ccf606d3a1af75860d2f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270405T125500
 DTEND;TZID=Europe/Paris:20270405T135000
-SUMMARY:1PCIEL B · C4
+SUMMARY:🖨️ 1PCIEL B · C4
 LOCATION:A08
 DESCRIPTION:Séance précédente : C4 (séance 1)\nPrévu : C4\nSéance s
  uivante : C5
@@ -2129,7 +2132,7 @@ UID:suivipse-c1c8be3cf20f9707b12c489f6a6d3e04@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270503T125500
 DTEND;TZID=Europe/Paris:20270503T135000
-SUMMARY:1PCIEL B · C5
+SUMMARY:🖨️ 1PCIEL B · C5
 LOCATION:A08
 DESCRIPTION:Séance précédente : C4\nPrévu : C5\nSéance suivante : C5
 END:VEVENT
@@ -2157,7 +2160,7 @@ UID:suivipse-c6df89e8c002dd9eb55339a48b81845a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270531T125500
 DTEND;TZID=Europe/Paris:20270531T135000
-SUMMARY:1PCIEL B · Fin C5
+SUMMARY:🖨️ 1PCIEL B · Fin C5
 LOCATION:A08
 DESCRIPTION:Séance précédente : C5\nPrévu : Fin C5\nSéance suivante 
  : Eval c3/c4/C5
@@ -2167,7 +2170,7 @@ UID:suivipse-b67ce410030fb75d12803af89aaa7ec0@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270607T125500
 DTEND;TZID=Europe/Paris:20270607T135000
-SUMMARY:1PCIEL B · Eval c3/c4/C5
+SUMMARY:🖨️ 1PCIEL B · Eval c3/c4/C5
 LOCATION:A08
 DESCRIPTION:Séance précédente : Fin C5\nPrévu : Eval c3/c4/C5\nSéanc
  e suivante : C6
@@ -2177,7 +2180,7 @@ UID:suivipse-efd6d8e882bb4ed14d5d0a437681f545@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270614T125500
 DTEND;TZID=Europe/Paris:20270614T135000
-SUMMARY:1PCIEL B · C6
+SUMMARY:🖨️ 1PCIEL B · C6
 LOCATION:A08
 DESCRIPTION:Séance précédente : Eval c3/c4/C5\nPrévu : C6
 END:VEVENT
@@ -2306,7 +2309,7 @@ UID:suivipse-d2990742ac46f0b120945c2a78eda370@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270122T155500
 DTEND;TZID=Europe/Paris:20270122T165000
-SUMMARY:1PAGORA1 · B4
+SUMMARY:🖨️ 1PAGORA1 · B4
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C3
   situation (15 min) / éval B3/B4
@@ -2316,7 +2319,7 @@ UID:suivipse-5da0f57cf5b75c89686aa16b3dd8c2ca@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270129T155500
 DTEND;TZID=Europe/Paris:20270129T165000
-SUMMARY:1PAGORA1 · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PAGORA1 · C3 situation (15 min) / éval B3/B4
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
  éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
@@ -2327,7 +2330,8 @@ UID:suivipse-7dc4aed19382cb6088075b4c4c004f5d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270205T155500
 DTEND;TZID=Europe/Paris:20270205T165000
-SUMMARY:1PAGORA1 · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PAGORA1 · C3 tableau en binôme + bilan (début C4 si l
+ e temps)
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -2348,7 +2352,7 @@ UID:suivipse-d06586eed908751695ee41658d295aa0@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270219T155500
 DTEND;TZID=Europe/Paris:20270219T165000
-SUMMARY:1PAGORA1 · C4
+SUMMARY:🖨️ 1PAGORA1 · C4
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C4\nPrévu : C4\nSéance suivante : C5
 END:VEVENT
@@ -2357,7 +2361,7 @@ UID:suivipse-7964b8faa6082139e946acf6babca4b8@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270312T155500
 DTEND;TZID=Europe/Paris:20270312T165000
-SUMMARY:1PAGORA1 · C5
+SUMMARY:🖨️ 1PAGORA1 · C5
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C4\nPrévu : C5\nSéance suivante : C5
 END:VEVENT
@@ -2384,7 +2388,7 @@ UID:suivipse-c1bccfc028b77df3476d5aa50c96e8ee@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270402T155500
 DTEND;TZID=Europe/Paris:20270402T165000
-SUMMARY:1PAGORA1 · C5
+SUMMARY:🖨️ 1PAGORA1 · C5
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C5\nPrévu : C5\nSéance suivante : Ev
  al c3/c4/C5
@@ -2394,7 +2398,7 @@ UID:suivipse-7bbaa9781891565b427b0dc97f10fb0d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270409T155500
 DTEND;TZID=Europe/Paris:20270409T165000
-SUMMARY:1PAGORA1 · Eval c3/c4/C5
+SUMMARY:🖨️ 1PAGORA1 · Eval c3/c4/C5
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : C5\nPrévu : Eval c3/c4/C5\nSéance su
  ivante : C6
@@ -2404,7 +2408,7 @@ UID:suivipse-e744b3acd858c8a46b9201273a9a4b9e@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270416T155500
 DTEND;TZID=Europe/Paris:20270416T165000
-SUMMARY:1PAGORA1 · C6
+SUMMARY:🖨️ 1PAGORA1 · C6
 LOCATION:G22 info
 DESCRIPTION:Séance précédente : Eval c3/c4/C5\nPrévu : C6\nSéance su
  ivante : C6
@@ -2543,7 +2547,7 @@ UID:suivipse-a4d13c4e0aecbe3cc5330e277b6063c7@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270126T090000
 DTEND;TZID=Europe/Paris:20270126T095500
-SUMMARY:1PAGORA2 · B4
+SUMMARY:🖨️ 1PAGORA2 · B4
 LOCATION:G32
 DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C3
   situation (15 min) / éval B3/B4
@@ -2553,7 +2557,7 @@ UID:suivipse-0e3aaa42efd2fca54a940522b3f3be7c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270202T090000
 DTEND;TZID=Europe/Paris:20270202T095500
-SUMMARY:1PAGORA2 · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PAGORA2 · C3 situation (15 min) / éval B3/B4
 LOCATION:G32
 DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
  éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
@@ -2564,7 +2568,8 @@ UID:suivipse-b7cb40acf1f6f50a340b02b2d61cedde@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270209T090000
 DTEND;TZID=Europe/Paris:20270209T095500
-SUMMARY:1PAGORA2 · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PAGORA2 · C3 tableau en binôme + bilan (début C4 si l
+ e temps)
 LOCATION:G32
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -2585,7 +2590,7 @@ UID:suivipse-0f952799b9cd3fccb7419e8328a61909@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270309T090000
 DTEND;TZID=Europe/Paris:20270309T095500
-SUMMARY:1PAGORA2 · C4
+SUMMARY:🖨️ 1PAGORA2 · C4
 LOCATION:G32
 DESCRIPTION:Séance précédente : C4\nPrévu : C4\nSéance suivante : C5
 END:VEVENT
@@ -2594,7 +2599,7 @@ UID:suivipse-3ed6240c5c7888e55e423adf43196536@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270316T090000
 DTEND;TZID=Europe/Paris:20270316T095500
-SUMMARY:1PAGORA2 · C5
+SUMMARY:🖨️ 1PAGORA2 · C5
 LOCATION:G32
 DESCRIPTION:Séance précédente : C4\nPrévu : C5\nSéance suivante : C5
 END:VEVENT
@@ -2621,7 +2626,7 @@ UID:suivipse-39d399d3e1f6429cf66eb4909bbd825b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270406T090000
 DTEND;TZID=Europe/Paris:20270406T095500
-SUMMARY:1PAGORA2 · C5
+SUMMARY:🖨️ 1PAGORA2 · C5
 LOCATION:G32
 DESCRIPTION:Séance précédente : C5\nPrévu : C5\nSéance suivante : Ev
  al c3/c4/C5
@@ -2631,7 +2636,7 @@ UID:suivipse-f145a90a0dfa166deaad89b84666a13d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270413T090000
 DTEND;TZID=Europe/Paris:20270413T095500
-SUMMARY:1PAGORA2 · Eval c3/c4/C5
+SUMMARY:🖨️ 1PAGORA2 · Eval c3/c4/C5
 LOCATION:G32
 DESCRIPTION:Séance précédente : C5\nPrévu : Eval c3/c4/C5\nSéance su
  ivante : C6
@@ -2641,7 +2646,7 @@ UID:suivipse-7323699e979129ea1024fb7e601c9b23@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270504T090000
 DTEND;TZID=Europe/Paris:20270504T095500
-SUMMARY:1PAGORA2 · C6
+SUMMARY:🖨️ 1PAGORA2 · C6
 LOCATION:G32
 DESCRIPTION:Séance précédente : Eval c3/c4/C5\nPrévu : C6\nSéance su
  ivante : C6
@@ -2793,7 +2798,7 @@ UID:suivipse-229854a5e9cb21943de73d3a4b6e0dc1@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270202T135000
 DTEND;TZID=Europe/Paris:20270202T144500
-SUMMARY:1PMA · B4
+SUMMARY:🖨️ 1PMA · B4
 LOCATION:G32
 DESCRIPTION:Séance précédente : B4 fin act. 1 + act. 2 + début act. 3
   (fiche 61)\nPrévu : B4\nSéance suivante : C3 situation (15 min) / év
@@ -2804,7 +2809,7 @@ UID:suivipse-837e19dd06134d6cffd5c169bc76d485@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270209T135000
 DTEND;TZID=Europe/Paris:20270209T144500
-SUMMARY:1PMA · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PMA · C3 situation (15 min) / éval B3/B4
 LOCATION:G32
 DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
  éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
@@ -2815,7 +2820,8 @@ UID:suivipse-24cfaf7ed6425464bca7cf4d0fa06f56@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270216T135000
 DTEND;TZID=Europe/Paris:20270216T144500
-SUMMARY:1PMA · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PMA · C3 tableau en binôme + bilan (début C4 si le te
+ mps)
 LOCATION:G32
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -2836,7 +2842,7 @@ UID:suivipse-42a6b7e22e84caba9da520b9bbeafdf1@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270316T135000
 DTEND;TZID=Europe/Paris:20270316T144500
-SUMMARY:1PMA · C4
+SUMMARY:🖨️ 1PMA · C4
 LOCATION:G32
 DESCRIPTION:Séance précédente : C4\nPrévu : C4\nSéance suivante : C5
 END:VEVENT
@@ -2845,7 +2851,7 @@ UID:suivipse-53d118734a077c59ff0e7143f1b8e212@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270323T135000
 DTEND;TZID=Europe/Paris:20270323T144500
-SUMMARY:1PMA · C5
+SUMMARY:🖨️ 1PMA · C5
 LOCATION:G32
 DESCRIPTION:Séance précédente : C4\nPrévu : C5\nSéance suivante : C5
 END:VEVENT
@@ -2863,7 +2869,7 @@ UID:suivipse-1609155169c082811dde50224858d49a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270406T135000
 DTEND;TZID=Europe/Paris:20270406T144500
-SUMMARY:1PMA · C5
+SUMMARY:🖨️ 1PMA · C5
 LOCATION:G32
 DESCRIPTION:Séance précédente : C5\nPrévu : C5\nSéance suivante : Fi
  n C5 + éval flash C3/C4/C5
@@ -2873,7 +2879,7 @@ UID:suivipse-363dacee10425665825f31ea8591d1d7@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270504T135000
 DTEND;TZID=Europe/Paris:20270504T144500
-SUMMARY:1PMA · Fin C5 + éval flash C3/C4/C5
+SUMMARY:🖨️ 1PMA · Fin C5 + éval flash C3/C4/C5
 LOCATION:G32
 DESCRIPTION:Séance précédente : C5\nPrévu : Fin C5 + éval flash C3/C
  4/C5\nSéance suivante : C6
@@ -2883,7 +2889,7 @@ UID:suivipse-e8a71f33b5de4c08cfdd8c639596c9bd@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270511T135000
 DTEND;TZID=Europe/Paris:20270511T144500
-SUMMARY:1PMA · C6
+SUMMARY:🖨️ 1PMA · C6
 LOCATION:G32
 DESCRIPTION:Séance précédente : Fin C5 + éval flash C3/C4/C5\nPrévu 
  : C6\nSéance suivante : C6
@@ -3023,7 +3029,7 @@ UID:suivipse-7cb6ff84a80129f8addba067985a343b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270126T101000
 DTEND;TZID=Europe/Paris:20270126T110500
-SUMMARY:1PM2C · B4
+SUMMARY:🖨️ 1PM2C · B4
 LOCATION:D02
 DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C3
   situation (15 min) / éval B3/B4
@@ -3033,7 +3039,7 @@ UID:suivipse-e5652976b965cf6dba83c4e25b8a4af5@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270202T101000
 DTEND;TZID=Europe/Paris:20270202T110500
-SUMMARY:1PM2C · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PM2C · C3 situation (15 min) / éval B3/B4
 LOCATION:D02
 DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
  éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
@@ -3044,7 +3050,8 @@ UID:suivipse-5e37e644bb3082cdd63976f25775c438@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270209T101000
 DTEND;TZID=Europe/Paris:20270209T110500
-SUMMARY:1PM2C · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PM2C · C3 tableau en binôme + bilan (début C4 si le t
+ emps)
 LOCATION:D02
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -3065,7 +3072,7 @@ UID:suivipse-6b3d50d2f14fa355cc965b40a26aac2d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270309T101000
 DTEND;TZID=Europe/Paris:20270309T110500
-SUMMARY:1PM2C · C4
+SUMMARY:🖨️ 1PM2C · C4
 LOCATION:D02
 DESCRIPTION:Séance précédente : C4\nPrévu : C4\nSéance suivante : C5
 END:VEVENT
@@ -3074,7 +3081,7 @@ UID:suivipse-a5cf4f6f180cf7dff26ff72d5f74978f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270316T101000
 DTEND;TZID=Europe/Paris:20270316T110500
-SUMMARY:1PM2C · C5
+SUMMARY:🖨️ 1PM2C · C5
 LOCATION:D02
 DESCRIPTION:Séance précédente : C4\nPrévu : C5\nSéance suivante : C5
 END:VEVENT
@@ -3101,7 +3108,7 @@ UID:suivipse-bffa6ee1a3d5c860954252c84b0064ae@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270518T101000
 DTEND;TZID=Europe/Paris:20270518T110500
-SUMMARY:1PM2C · C5
+SUMMARY:🖨️ 1PM2C · C5
 LOCATION:D02
 DESCRIPTION:Séance précédente : C5\nPrévu : C5\nSéance suivante : Ev
  al c3/c4/C5
@@ -3111,7 +3118,7 @@ UID:suivipse-d57615e2b09603c22bda8190c0de17b8@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270525T101000
 DTEND;TZID=Europe/Paris:20270525T110500
-SUMMARY:1PM2C · Eval c3/c4/C5
+SUMMARY:🖨️ 1PM2C · Eval c3/c4/C5
 LOCATION:D02
 DESCRIPTION:Séance précédente : C5\nPrévu : Eval c3/c4/C5\nSéance su
  ivante : C6
@@ -3121,7 +3128,7 @@ UID:suivipse-8ee3975df3d30bd78ebc0c36d35af088@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270601T101000
 DTEND;TZID=Europe/Paris:20270601T110500
-SUMMARY:1PM2C · C6
+SUMMARY:🖨️ 1PM2C · C6
 LOCATION:D02
 DESCRIPTION:Séance précédente : Eval c3/c4/C5\nPrévu : C6\nSéance su
  ivante : C6
@@ -3273,7 +3280,7 @@ UID:suivipse-7e02af736c7ec23cf6a0837699510e82@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20261218T101000
 DTEND;TZID=Europe/Paris:20261218T110500
-SUMMARY:1PLT · B4 terminé
+SUMMARY:🖨️ 1PLT · B4 terminé
 LOCATION:G35
 DESCRIPTION:Séance précédente : B4 fin act. 1 + act. 2 + début act. 3
   (fiche 61)\nCette séance : B4 terminé\nSéance suivante : C3 situatio
@@ -3284,7 +3291,7 @@ UID:suivipse-46617cf3d514a9e8de7bf29441a1bd2b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270205T101000
 DTEND;TZID=Europe/Paris:20270205T110500
-SUMMARY:1PLT · C3 situation (15 min) / éval B3/B4
+SUMMARY:🖨️ 1PLT · C3 situation (15 min) / éval B3/B4
 LOCATION:G35
 DESCRIPTION:Séance précédente : B4 terminé\nPrévu : C3 situation (15
   min) / éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (d
@@ -3295,7 +3302,8 @@ UID:suivipse-065cf3ec9f03f854866fd4f791492203@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270212T101000
 DTEND;TZID=Europe/Paris:20270212T110500
-SUMMARY:1PLT · C3 tableau en binôme + bilan (début C4 si le temps)
+SUMMARY:🖨️ 1PLT · C3 tableau en binôme + bilan (début C4 si le te
+ mps)
 LOCATION:G35
 DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
  révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
@@ -3316,7 +3324,7 @@ UID:suivipse-2e0b8b2019fb62320f34f95b48e9272f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270312T101000
 DTEND;TZID=Europe/Paris:20270312T110500
-SUMMARY:1PLT · C4
+SUMMARY:🖨️ 1PLT · C4
 LOCATION:G35
 DESCRIPTION:Séance précédente : C4\nPrévu : C4\nSéance suivante : C5
 END:VEVENT
@@ -3325,7 +3333,7 @@ UID:suivipse-5136ba0377884e169a8d0c33ebf5d2e6@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270319T101000
 DTEND;TZID=Europe/Paris:20270319T110500
-SUMMARY:1PLT · C5
+SUMMARY:🖨️ 1PLT · C5
 LOCATION:G35
 DESCRIPTION:Séance précédente : C4\nPrévu : C5\nSéance suivante : C5
 END:VEVENT
@@ -3353,7 +3361,7 @@ UID:suivipse-3b4b663b30f2b0e410698a9d693075b6@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270409T101000
 DTEND;TZID=Europe/Paris:20270409T110500
-SUMMARY:1PLT · Journée de l'air
+SUMMARY:🖨️ 1PLT · Journée de l'air
 LOCATION:G35
 DESCRIPTION:Séance précédente : C5\nPrévu : Journée de l'air\nSéanc
  e suivante : Éval flash C3/C4/C5 + début C6
@@ -3363,7 +3371,7 @@ UID:suivipse-be7d2c3e5b665ba73daa9fe557421da3@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270514T101000
 DTEND;TZID=Europe/Paris:20270514T110500
-SUMMARY:1PLT · Éval flash C3/C4/C5 + début C6
+SUMMARY:🖨️ 1PLT · Éval flash C3/C4/C5 + début C6
 LOCATION:G35
 DESCRIPTION:Séance précédente : Journée de l'air\nPrévu : Éval flas
  h C3/C4/C5 + début C6\nSéance suivante : Fin C6
@@ -3563,7 +3571,7 @@ UID:suivipse-a0ee2c02174a184e2cbd9424cb0db93a@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270315T110500
 DTEND;TZID=Europe/Paris:20270315T120000
-SUMMARY:TPCIEL B · C9
+SUMMARY:🖨️ TPCIEL B · C9
 LOCATION:D13
 DESCRIPTION:Séance précédente : C9\nPrévu : C9\nSéance suivante : É
  VAL C9
@@ -3573,7 +3581,7 @@ UID:suivipse-0e347c97a75ef1c67ded21dcad867826@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270315T135000
 DTEND;TZID=Europe/Paris:20270315T144500
-SUMMARY:TPCIEL B · ÉVAL C9
+SUMMARY:🖨️ TPCIEL B · ÉVAL C9
 LOCATION:A08
 DESCRIPTION:Séance précédente : C9\nPrévu : ÉVAL C9\nSéance suivant
  e : C10
@@ -3583,7 +3591,7 @@ UID:suivipse-53948e833364258c7cc28f1cf35b5b22@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270322T135000
 DTEND;TZID=Europe/Paris:20270322T144500
-SUMMARY:TPCIEL B · C10
+SUMMARY:🖨️ TPCIEL B · C10
 LOCATION:A08
 DESCRIPTION:Séance précédente : ÉVAL C9\nPrévu : C10\nSéance suivan
  te : C10
@@ -3613,7 +3621,7 @@ UID:suivipse-5ea387c70434907a6e69dc68ce499639@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270412T135000
 DTEND;TZID=Europe/Paris:20270412T144500
-SUMMARY:TPCIEL B · EVARS
+SUMMARY:🖨️ TPCIEL B · EVARS
 LOCATION:A08
 DESCRIPTION:Séance précédente : C10\nPrévu : EVARS\nSéance suivante 
  : ÉVAL C10
@@ -3623,7 +3631,7 @@ UID:suivipse-4c62f97678a58832f786f5d85d66ea8d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270503T135000
 DTEND;TZID=Europe/Paris:20270503T144500
-SUMMARY:TPCIEL B · ÉVAL C10
+SUMMARY:🖨️ TPCIEL B · ÉVAL C10
 LOCATION:A08
 DESCRIPTION:Séance précédente : EVARS\nPrévu : ÉVAL C10\nSéance sui
  vante : C11
@@ -3633,7 +3641,7 @@ UID:suivipse-b2ce3fc0b2b3f1db915eac196a44c42f@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270510T110500
 DTEND;TZID=Europe/Paris:20270510T120000
-SUMMARY:TPCIEL B · C11
+SUMMARY:🖨️ TPCIEL B · C11
 LOCATION:D13
 DESCRIPTION:Séance précédente : ÉVAL C10\nPrévu : C11\nSéance suiva
  nte : C11
@@ -3853,7 +3861,7 @@ UID:suivipse-52f3516e1e465cb5d630e9ff32455ecb@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270310T110500
 DTEND;TZID=Europe/Paris:20270310T120000
-SUMMARY:TPCIEL A · C9
+SUMMARY:🖨️ TPCIEL A · C9
 LOCATION:G23
 DESCRIPTION:Séance précédente : C9\nPrévu : C9\nSéance suivante : É
  VAL C9
@@ -3863,7 +3871,7 @@ UID:suivipse-f9c133ed84f83d073995716d7de32775@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270317T110500
 DTEND;TZID=Europe/Paris:20270317T120000
-SUMMARY:TPCIEL A · ÉVAL C9
+SUMMARY:🖨️ TPCIEL A · ÉVAL C9
 LOCATION:G23
 DESCRIPTION:Séance précédente : C9\nPrévu : ÉVAL C9\nSéance suivant
  e : C10
@@ -3873,7 +3881,7 @@ UID:suivipse-80a044b2fd600c1aafcf6130691215d5@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270322T110500
 DTEND;TZID=Europe/Paris:20270322T120000
-SUMMARY:TPCIEL A · C10
+SUMMARY:🖨️ TPCIEL A · C10
 LOCATION:D13
 DESCRIPTION:Séance précédente : ÉVAL C9\nPrévu : C10\nSéance suivan
  te : Suite : C10
@@ -3923,7 +3931,7 @@ UID:suivipse-b4bd98f0e7f33114ab9f981782125089@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270414T110500
 DTEND;TZID=Europe/Paris:20270414T120000
-SUMMARY:TPCIEL A · EVARS
+SUMMARY:🖨️ TPCIEL A · EVARS
 LOCATION:G23
 DESCRIPTION:Séance précédente : C10\nPrévu : EVARS\nSéance suivante 
  : ÉVAL C10
@@ -3933,7 +3941,7 @@ UID:suivipse-410417db723dd29922af5bd62de4c18c@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270503T110500
 DTEND;TZID=Europe/Paris:20270503T120000
-SUMMARY:TPCIEL A · ÉVAL C10
+SUMMARY:🖨️ TPCIEL A · ÉVAL C10
 LOCATION:D13
 DESCRIPTION:Séance précédente : EVARS\nPrévu : ÉVAL C10\nSéance sui
  vante : C11
@@ -3943,7 +3951,7 @@ UID:suivipse-3abdb2a33ad51069ac4a98a42b08a017@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270505T110500
 DTEND;TZID=Europe/Paris:20270505T120000
-SUMMARY:TPCIEL A · C11
+SUMMARY:🖨️ TPCIEL A · C11
 LOCATION:G23
 DESCRIPTION:Séance précédente : ÉVAL C10\nPrévu : C11\nSéance suiva
  nte : C11
@@ -4181,7 +4189,7 @@ UID:suivipse-7f1b4df1489fb5750f63face07c94847@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270331T090000
 DTEND;TZID=Europe/Paris:20270331T095500
-SUMMARY:TPM2C · Bac Blanc
+SUMMARY:🖨️ TPM2C · Bac Blanc
 LOCATION:D13
 DESCRIPTION:Séance précédente : C9\nPrévu : Bac Blanc\nSéance suivan
  te : C10
@@ -4191,7 +4199,7 @@ UID:suivipse-e01c71f0132b7f9b0db9a660a7f798c4@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270407T090000
 DTEND;TZID=Europe/Paris:20270407T095500
-SUMMARY:TPM2C · C10
+SUMMARY:🖨️ TPM2C · C10
 LOCATION:D13
 DESCRIPTION:Séance précédente : Bac Blanc\nPrévu : C10\nSéance suiva
  nte : C10
@@ -4221,7 +4229,7 @@ UID:suivipse-7ad3c0f47428ef9e9e1a6222f624711d@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270505T090000
 DTEND;TZID=Europe/Paris:20270505T095500
-SUMMARY:TPM2C · C10
+SUMMARY:🖨️ TPM2C · C10
 LOCATION:D13
 DESCRIPTION:Séance précédente : EVARS\nPrévu : C10\nSéance suivante 
  : ÉVAL C10
@@ -4231,7 +4239,7 @@ UID:suivipse-9e73faa4c463105676fd3418063786e1@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270510T155500
 DTEND;TZID=Europe/Paris:20270510T165000
-SUMMARY:TPM2C · ÉVAL C10
+SUMMARY:🖨️ TPM2C · ÉVAL C10
 LOCATION:A08
 DESCRIPTION:Séance précédente : C10\nPrévu : ÉVAL C10\nSéance suiva
  nte : C11
@@ -4241,7 +4249,7 @@ UID:suivipse-48c4aec4350dbe53ca713bcee8bf280b@pse
 DTSTAMP:20261223T080000Z
 DTSTART;TZID=Europe/Paris:20270512T090000
 DTEND;TZID=Europe/Paris:20270512T095500
-SUMMARY:TPM2C · C11
+SUMMARY:🖨️ TPM2C · C11
 LOCATION:D13
 DESCRIPTION:Séance précédente : ÉVAL C10\nPrévu : C11\nSéance suiva
  nte : C11
