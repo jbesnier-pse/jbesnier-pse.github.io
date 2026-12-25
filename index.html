@@ -432,7 +432,7 @@ function niveau(n){
   const avenir = n.modules.filter(m => m[2] === "av").map(m => m[0]);
   const onglets = lettres.map(L => `<a class="noir" href="#/${n.id}" data-ancre="t-${L}" style="--t:var(--${L})">${L}</a>`).join("")
     + `<a class="noir methode" href="#/${n.id}" data-ancre="t-M" style="--t:var(--encre)">Fiches méthode</a>`;
-  const meth = ((window.CONTENU || {}).methode || []).filter(x => +x.code.slice(1) <= (((window.CONTENU || {}).methode_max || {})[n.id] || 9));
+  const meth = ((window.CONTENU || {}).methode || []).filter(x => x.niveaux ? x.niveaux.includes(n.id) : +x.code.slice(1) <= (((window.CONTENU || {}).methode_max || {})[n.id] || 9));
   const blocMethode = `<section class="theme" id="t-M" style="--t:var(--encre)"><h2>Fiches méthode</h2>
       ${meth.length ? meth.map(x => `<a class="ligne" href="${encodeURI(x.url)}" target="_blank" rel="noopener">
         <span class="code noir">${x.code}</span><span class="nom">${esc(x.titre)}</span>${ICO.suite}</a>`).join("")

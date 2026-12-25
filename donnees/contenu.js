@@ -13230,6 +13230,47 @@ window.CONTENU = {
    "titre": "L'analyse d'une situation de travail",
    "url": "fichiers/methode/M9 - L analyse d une situation de travail.pdf",
    "detail": ""
+  },
+  {
+   "code": "M10",
+   "titre": "Argumenter un choix",
+   "url": "fichiers/methode/M10 - Argumenter un choix.pdf",
+   "detail": "",
+   "niveaux": [
+    "seconde",
+    "premiere",
+    "terminale",
+    "cap1",
+    "cap2"
+   ]
+  },
+  {
+   "code": "M11",
+   "titre": "L'outil ITAMaMi",
+   "url": "fichiers/methode/M11 - L outil ITAMaMi seconde.pdf",
+   "detail": "",
+   "niveaux": [
+    "seconde"
+   ]
+  },
+  {
+   "code": "M11",
+   "titre": "L'outil ITAMaMi",
+   "url": "fichiers/methode/M11 - L outil ITAMaMi.pdf",
+   "detail": "",
+   "niveaux": [
+    "premiere",
+    "terminale"
+   ]
+  },
+  {
+   "code": "M11",
+   "titre": "L'outil ITAMaMi",
+   "url": "fichiers/methode/M11 - L outil ITAMaMi CAP 2.pdf",
+   "detail": "",
+   "niveaux": [
+    "cap2"
+   ]
   }
  ],
  "methode_max": {
