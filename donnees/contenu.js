@@ -254,6 +254,51 @@ window.CONTENU = {
     "consigne": "<p>La carte mentale est le travail à rendre pour ce module.</p><p>Ouvre la fiche élève pour retrouver le travail préparatoire, les consignes et la grille. Respecte le format, le contenu et l’échéance donnés en classe.</p><p>Les quiz servent à réviser ; construis ensuite ta propre carte mentale.</p>",
     "prepare": "<p>⏱ Travaille à partir du document A8 et de ton manuel.</p><p><b>1.</b> Termine le travail préparatoire demandé.<br><b>2.</b> Fais la liste des notions à présenter.<br><b>3.</b> Choisis des mots clés et organise les liens entre les idées.<br><b>4.</b> Prévois des exemples et justifie tes actions de prévention.<br><b>5.</b> Construis ta carte en respectant le format demandé.</p><p>✅ Ensuite, vérifie ta carte avec « Je vérifie avant de rendre ».</p>",
     "verifie": "<p><i>Utilise la grille du document A8.</i></p><ul><li>☐ Mon travail préparatoire est fait.</li><li>☐ La définition et les types de stress sont présents.</li><li>☐ Je distingue facteurs, mécanisme, manifestations et conséquences.</li><li>☐ J’explique le rôle des hormones avec les notions du manuel.</li><li>☐ Je propose trois actions concrètes et pertinentes.</li><li>☐ Mes mots clés, liens et exemples sont lisibles.</li><li>☐ J’ai respecté le format et l’échéance.</li></ul><p>Si un point manque, retourne au document ou au manuel.</p><p>Pour en savoir plus :<br>https://www.ameli.fr/assure/sante/themes/sante-mentale-de-l-adulte/sante-mentale-definition-et-facteurs-en-jeu</p>"
+   },
+   "mentale": {
+    "centre": "Le stress au quotidien",
+    "question": "Comment gérer son stress au quotidien ?",
+    "branches": [
+     {
+      "titre": "Le stress",
+      "points": [
+       "Réaction d’[[adaptation]] face à un danger ou à un changement",
+       "[[Vulnérabilité]] : chacun y est plus ou moins sensible"
+      ]
+     },
+     {
+      "titre": "Les facteurs de stress",
+      "points": [
+       "[[Travail]] ou études",
+       "Vie [[personnelle]] : argent, relations",
+       "Événement [[traumatisant]] ou redouté"
+      ]
+     },
+     {
+      "titre": "Les trois phases",
+      "points": [
+       "[[Alarme]] : adrénaline, le cœur et la respiration accélèrent",
+       "[[Résistance]] : adrénaline et [[cortisol]], plus de glucose dans le sang",
+       "[[Épuisement]] : fatigue des organes, maladies"
+      ]
+     },
+     {
+      "titre": "Les effets",
+      "points": [
+       "Stress [[aigu]] : court, il mobilise, sans impact sur la santé",
+       "Stress [[chronique]] : il dure, maladies cardio-vasculaires, troubles du [[sommeil]]"
+      ]
+     },
+     {
+      "titre": "Gérer son stress",
+      "points": [
+       "Activité [[physique]], relaxation, [[sommeil]] régulier",
+       "En [[parler]], se faire aider par un professionnel",
+       "Éviter l’[[alcool]] et le tabac"
+      ]
+     }
+    ],
+    "url": "fichiers/premiere/A8/A8 - Carte mentale corrigee.pdf"
    }
   },
   "A6": {
@@ -552,6 +597,53 @@ window.CONTENU = {
     "titre": "Une idée reçue sur les IST",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Alex affirme : « Une personne qui n'a aucun symptôme n'a forcément pas d'IST. Et avec la pilule, on est protégé contre les IST. »</p><p><b>1.</b> Repère les deux idées fausses.<br><b>2.</b> Explique ce que signifie « asymptomatique ».<br><b>3.</b> Distingue contraception et prévention des IST.<br><b>4.</b> Cite une structure où s'informer et se faire dépister.</p>",
     "corrige": "<p><b>1.</b> L'absence de symptômes n'exclut pas une IST. La pilule ne protège <b>pas</b> contre les IST.</p><p><b>2.</b> Une personne <b>asymptomatique</b> n'a aucun signe visible, mais peut être infectée.</p><p><b>3.</b> La <b>contraception</b> évite une grossesse. Le <b>préservatif</b> réduit le risque de transmission des IST ; le dépistage et les vaccins complètent la prévention.</p><p><b>4.</b> Par exemple un <b>CeGIDD</b> ou un <b>centre de santé sexuelle</b>.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p><p>Pour en savoir plus :<br>https://www.ameli.fr/assure/sante/themes/mst-ist/prevention<br>https://www.ameli.fr/assure/sante/themes/mst-ist/depistage</p>"
+   },
+   "mentale": {
+    "centre": "Les infections sexuellement transmissibles (IST)",
+    "question": "Comment prévenir la hausse des IST chez les jeunes ?",
+    "branches": [
+     {
+      "titre": "Les origines",
+      "points": [
+       "[[Bactéries]] : chlamydiose, gonococcie, syphilis",
+       "[[Virus]] : papillomavirus, hépatite B, herpès, VIH",
+       "Ou parasites"
+      ]
+     },
+     {
+      "titre": "La transmission et les signes",
+      "points": [
+       "Voies [[sexuelle]], [[sanguine]] et mère-enfant",
+       "Brûlures, écoulements, rougeurs, mais souvent [[aucun symptôme]]",
+       "Sans traitement : [[stérilité]], cancers"
+      ]
+     },
+     {
+      "titre": "Le sida",
+      "points": [
+       "Dû au [[VIH]], qui détruit les [[lymphocytes T4]]",
+       "[[Séropositivité]] : présence d’anticorps dans le sang",
+       "[[Porteur sain]] : infecté sans signes, il peut transmettre"
+      ]
+     },
+     {
+      "titre": "La prévention",
+      "points": [
+       "Le [[préservatif]] : contraception et protection contre les IST",
+       "[[Vaccination]] : hépatite B et papillomavirus",
+       "[[Dépistage]], même sans symptômes"
+      ]
+     },
+     {
+      "titre": "Après une prise de risque",
+      "points": [
+       "VIH : aux [[urgences]], au plus tard dans les [[48 h]]",
+       "Se faire dépister et informer son ou sa [[partenaire]]",
+       "Aide : [[CeGIDD]], centre de santé sexuelle, infirmière"
+      ]
+     }
+    ],
+    "url": "fichiers/premiere/A6/A6 - Carte mentale corrigee.pdf"
    }
   },
   "A7": {
@@ -797,6 +889,51 @@ window.CONTENU = {
     "titre": "Comparer deux déjeuners",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Pour 100 g :<br>Plat A : 1,2 g de sel et 3,5 g d'acides gras saturés.<br>Plat B : 0,6 g de sel et 1,5 g d'acides gras saturés.</p><p><b>1.</b> Quel plat contient le moins de sel ?<br><b>2.</b> Quel plat contient le moins d'acides gras saturés ?<br><b>3.</b> Ces deux informations suffisent-elles pour juger tout un repas ? Justifie.<br><b>4.</b> Après la digestion, comment les nutriments passent-ils dans le sang ?</p>",
     "corrige": "<p><b>1.</b> Le <b>plat B</b> : 0,6 g de sel pour 100 g.</p><p><b>2.</b> Le <b>plat B</b> : 1,5 g d'acides gras saturés pour 100 g.</p><p><b>3.</b> <b>Non</b>. Il faut aussi tenir compte de la portion, des autres aliments du repas et des autres informations nutritionnelles. Ces valeurs ne disent rien non plus de l'impact sur l'environnement.</p><p><b>4.</b> Par l'<b>absorption intestinale</b> : les nutriments traversent la paroi de l'intestin grêle.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
+   },
+   "mentale": {
+    "centre": "Les pratiques alimentaires",
+    "question": "Comment choisir sa pratique alimentaire sans mettre sa santé en danger ?",
+    "branches": [
+     {
+      "titre": "La digestion",
+      "points": [
+       "Les aliments sont transformés en [[nutriments]]",
+       "Action [[mécanique]] (muscles) et action [[chimique]] (enzymes)",
+       "Bouche, [[estomac]], intestin grêle"
+      ]
+     },
+     {
+      "titre": "L’absorption",
+      "points": [
+       "Passage des nutriments de l’[[intestin grêle]] vers le [[sang]] et la lymphe",
+       "Les [[villosités]] augmentent la surface d’absorption"
+      ]
+     },
+     {
+      "titre": "Les pratiques alimentaires",
+      "points": [
+       "Pratique [[choisie]] : éthique, religion, environnement",
+       "Pratique [[subie]] : allergie, maladie, manque de moyens"
+      ]
+     },
+     {
+      "titre": "Les risques pour la santé",
+      "points": [
+       "[[Carence]] : apport insuffisant de nutriments",
+       "[[Excès]] : surpoids, obésité, diabète de type 2"
+      ]
+     },
+     {
+      "titre": "Choisir un produit",
+      "points": [
+       "L’[[étiquette]] : ingrédients, allergènes, provenance",
+       "[[Additif]] : lettre E suivie de 3 ou 4 chiffres",
+       "[[Allergène]] : il peut provoquer une réaction allergique",
+       "Limiter les aliments [[ultra-transformés]]"
+      ]
+     }
+    ],
+    "url": "fichiers/premiere/A7/A7 - Carte mentale corrigee.pdf"
    }
   },
   "B3": {
@@ -2521,6 +2658,109 @@ window.CONTENU = {
      "titre": "Fiche élève à compléter ◆ 1PLT",
      "url": "fichiers/premiere/C6/C6 - Version amenagee Arial 16 LT.pdf",
      "police": 16
+    }
+   ],
+   "mentale": [
+    {
+     "centre": "Les ambiances lumineuses",
+     "question": "Comment prévenir les risques liés aux ambiances lumineuses ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : un éclairage [[inadapté]] (trop faible, éblouissant, zone d’ombre)",
+        "Situation dangereuse : l’opérateur [[travaille]] avec cet éclairage",
+        "Événement déclencheur : [[éblouissement]], marche ou étiquette mal vue",
+        "Dommage : [[fatigue visuelle]], maux de tête, chute"
+       ]
+      },
+      {
+       "titre": "Le confort visuel",
+       "points": [
+        "Pas d’[[éblouissement]]",
+        "Un [[éclairement]] suffisant, mesuré en [[lux]]",
+        "Un bon [[IRC]] : les couleurs sont bien rendues",
+        "La [[capacité visuelle]] de l’opérateur est prise en compte"
+       ]
+      },
+      {
+       "titre": "Le fonctionnement de l’œil",
+       "points": [
+        "L’image se forme, renversée, sur la [[rétine]]",
+        "Le [[nerf optique]] transmet l’information au [[cerveau]]",
+        "L’[[accommodation]] permet de voir net à différentes distances"
+       ]
+      },
+      {
+       "titre": "Les effets sur l’organisme",
+       "points": [
+        "Sur les yeux : rougeurs, [[picotements]], brûlures",
+        "Sur le corps : [[maux de tête]], douleurs cervicales",
+        "Affection [[aiguë]] (immédiate) ou [[chronique]] (durable)"
+       ]
+      },
+      {
+       "titre": "La prévention",
+       "points": [
+        "[[Supprimer]] ou réduire : éclairage pensé dès la conception du poste, écran [[perpendiculaire]] aux fenêtres",
+        "Protection [[collective]] : stores, entretien des luminaires",
+        "Protection [[individuelle]] : lunettes adaptées",
+        "[[Formation]] et information : bien régler lampe et écran"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - ambiances lumineuses.pdf",
+     "nom": "ambiances lumineuses"
+    },
+    {
+     "centre": "Les risques mécaniques",
+     "question": "Comment prévenir les risques mécaniques ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : un outil [[tranchant]] ou une machine en [[mouvement]]",
+        "Situation dangereuse : l’opérateur [[utilise]] cet outil ou cette machine",
+        "Événement déclencheur : lame qui [[dérape]], geste d’inattention, panne",
+        "Dommage : une [[blessure]]"
+       ]
+      },
+      {
+       "titre": "Les formes du risque",
+       "points": [
+        "[[Coupure]], sectionnement, cisaillement",
+        "[[Écrasement]]",
+        "[[Happement]], entraînement"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "Coupure, contusion, [[fracture]], entorse, [[amputation]]",
+        "Organe le plus touché : la [[peau]]",
+        "Une coupure entraîne saignement, douleur et risque d’[[infection]]",
+        "Affections surtout [[aiguës]], parfois avec des séquelles"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "[[Automatiser]] la tâche",
+        "Choisir un outil plus sûr : cutter à lame [[rétractable]]"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : carter, protège-doigts, [[arrêt d’urgence]], détection des personnes",
+        "Protection [[individuelle]] : gants, chaussures de sécurité, visière",
+        "[[Formation]] et information : formation au poste, affiches",
+        "La protection collective est [[prioritaire]] : elle protège tout le monde"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - risques mecaniques.pdf",
+     "nom": "risques mécaniques"
     }
    ]
   }
@@ -5044,7 +5284,46 @@ window.CONTENU = {
      "detail": "IMPORTANT : ne fais pas la rubrique « Proposer des solutions », page 175. Cette consigne remplace celle du sujet.",
      "url": "fichiers/cap2/C5/C5 - DM Documents du manuel.pdf"
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Les risques liés à l’activité physique du métier",
+    "question": "Comment éviter que le travail abîme la santé ?",
+    "branches": [
+     {
+      "titre": "Deux types d’activité",
+      "points": [
+       "[[Dynamique]] : créer des mouvements",
+       "[[Statique]] : maintenir une posture"
+      ]
+     },
+     {
+      "titre": "Les facteurs de risque",
+      "points": [
+       "Travail [[debout]], manutention manuelle",
+       "Gestes [[répétitifs]], [[vibrations]]",
+       "[[Postures]] contraignantes"
+      ]
+     },
+     {
+      "titre": "Les dommages",
+      "points": [
+       "[[Fatigue]] musculaire",
+       "[[Traumatismes]] : fracture, entorse",
+       "Troubles [[circulatoires]]",
+       "[[TMS]] : atteintes des articulations"
+      ]
+     },
+     {
+      "titre": "La prévention",
+      "points": [
+       "Collective : aide mécanique, [[rotation]] des postes",
+       "Individuelle : [[gants]], chaussures de sécurité",
+       "Formation : dos [[droit]], genoux pliés"
+      ]
+     }
+    ],
+    "url": "fichiers/cap2/C5/C5 - Carte mentale corrigee.pdf"
+   }
   },
   "D2": {
    "eleve": "fichiers/cap2/D2/D2 - Fiche élève.pdf",
@@ -5539,6 +5818,49 @@ window.CONTENU = {
     "titre": "Situation de Nadia",
     "enonce": "<p>Réponds sur une feuille, sans ton cours.</p><p>Nadia est employée de commerce. Lundi à 10 h, elle glisse dans la réserve et se casse le poignet. Elle est arrêtée six semaines. Le magasin doit la remplacer.</p><p><b>1.</b> Est-ce un accident du travail ou une maladie professionnelle ? Justifie.<br><b>2.</b> Que doit faire Nadia, et dans quel délai ?<br><b>3.</b> Que doit faire l’employeur, et dans quel délai ?<br><b>4.</b> Donne un enjeu humain et un enjeu socio-économique.</p>",
     "corrige": "<p><b>1.</b> C’est un <b>accident du travail</b> : l’événement est soudain, il arrive au travail et cause une lésion.</p><p><b>2.</b> Nadia informe son employeur dans les <b>24 heures</b> et consulte un <b>médecin</b>.</p><p><b>3.</b> L’employeur déclare l’accident à la <b>CPAM</b> dans les <b>48 heures</b>.</p><p><b>4.</b> Enjeu <b>humain</b> : la douleur, une séquelle possible au poignet. Enjeu <b>socio-économique</b> : la perte de revenus de Nadia ou le coût du remplacement pour le magasin.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
+   },
+   "mentale": {
+    "centre": "Les enjeux de la santé et de la sécurité au travail",
+    "question": "Comment protéger sa santé au travail et que faire après un accident ?",
+    "branches": [
+     {
+      "titre": "Les enjeux",
+      "points": [
+       "[[Humains]] : douleur, handicap, décès",
+       "[[Socio-économiques]] : perte de revenus ou d’[[emploi]]"
+      ]
+     },
+     {
+      "titre": "AT ou MP ?",
+      "points": [
+       "Accident du travail : événement [[soudain]]",
+       "Maladie professionnelle : exposition [[chronique]]"
+      ]
+     },
+     {
+      "titre": "Les droits et les obligations",
+      "points": [
+       "Employeur : protéger, informer, [[former]]",
+       "Salarié : droit d’[[alerte]] et droit de [[retrait]]"
+      ]
+     },
+     {
+      "titre": "Les jeunes travailleurs",
+      "points": [
+       "Moins de 18 ans : [[8 h]] de travail par jour au maximum",
+       "Pas de travail de [[22 h]] à 6 h",
+       "Nouvel embauché : [[formation]] à la sécurité"
+      ]
+     },
+     {
+      "titre": "Déclarer un accident",
+      "points": [
+       "Victime : prévenir l’employeur en [[24 h]], voir un [[médecin]]",
+       "Employeur : déclarer à la [[CPAM]] en [[48 h]]"
+      ]
+     }
+    ],
+    "url": "fichiers/cap2/C2/C2 - Carte mentale corrigee.pdf"
    }
   },
   "C3": {
@@ -5816,7 +6138,45 @@ window.CONTENU = {
      "detail": "Opérateur, danger, situation dangereuse, événement dangereux, dommage potentiel.",
      "url": "fichiers/cap2/C3/C3 - Tableau de Corentin p 155.png"
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "La démarche de prévention",
+    "question": "Comment repérer les risques de son poste et éviter un accident ?",
+    "branches": [
+     {
+      "titre": "Les panneaux",
+      "points": [
+       "Rond rouge : [[interdiction]]",
+       "Rond bleu : [[obligation]]",
+       "Triangle jaune : [[danger]]"
+      ]
+     },
+     {
+      "titre": "Analyser l’activité",
+      "points": [
+       "[[ITAMaMi]] : individu, [[tâche]], activité, matériel, milieu",
+       "Les [[5 M]] ou le QQOQCP"
+      ]
+     },
+     {
+      "titre": "Du danger au dommage",
+      "points": [
+       "Danger + opérateur : situation [[dangereuse]]",
+       "Événement [[déclencheur]] : il fait apparaître le [[dommage]]"
+      ]
+     },
+     {
+      "titre": "Les mesures, dans l’ordre",
+      "points": [
+       "1. [[Supprimer]] ou réduire le risque",
+       "2. Protection [[collective]]",
+       "3. Protection [[individuelle]] (EPI)",
+       "4. [[Formation]] et information"
+      ]
+     }
+    ],
+    "url": "fichiers/cap2/C3/C3 - Carte mentale corrigee.pdf"
+   }
   },
   "C4": {
    "eleve": "fichiers/cap2/C4/C4 - Fiche élève.pdf",
@@ -6062,6 +6422,50 @@ window.CONTENU = {
     "titre": "Situation d’Amandine",
     "enonce": "<p>Réponds sur une feuille, sans ton cours.</p><p>Amandine est employée de commerce. Elle déplace seule des packs d’eau de 18 kg, du sol jusqu’au rayon, en tournant le dos. L’allée est encombrée.</p><p><b>1.</b> Relève deux dangers.<br><b>2.</b> Décris la situation dangereuse.<br><b>3.</b> Cite deux dommages possibles.<br><b>4.</b> Propose une mesure pour réduire le risque, une protection collective et un bon geste.</p>",
     "corrige": "<p><b>1.</b> Le <b>poids</b> des packs (18 kg) et l’<b>allée encombrée</b>.</p><p><b>2.</b> Amandine <b>soulève seule</b> des packs lourds, le <b>dos tourné</b>.</p><p><b>3.</b> Deux dommages au choix : <b>lombalgie</b>, <b>TMS</b> du dos, sciatique, entorse après une chute.</p><p><b>4.</b> Réduire le risque : <b>alléger la charge</b> (moins de packs à la fois). Protection collective : utiliser un <b>transpalette</b> ou un chariot, dégager l’allée. Bon geste : <b>plier les genoux</b>, garder le <b>dos droit</b>, pivoter avec les pieds.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
+   },
+   "mentale": {
+    "centre": "La prévention appliquée à un risque du métier",
+    "question": "Comment porter des charges sans abîmer sa santé ?",
+    "branches": [
+     {
+      "titre": "Le risque du métier",
+      "points": [
+       "La charge [[physique]] de travail",
+       "[[Manutentions]] manuelles : environ [[50 %]] des accidents du travail"
+      ]
+     },
+     {
+      "titre": "L’analyse",
+      "points": [
+       "1. Analyser l’[[activité]] (ITAMaMi)",
+       "2. Relier danger, opérateur, événement et [[dommage]]"
+      ]
+     },
+     {
+      "titre": "Les effets sur la santé",
+      "points": [
+       "Immédiats : entorse, [[lombalgie]]",
+       "Chroniques : [[TMS]], hernie discale"
+      ]
+     },
+     {
+      "titre": "Les bons gestes",
+      "points": [
+       "Genoux [[pliés]], dos [[droit]]",
+       "Charge [[près]] du corps",
+       "[[15 kg]] par charge recommandés"
+      ]
+     },
+     {
+      "titre": "Les protections",
+      "points": [
+       "Supprimer ou [[alléger]] la charge",
+       "Collective : [[aide mécanique]], rangement",
+       "Individuelle : [[gants]], chaussures de sécurité"
+      ]
+     }
+    ],
+    "url": "fichiers/cap2/C4/C4 - Carte mentale corrigee.pdf"
    }
   },
   "C6": {
@@ -6317,6 +6721,50 @@ window.CONTENU = {
     "titre": "Situation dans l’entreprise de Yann",
     "enonce": "<p>Réponds sur une feuille, sans ton cours.</p><p>Yann travaille dans un entrepôt de 30 salariés. Un collègue se coince la main dans une machine non conforme.</p><p><b>1.</b> Qui porte secours au blessé ?<br><b>2.</b> Quel acteur interne peut enquêter après l’accident ? Est-il obligatoire dans cette entreprise ?<br><b>3.</b> Quel acteur externe peut suspendre l’utilisation de la machine ?<br><b>4.</b> Qui est le principal responsable de la sécurité des salariés ?</p>",
     "corrige": "<p><b>1.</b> Le <b>sauveteur secouriste du travail (SST)</b>.</p><p><b>2.</b> Le <b>CSE</b>. Il est obligatoire, car l’entreprise a plus de <b>11 salariés</b>.</p><p><b>3.</b> L’<b>inspection du travail</b>, qui contrôle l’application du Code du travail.</p><p><b>4.</b> L’<b>employeur</b>, principal acteur de la prévention.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
+   },
+   "mentale": {
+    "centre": "Les organismes et acteurs de la prévention",
+    "question": "À qui s’adresser pour éviter un accident ?",
+    "branches": [
+     {
+      "titre": "Dans l’entreprise",
+      "points": [
+       "[[Employeur]] : premier responsable",
+       "[[Salarié compétent]] : suit les actions de prévention",
+       "[[SST]] : donne les premiers secours"
+      ]
+     },
+     {
+      "titre": "Le CSE",
+      "points": [
+       "Il représente les [[salariés]]",
+       "Obligatoire dès [[11]] salariés",
+       "Il analyse les risques, [[enquête]], alerte"
+      ]
+     },
+     {
+      "titre": "Le SPST",
+      "points": [
+       "[[Médecin]] du travail, infirmier, IPRP",
+       "Il suit la [[santé]] des salariés et conseille"
+      ]
+     },
+     {
+      "titre": "L’inspection du travail",
+      "points": [
+       "Elle [[contrôle]] l’application du [[Code du travail]]",
+       "Elle conseille et peut [[sanctionner]]"
+      ]
+     },
+     {
+      "titre": "La Carsat",
+      "points": [
+       "Elle conseille et [[forme]] les entreprises",
+       "Elle fixe le taux de [[cotisation]] AT/MP"
+      ]
+     }
+    ],
+    "url": "fichiers/cap2/C6/C6 - Carte mentale corrigee.pdf"
    }
   },
   "C7": {
@@ -7289,7 +7737,51 @@ window.CONTENU = {
      "detail": "IMPORTANT : à la question 8, recopie la définition de la sédentarité (ne la souligne pas). Cette consigne remplace celle du PDF.",
      "url": "fichiers/cap1/A3/A3 - DM Agrandissement question 8.jpeg"
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "L’activité physique",
+    "question": "Comment bouger davantage pour préserver sa santé ?",
+    "branches": [
+     {
+      "titre": "Les mots à connaître",
+      "points": [
+       "[[Activité physique]] : tout ce qui met le corps en mouvement",
+       "[[Sédentarité]] : éveillé, assis ou allongé, faible dépense d’énergie"
+      ]
+     },
+     {
+      "titre": "Le muscle",
+      "points": [
+       "Il consomme du [[glucose]] et du [[dioxygène]]",
+       "Il rejette du [[dioxyde de carbone]]"
+      ]
+     },
+     {
+      "titre": "Pendant l’effort",
+      "points": [
+       "La fréquence [[cardiaque]] augmente",
+       "La fréquence [[respiratoire]] augmente"
+      ]
+     },
+     {
+      "titre": "Les bienfaits",
+      "points": [
+       "Bien-être [[physique]] : moins de maladies",
+       "Bien-être [[mental]] : moins de stress",
+       "Bien-être [[social]] : des relations"
+      ]
+     },
+     {
+      "titre": "Bouger plus",
+      "points": [
+       "[[Marcher]] pour une partie du trajet",
+       "Prendre les [[escaliers]]",
+       "Se [[lever]] toutes les heures d’écran"
+      ]
+     }
+    ],
+    "url": "fichiers/cap1/A3/A3 - Carte mentale corrigee.pdf"
+   }
   },
   "A1": {
    "eleve": "fichiers/cap1/A1/A1 - Fiche élève.pdf",
@@ -7548,6 +8040,49 @@ window.CONTENU = {
     "titre": "Le parcours de Lina",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Lina, 17 ans, est apprentie vendeuse. Depuis plusieurs semaines, elle a mal au dos. Elle dort mal, elle est stressée et ne voit plus ses amis. Elle veut aller directement chez un rhumatologue.</p><p><b>1.</b> Selon l’OMS, Lina est-elle en bonne santé ? Justifie.<br><b>2.</b> Indique quel médecin elle doit consulter en premier et explique pourquoi.<br><b>3.</b> Indique le pourcentage remboursé si elle suit le parcours de soins coordonnés, puis si elle ne le suit pas.<br><b>4.</b> Nomme le principe qui permet à chacun de cotiser selon ses moyens et de recevoir selon ses besoins.<br><b>5.</b> Cite deux outils qui facilitent son suivi ou son remboursement et donne l’intérêt de chacun.</p>",
     "corrige": "<p><b>1.</b> Non : la santé est un bien-être <b>physique</b> (mal au dos, sommeil), <b>mental</b> (stress) et <b>social</b> (elle ne voit plus ses amis).</p><p><b>2.</b> Son <b>médecin traitant</b> : il coordonne son suivi et l’oriente si besoin vers un spécialiste.</p><p><b>3.</b> <b>70 %</b> dans le parcours coordonné, <b>30 %</b> hors parcours.</p><p><b>4.</b> La <b>solidarité</b>.</p><p><b>5.</b> La <b>carte Vitale</b> facilite le remboursement. <b>Mon espace santé</b> réunit les documents médicaux, qui peuvent être partagés avec les soignants.</p>"
+   },
+   "mentale": {
+    "centre": "Le système de santé",
+    "question": "Comment fonctionne le système de santé français ?",
+    "branches": [
+     {
+      "titre": "La santé",
+      "points": [
+       "État de [[bien-être]] physique, [[mental]] et social",
+       "[[Capital santé]] : état de santé à un moment donné"
+      ]
+     },
+     {
+      "titre": "Les facteurs de santé",
+      "points": [
+       "[[Internes]] : âge, sexe, génétique",
+       "[[Externes]] : environnement, [[mode de vie]]"
+      ]
+     },
+     {
+      "titre": "La prévention",
+      "points": [
+       "Éviter les [[maladies]] ou les accidents",
+       "[[Plan santé]] : programme d’actions du ministère"
+      ]
+     },
+     {
+      "titre": "La Sécurité sociale",
+      "points": [
+       "Un système [[solidaire]] : on cotise selon ses [[moyens]]",
+       "L’[[Assurance maladie]] rembourse les soins"
+      ]
+     },
+     {
+      "titre": "Le parcours de soins",
+      "points": [
+       "Choisir un [[médecin traitant]]",
+       "On est remboursé à [[70 %]] au lieu de 30 %",
+       "La [[carte Vitale]] facilite le remboursement"
+      ]
+     }
+    ],
+    "url": "fichiers/cap1/A1/A1 - Carte mentale corrigee.pdf"
    }
   },
   "A2": {
@@ -7801,6 +8336,46 @@ window.CONTENU = {
     "titre": "Une matinée difficile pour Noé",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Noé, apprenti préparateur de commandes, se couche à 0 h 30 et se lève à 6 h 30. Le soir, il joue sur son téléphone et boit du café pour rester éveillé. Au travail, il se concentre mal et commet des erreurs. Il se montre irritable avec ses collègues.</p><p><b>1.</b> Calcule le temps entre le coucher et le lever. Est-ce forcément le temps réellement dormi ?<br><b>2.</b> Relève deux habitudes pouvant perturber son sommeil.<br><b>3.</b> Relève une conséquence professionnelle et une conséquence sociale.<br><b>4.</b> Explique le lien entre manque de sommeil, baisse de vigilance et risque d’accident.<br><b>5.</b> Propose deux mesures adaptées et justifie l’une d’elles.<br><b>6.</b> Distingue le rythme veille-sommeil sur environ 24 h d’un cycle de sommeil d’environ 90 minutes.</p>",
     "corrige": "<p><b>1.</b> L’intervalle est de <b>6 heures</b>. Le temps réellement dormi peut être plus court à cause du délai d’endormissement ou des réveils.</p><p><b>2.</b> Le <b>café</b> le soir et le <b>téléphone</b> au coucher. Le coucher tardif réduit aussi le temps de sommeil.</p><p><b>3.</b> Professionnelle : erreurs, difficultés de concentration. Sociale : irritabilité, relations difficiles avec les collègues.</p><p><b>4.</b> Le manque de sommeil diminue la <b>vigilance</b> : Noé repère moins bien les dangers et risque davantage une erreur ou un accident.</p><p><b>5.</b> Par exemple : limiter les écrans avant le coucher, éviter le café le soir, se coucher plus tôt et à heure régulière, dormir dans une chambre calme et sombre. Éviter la caféine le soir facilite l’endormissement car elle reste active plusieurs heures.</p><p><b>6.</b> Le rythme <b>circadien</b> se répète sur environ 24 h. La nuit comprend plusieurs <b>cycles</b> d’environ 90 minutes, avec du sommeil lent et du sommeil paradoxal.</p><p>✔️ Tes mesures répondent-elles aux causes repérées ? As-tu justifié avec « car » ?</p>"
+   },
+   "mentale": {
+    "centre": "Le sommeil, un rythme biologique",
+    "question": "Comment favoriser un sommeil suffisant et réparateur ?",
+    "branches": [
+     {
+      "titre": "Un rythme biologique",
+      "points": [
+       "Il se répète de façon [[régulière]]",
+       "Le sommeil revient toutes les [[24 heures]]",
+       "[[Mélatonine]] : hormone du sommeil"
+      ]
+     },
+     {
+      "titre": "Une nuit de sommeil",
+      "points": [
+       "4 à 6 [[cycles]] d’environ 1 h 30",
+       "Sommeil lent profond : récupération [[physique]]",
+       "Sommeil paradoxal : récupération [[mentale]]"
+      ]
+     },
+     {
+      "titre": "Le manque de sommeil",
+      "points": [
+       "Santé : [[fatigue]], irritabilité",
+       "Travail : [[accidents]], travail de moins bonne qualité",
+       "Vie sociale : moins d’[[échanges]]"
+      ]
+     },
+     {
+      "titre": "Bien dormir",
+      "points": [
+       "Se coucher à heures [[régulières]]",
+       "Chambre [[calme]], sombre, à environ [[19 °C]]",
+       "Pas d’[[écran]] 30 minutes avant de dormir",
+       "Pas de [[caféine]] ni de repas copieux le soir"
+      ]
+     }
+    ],
+    "url": "fichiers/cap1/A2/A2 - Carte mentale corrigee.pdf"
    }
   },
   "A4": {
@@ -8064,7 +8639,54 @@ window.CONTENU = {
      "titre": "Groupe 5 : réglementation (p. 23)",
      "html": "<p><i>Recopie chaque réponse au bon endroit dans ton manuel.</i></p><p>❓ <b>Info ou intox ?</b> « Un produit autorisé par la loi est sans danger. » → <b>INTOX</b> : l'alcool et le tabac sont autorisés mais réglementés, et ils restent <b>dangereux</b>.</p><p>📍 <b>Manuel p. 23</b></p><p><b>1)</b></p><ul><li>Acheter de la cocaïne sur internet : <b>illicite</b>.</li><li>Consommer du cannabis dans la rue : <b>illicite</b>.</li><li>Laisser un mineur acheter de l'alcool : <b>illicite</b>.</li><li>Un adulte fume du tabac chez lui : <b>licite</b>.</li></ul><p><b>2)</b> Un jeune conducteur a déjà plus de risques d'accident ; l'alcool augmente encore ce risque.</p><p><b>3)</b> Sofiane : permis annulé (6 points en moins), amende de 135 €. Ela : 9 000 € d'amende, 6 points en moins et 3 ans de prison.</p>"
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Les addictions",
+    "question": "Comment sortir d’une addiction avant des conséquences plus graves ?",
+    "branches": [
+     {
+      "titre": "L’addiction",
+      "points": [
+       "[[Dépendance]] à une substance ou à une activité",
+       "À un [[produit]] : tabac, alcool, cannabis",
+       "[[Comportementale]] : jeux, écrans"
+      ]
+     },
+     {
+      "titre": "Les facteurs de risque",
+      "points": [
+       "Liés à la [[personne]]",
+       "Liés à l’[[environnement]]",
+       "Liés au [[produit]] ou au comportement"
+      ]
+     },
+     {
+      "titre": "Les effets",
+      "points": [
+       "À court terme : attention, [[réflexes]] diminués",
+       "À long terme : [[cancers]], maladies du cœur",
+       "[[Polyconsommation]] : les effets s’amplifient"
+      ]
+     },
+     {
+      "titre": "Les conséquences",
+      "points": [
+       "Personnelles : [[santé]], accidents",
+       "Sociales : conflits, [[isolement]]",
+       "Professionnelles : retards, perte d’[[emploi]]"
+      ]
+     },
+     {
+      "titre": "La loi et l’aide",
+      "points": [
+       "[[Licites]] : alcool, tabac ; [[illicite]] : cannabis",
+       "Prévention [[individuelle]] ou [[collective]]",
+       "Aide : [[CJC]], Alcool info service"
+      ]
+     }
+    ],
+    "url": "fichiers/cap1/A4/A4 - Carte mentale corrigee.pdf"
+   }
   },
   "A5": {
    "eleve": "fichiers/cap1/A5/A5 - Fiche élève.pdf",
@@ -10315,6 +10937,50 @@ window.CONTENU = {
     "titre": "Le parcours de Léa",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p>",
     "corrige": "<p><b>1.</b> Il <b>coordonne</b> son suivi et l'oriente dans le parcours de soins.</p><p><b>2.</b> Elle transmet les informations nécessaires au <b>remboursement</b>. Ce n'est pas un moyen de paiement.</p><p><b>3.</b> Le principe de <b>solidarité</b> : le financement est mis en commun.</p><p><b>4.</b> Par exemple la <b>vaccination</b>, qui évite des maladies. D'autres exemples justifiés sont acceptés.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
+   },
+   "mentale": {
+    "centre": "Le système de santé",
+    "question": "Comment préserver sa santé grâce au système de santé ?",
+    "branches": [
+     {
+      "titre": "La santé",
+      "points": [
+       "État de [[bien-être]] physique, [[mental]] et social (OMS)",
+       "[[Capital santé]] : état de santé à un moment donné"
+      ]
+     },
+     {
+      "titre": "Les facteurs de santé",
+      "points": [
+       "Facteurs [[internes]] : âge, sexe, génétique",
+       "Facteurs [[externes]] : habitudes de vie, [[environnement]], accès aux soins"
+      ]
+     },
+     {
+      "titre": "La prévention",
+      "points": [
+       "[[Plan santé]] : programme d’actions des ministères",
+       "Prévention [[collective]] : elle vise un grand nombre de personnes",
+       "Prévention [[individuelle]] : ne pas fumer, se faire dépister"
+      ]
+     },
+     {
+      "titre": "La Sécurité sociale",
+      "points": [
+       "Un système [[solidaire]] : chacun cotise selon ses [[revenus]] et reçoit selon ses [[besoins]]",
+       "L’[[Assurance maladie]] prend en charge la maladie"
+      ]
+     },
+     {
+      "titre": "Le parcours de soins",
+      "points": [
+       "Le [[médecin traitant]] coordonne les soins : on est mieux remboursé",
+       "[[Carte Vitale]] : remboursement automatique",
+       "[[Mon espace santé]] : carnet de santé numérique"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/A1/A1 - Carte mentale corrigee.pdf"
    }
   },
   "A2": {
@@ -10575,6 +11241,53 @@ window.CONTENU = {
     "titre": "La fatigue de Sam",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Sam, 16 ans, prépare un bac professionnel. Il se couche vers 0 h 30 et se lève à 6 h 30. Il utilise son téléphone jusqu'au coucher. Le week-end, ses horaires changent beaucoup. En atelier, il bâille et a du mal à suivre les consignes.</p><p><b>1.</b> Calcule le temps entre son coucher et son lever. Est-ce forcément sa durée réelle de sommeil ?<br><b>2.</b> Relève deux habitudes qui peuvent perturber son sommeil ou ses rythmes.<br><b>3.</b> Explique un risque lié à la fatigue en atelier.<br><b>4.</b> Propose deux changements et justifie chacun.</p>",
     "corrige": "<p><b>1.</b> De 0 h 30 à 6 h 30 : <b>6 heures</b> au lit. Le sommeil réel peut être plus court : Sam ne s'endort pas forcément tout de suite et peut se réveiller.</p><p><b>2.</b> Par exemple : le <b>téléphone</b> jusqu'au coucher ; des <b>horaires irréguliers</b> le week-end ; un coucher tardif alors que le lever est tôt.</p><p><b>3.</b> La fatigue réduit la <b>vigilance</b> : Sam peut rater une consigne de sécurité et faire une erreur.</p><p><b>4.</b> Par exemple :</p><ul><li>Se coucher plus tôt, pour dormir plus longtemps.</li><li>Moins de téléphone le soir, pour limiter la lumière et l'excitation.</li><li>Des horaires plus réguliers, pour moins dérégler ses rythmes.</li></ul><p>D'autres réponses justifiées sont possibles.</p><p>✔️ Sais-tu calculer, relever des facteurs, expliquer une conséquence et justifier une solution ?</p><p>Pour en savoir plus (Inserm) :<br>https://www.inserm.fr/dossier/sommeil/<br>https://www.inserm.fr/dossier/chronobiologie/</p>"
+   },
+   "mentale": {
+    "centre": "Les rythmes biologiques et le sommeil",
+    "question": "Comment les rythmes sociaux perturbent-ils les rythmes biologiques et la santé ?",
+    "branches": [
+     {
+      "titre": "Les rythmes biologiques",
+      "points": [
+       "Variation [[régulière]] d’une fonction de l’organisme",
+       "[[Fréquence]] : nombre de fois par unité de temps",
+       "L’[[horloge biologique]] se trouve dans le cerveau"
+      ]
+     },
+     {
+      "titre": "Le sommeil",
+      "points": [
+       "4 à 5 [[cycles]] par nuit, environ [[8 heures]]",
+       "Sommeil lent profond : récupération [[physique]]",
+       "Sommeil paradoxal : récupération [[mentale]], mémorisation"
+      ]
+     },
+     {
+      "titre": "Les synchroniseurs",
+      "points": [
+       "Alternance [[jour/nuit]], horaires des [[repas]], du travail",
+       "[[Mélatonine]] : hormone du sommeil, produite dans l’obscurité"
+      ]
+     },
+     {
+      "titre": "La désynchronisation",
+      "points": [
+       "Santé : [[fatigue]], troubles du sommeil",
+       "Vie sociale : [[isolement]]",
+       "Au travail ou au lycée : erreurs, [[accidents]]",
+       "Le [[travail de nuit]] en est une cause"
+      ]
+     },
+     {
+      "titre": "L’hygiène du sommeil",
+      "points": [
+       "Se coucher à heures [[régulières]]",
+       "Chambre calme, [[sombre]], entre 16 et 18 °C",
+       "Pas d’[[excitants]] ni d’[[écrans]] le soir"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/A2/A2 - Carte mentale corrigee.pdf"
    }
   },
   "A3": {
@@ -10833,6 +11546,58 @@ window.CONTENU = {
     "titre": "Bouger et rester moins longtemps assis",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Nora va au lycée à pied et fait du sport le mercredi. Les autres jours, elle reste assise plusieurs heures devant un écran après les cours. Pendant un effort, son cœur et sa respiration accélèrent.</p><p><b>1.</b> Relève une activité physique et une période de sédentarité.<br><b>2.</b> Faire du sport supprime-t-il toutes les périodes de sédentarité ?<br><b>3.</b> Explique l'accélération du cœur et de la respiration pendant l'effort.<br><b>4.</b> Propose un changement réaliste pour son temps après les cours.</p>",
     "corrige": "<p><b>1.</b> Marcher ou faire du sport : <b>activité physique</b>. Rester assise devant un écran : <b>sédentarité</b>.</p><p><b>2.</b> <b>Non</b>. On peut faire du sport et passer aussi beaucoup de temps assis.</p><p><b>3.</b> Pendant l'effort, les muscles ont plus de besoins. Le cœur et la respiration accélèrent pour leur apporter plus de <b>dioxygène</b>.</p><p><b>4.</b> Par exemple : couper les longues périodes assises par de la marche ou du mouvement. D'autres propositions adaptées sont acceptées.</p><p>✔️ As-tu utilisé les notions du cours ? As-tu justifié ta proposition ?</p><p>Pour en savoir plus :<br>https://www.ameli.fr/assure/sante/themes/activite-physique-sante/activite-physique-de-l-enfant-et-de-l-adolescent/activite-physique-et-sedentarite-de-l-enfant-de-quoi-parle-t</p>"
+   },
+   "mentale": {
+    "centre": "L’activité physique",
+    "question": "Comment lutter contre la sédentarité et le manque d’activité physique ?",
+    "branches": [
+     {
+      "titre": "Le muscle",
+      "points": [
+       "[[Muscle strié squelettique]] : fixé sur les os par des [[tendons]]",
+       "En se [[contractant]], il tire sur le tendon, qui fait bouger l’os"
+      ]
+     },
+     {
+      "titre": "Les propriétés du muscle",
+      "points": [
+       "[[Excitabilité]] : il répond au système nerveux",
+       "[[Contractilité]] : il se contracte",
+       "[[Élasticité]] : il reprend sa longueur",
+       "[[Tonicité]] : il maintient les postures"
+      ]
+     },
+     {
+      "titre": "Les besoins du muscle",
+      "points": [
+       "Il consomme du [[glucose]] et du [[dioxygène]]",
+       "Il rejette du [[dioxyde de carbone]]"
+      ]
+     },
+     {
+      "titre": "L’adaptation à l’effort",
+      "points": [
+       "Les fréquences [[cardiaque]] et [[respiratoire]] augmentent",
+       "[[Thermorégulation]] : la transpiration refroidit le corps"
+      ]
+     },
+     {
+      "titre": "Les bienfaits",
+      "points": [
+       "Bien-être [[physique]] : moins de maladies",
+       "Bien-être [[mental]] : moins d’anxiété",
+       "Bien-être [[social]] : des liens avec les autres"
+      ]
+     },
+     {
+      "titre": "Bouger assez",
+      "points": [
+       "De 11 à 17 ans : au moins [[1 heure]] par jour (OMS)",
+       "[[Sédentarité]] : position assise ou allongée, éveillé, faible dépense d’énergie"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/A3/A3 - Carte mentale corrigee.pdf"
    }
   },
   "A4": {
@@ -11086,6 +11851,61 @@ window.CONTENU = {
     "titre": "Repérer une difficulté et demander de l’aide",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Sam explique qu’il a du mal à contrôler le temps consacré aux jeux d’argent en ligne. Il dépense de l’argent prévu pour ses transports et manque des cours. Un ami lui dit : « Tu dois juste avoir plus de volonté. »</p><p><b>1.</b> Relève deux conséquences dans la situation.<br><b>2.</b> Quel élément évoque une perte de contrôle ?<br><b>3.</b> Pourquoi le conseil de l’ami est-il insuffisant ?<br><b>4.</b> Propose une personne ou une structure vers laquelle Sam peut se tourner.</p>",
     "corrige": "<p><b>1.</b> L’argent nécessaire aux transports est dépensé ; des cours sont manqués.</p><p><b>2.</b> Sam dit avoir du mal à <b>contrôler</b> le temps qu’il consacre aux jeux.</p><p><b>3.</b> Une difficulté addictive ne se résume pas à la volonté : plusieurs <b>facteurs</b> interviennent et il faut chercher un <b>accompagnement</b> adapté.</p><p><b>4.</b> Par exemple : un médecin, une <b>consultation jeunes consommateurs (CJC)</b> ou un <b>CSAPA</b>.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p><p>Pour en savoir plus :<br>https://www.ameli.fr/assure/sante/themes/addictions/definition-facteurs-favorisants<br>https://www.ameli.fr/assure/sante/themes/addictions/suivi</p>"
+   },
+   "mentale": {
+    "centre": "Les addictions",
+    "question": "Comment prévenir les risques liés aux addictions ?",
+    "branches": [
+     {
+      "titre": "L’addiction",
+      "points": [
+       "[[Dépendance]] à une substance ou à une activité, malgré ses conséquences",
+       "Addiction à un [[produit]] : alcool, tabac, cannabis",
+       "Addiction [[comportementale]] : jeux, réseaux sociaux"
+      ]
+     },
+     {
+      "titre": "Les facteurs de risque",
+      "points": [
+       "Liés à l’[[individu]] : âge, état psychologique",
+       "Liés à l’[[environnement]] : groupe, famille",
+       "Liés au [[produit]] ou au comportement"
+      ]
+     },
+     {
+      "titre": "Le mécanisme",
+      "points": [
+       "La substance [[psychoactive]] agit sur le cerveau",
+       "[[Dopamine]] augmentée : plaisir (circuit de la [[récompense]])",
+       "Messages transmis entre neurones au niveau des [[synapses]]"
+      ]
+     },
+     {
+      "titre": "Les effets et les conséquences",
+      "points": [
+       "Immédiats : baisse des [[réflexes]], somnolence",
+       "À long terme : [[cancers]], maladies cardiovasculaires",
+       "[[Polyconsommation]] : les effets se renforcent",
+       "Sociales : [[isolement]], perte d’emploi"
+      ]
+     },
+     {
+      "titre": "La prévention et l’aide",
+      "points": [
+       "Prévention [[individuelle]] et prévention [[collective]]",
+       "Aide : [[CJC]], infirmière scolaire, médecin"
+      ]
+     },
+     {
+      "titre": "La réglementation",
+      "points": [
+       "Produits [[licites]] mais réglementés : alcool, tabac",
+       "Produit [[illicite]] : cannabis",
+       "[[Répression]] : amende, points retirés, prison"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/A4/A4 - Carte mentale corrigee.pdf"
    }
   },
   "A5": {

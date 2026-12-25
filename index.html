@@ -519,7 +519,7 @@ function module(n, code){
   ].join("");
   const essentiel = c.essentiel.map((x, i) => ficheWeb(x) ? doc("revision", esc(x.titre), "À lire ici ou à imprimer (PDF).", `#/${n.id}/${code}/fiche/${i}`)
     : doc("revision", esc(x.titre), esc(x.detail), x.url)).join("")
-    + (c.mentale ? doc("revision", "Carte mentale pour réviser", "Cherche les mots en ligne ou télécharge le PDF.", `#/${n.id}/${code}/carte-mentale`) : "");
+    + [].concat(c.mentale || []).map((x, i) => doc("revision", "Carte mentale pour réviser" + (x.nom ? " : " + esc(x.nom) : ""), "Cherche les mots en ligne ou télécharge le PDF.", `#/${n.id}/${code}/carte-mentale/${i}`)).join("");
   const sectionEssentiel = essentiel ? `<section class="partie"><h2>L'essentiel</h2><div class="boite">${peutReviser(c) ? doc("revision", "Réviser avant l'éval", "Le parcours complet, étape par étape", `#/${n.id}/${code}/reviser`) : ""}${essentiel}</div></section>` : "";
   const sectionCours = cours ? `<section class="partie"><h2>Le cours</h2><div class="boite">${cours}</div></section>` : "";
   const contenuGauche = sectionCours + blocCorrections + reponses;
@@ -695,9 +695,10 @@ function jeuCompleter(el, j){
   };
 }
 
-/* page « Carte mentale » (champ mentale du module) : le PDF en haut, puis la carte */
-function pageMentale(n, code){
-  const j = (((window.CONTENU || {})[n.id] || {})[code] || {}).mentale;
+/* page « Carte mentale » (champ mentale du module, ou liste de cartes avec un nom) : le PDF en haut, puis la carte */
+function carteMentale(n, code, idx){ return [].concat((((window.CONTENU || {})[n.id] || {})[code] || {}).mentale || [])[idx || 0]; }
+function pageMentale(n, code, idx){
+  const j = carteMentale(n, code, idx);
   if (!j) return module(n, code);
   const L = code[0];
   return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
@@ -740,11 +741,11 @@ function router(){
     : code && sousPage === "quiz" ? pageJeu(n, code, +numJeu)
     : code && sousPage === "corrige" ? pageCorrige(n, code, +numJeu)
     : code && sousPage === "fiche" ? pageFiche(n, code, +numJeu)
-    : code && sousPage === "carte-mentale" ? pageMentale(n, code)
+    : code && sousPage === "carte-mentale" ? pageMentale(n, code, +numJeu || 0)
     : code ? module(n, code) : niveau(n);
   app.innerHTML = page;
   if (jeuEnCours && document.getElementById("jeu")) demarrerJeu(document.getElementById("jeu"), jeuEnCours);
-  if (document.getElementById("mentale")) jeuMentale(document.getElementById("mentale"), window.CONTENU[id][code].mentale);
+  if (document.getElementById("mentale")) jeuMentale(document.getElementById("mentale"), carteMentale(n, code, +numJeu || 0));
   window.scrollTo(0, 0);
   brancherOutils();
 }
