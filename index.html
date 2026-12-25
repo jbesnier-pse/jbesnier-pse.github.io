@@ -126,6 +126,15 @@
   .ligne-jeu select{font:inherit;min-height:44px;padding:6px 8px;border-radius:10px;border:2px solid var(--trait);max-width:100%}
   .ligne-jeu select.juste{border-color:#12a150;background:#e6f6ed}
   .ligne-jeu select.faux{border-color:#e8384f;background:#fdecef}
+  .mentale-centre{border:3px solid var(--t);border-radius:16px;padding:14px;margin:0 0 14px;text-align:center;color:var(--encre)}
+  .mentale-centre b{display:block;font-size:22px;line-height:1.25}
+  .jeu .mentale-outils{grid-template-columns:1fr 1fr}.mentale-outils .bj{text-align:center}
+  .mentale{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+  .mentale section{border:2px solid var(--t);border-radius:12px;overflow:hidden;color:var(--encre)}
+  .jeu .mentale h3{margin:0;padding:8px 12px;font-size:18px;color:var(--encre);background:var(--tp);border-bottom:2px solid var(--t)}
+  .mentale ul{margin:0;padding:8px 12px 10px 28px}.mentale li{margin:6px 0;line-height:1.7}
+  .trou{font:inherit;line-height:1.3;min-width:76px;min-height:34px;padding:3px 8px;border:0;border-bottom:2px dashed var(--encre);border-radius:6px;background:#fff0c2;color:#1b1f3b;cursor:pointer}
+  .trou.vu{min-width:0;padding:3px 2px;border-bottom:2px solid #0a6b29;background:none;color:#0a6b29;font-weight:700}
   .score-jeu{margin:14px 0 0;font-weight:700;color:var(--encre)}
   .exo{padding:18px 20px;font-size:16px}
   .exo h3{margin:0 0 8px;font-size:17px;color:var(--encre)}
@@ -609,7 +618,7 @@ function pageJeu(n, code, idx){
       <div class="boite jeu" id="jeu"></div></section></div>`;
 }
 function demarrerJeu(el, j){
-  ({qcm: jeuQcm, cartes: jeuCartes, trier: jeuTrier, completer: jeuCompleter})[j.jeu](el, j);
+  ({qcm: jeuQcm, cartes: jeuCartes, trier: jeuTrier, completer: jeuCompleter, mentale: jeuMentale})[j.jeu](el, j);
 }
 function finJeu(el, texte, rejouer, nbErreurs, refaire){
   el.innerHTML = `<h3>${texte}</h3><div class="choix">${nbErreurs ? `<button class="bj suite" data-e>Refaire ${nbErreurs > 1 ? `mes ${nbErreurs} erreurs` : "mon erreur"}</button>` : ""}
@@ -683,6 +692,22 @@ function jeuCompleter(el, j){
     el.querySelectorAll("select").forEach((s, k) => { const ok = s.value === P[k].reponse; if (ok) bons++; s.classList.toggle("juste", ok); s.classList.toggle("faux", !ok); });
     el.querySelector(".score-jeu").textContent = `Score : ${bons} / ${P.length}` + (bons === P.length ? " · Bravo !" : " · corrige les cases en rouge puis revérifie.");
   };
+}
+
+/* carte mentale à compléter : les mots entre [[ ]] sont cachés, on touche pour vérifier */
+function jeuMentale(el, j){
+  const texte = t => typo(t).replace(/\[\[(.+?)\]\]/g, (_, m) => `<button class="trou" data-m="${esc(m)}"></button>`);
+  el.innerHTML = `<div class="mentale-centre"><b>${esc(j.centre)}</b><span>${esc(j.question)}</span></div>
+    <div class="choix mentale-outils"><button class="bj" data-tout>Tout montrer</button><button class="bj" data-rien>Tout cacher</button></div><p class="prog" role="status"></p>
+    <div class="mentale">${j.branches.map((b, i) => `<section><h3>${i + 1}. ${esc(b.titre)}</h3><ul>${b.points.map(p => `<li>${texte(p)}</li>`).join("")}</ul></section>`).join("")}</div>`;
+  const trous = [...el.querySelectorAll(".trou")];
+  const montrer = (t, oui) => { t.classList.toggle("vu", oui); t.textContent = oui ? t.dataset.m : "?"; t.setAttribute("aria-label", oui ? t.dataset.m : "Mot caché, toucher pour vérifier"); };
+  const compter = () => el.querySelector(".prog").textContent = `Mots découverts : ${trous.filter(t => t.classList.contains("vu")).length} sur ${trous.length}`;
+  const tous = oui => { trous.forEach(t => montrer(t, oui)); compter(); };
+  trous.forEach(t => t.onclick = () => { montrer(t, !t.classList.contains("vu")); compter(); });
+  el.querySelector("[data-tout]").onclick = () => tous(true);
+  el.querySelector("[data-rien]").onclick = () => tous(false);
+  tous(false);
 }
 
 function router(){
