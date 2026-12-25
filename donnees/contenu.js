@@ -1217,7 +1217,60 @@ window.CONTENU = {
      "url": "fichiers/premiere/B3/B3 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Le bruit au quotidien",
+    "question": "Comment le bruit agit-il sur la santé et comment s’en protéger ?",
+    "branches": [
+     {
+      "titre": "Le son",
+      "points": [
+       "Onde qui fait vibrer l’[[air]] ; [[bruit]] : son gênant",
+       "[[Intensité]], en [[décibels]] : fort ou faible",
+       "[[Fréquence]], en [[hertz]] : aigu ou grave"
+      ]
+     },
+     {
+      "titre": "Le danger",
+      "points": [
+       "Il dépend du [[niveau sonore]] et de la [[durée]]",
+       "Seuil de nocivité : [[80 dB(A)]] pendant 8 heures"
+      ]
+     },
+     {
+      "titre": "L’oreille",
+      "points": [
+       "[[Externe]] : capte l’onde jusqu’au tympan",
+       "[[Moyenne]] : les osselets amplifient",
+       "[[Interne]] : la cochlée crée l’[[influx nerveux]]"
+      ]
+     },
+     {
+      "titre": "Les conséquences",
+      "points": [
+       "Auditives : [[acouphènes]], hyperacousie, [[surdité]]",
+       "Extra-auditives : stress, troubles du [[sommeil]]",
+       "Sociales : conflits, [[isolement]]"
+      ]
+     },
+     {
+      "titre": "Les mesures collectives",
+      "points": [
+       "[[Réglementation]] : 102 dB(A) au plus dans les lieux musicaux",
+       "[[Sanctions]] en cas de tapage",
+       "[[Campagnes]] de prévention"
+      ]
+     },
+     {
+      "titre": "Les mesures individuelles",
+      "points": [
+       "Porter des [[bouchons d’oreille]]",
+       "S’[[éloigner]] des enceintes, faire des [[pauses]]"
+      ]
+     }
+    ],
+    "url": "fichiers/premiere/B3/B3 - Carte mentale corrigee.pdf"
+   }
   },
   "B4": {
    "eleve": "fichiers/premiere/B4/B4 - Fiche élève.pdf",
@@ -1519,7 +1572,53 @@ window.CONTENU = {
      "url": "fichiers/premiere/B4/B4 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "L’eau et le développement durable",
+    "question": "Comment préserver les ressources en eau ?",
+    "branches": [
+     {
+      "titre": "La répartition de l’eau",
+      "points": [
+       "Eau [[salée]] : plus de 97 % ; eau [[douce]] : moins de 2,5 %",
+       "Répartition [[inégale]] dans le monde",
+       "[[Stress hydrique]] : la demande dépasse la quantité disponible"
+      ]
+     },
+     {
+      "titre": "Le circuit urbain",
+      "points": [
+       "Captage, [[potabilisation]], distribution",
+       "Usages, collecte, [[épuration]]",
+       "Rejet dans le [[milieu]] ou réutilisation"
+      ]
+     },
+     {
+      "titre": "Pourquoi traiter l’eau ?",
+      "points": [
+       "Eau [[potable]] : bue sans danger pour la santé",
+       "Eau [[usée]] : chargée de polluants",
+       "Sans traitement : maladies, [[pollution]] des milieux"
+      ]
+     },
+     {
+      "titre": "La consommation",
+      "points": [
+       "Environ [[150 L]] par jour et par Français ; premier poste : l’[[hygiène]]",
+       "[[Indirecte]] : eau utilisée pour produire aliments et objets",
+       "[[Empreinte eau]] : directe et indirecte"
+      ]
+     },
+     {
+      "titre": "Préserver l’eau",
+      "points": [
+       "Collectif : principe [[pollueur-payeur]], protection des [[captages]]",
+       "Individuel : [[douche]] courte, réparer les [[fuites]]"
+      ]
+     }
+    ],
+    "url": "fichiers/premiere/B4/B4 - Carte mentale corrigee.pdf"
+   }
   },
   "C3": {
    "eleve": "fichiers/premiere/C3/C3 - Les acteurs de prévention - ELEVE QR.pdf",
