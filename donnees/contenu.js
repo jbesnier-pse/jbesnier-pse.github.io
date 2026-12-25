@@ -2766,60 +2766,6 @@ window.CONTENU = {
        "explication": "La responsabilité civile répare le préjudice de la victime ; la responsabilité pénale sanctionne une infraction (amende, faute inexcusable)."
       }
      ]
-    },
-    {
-     "titre": "Carte mentale à compléter",
-     "detail": "Cherche de mémoire, puis touche pour vérifier · 5 min",
-     "jeu": "mentale",
-     "centre": "La déclaration et la réparation des AT et des MP",
-     "question": "Quelles démarches effectuer et à quelle indemnisation a-t-on droit ?",
-     "branches": [
-      {
-       "titre": "L’accident du travail (AT)",
-       "points": [
-        "Événement [[soudain]], par le fait ou à l’occasion du travail",
-        "Le salarié informe l’employeur sous [[24 h]]",
-        "L’employeur déclare à la [[CPAM]] sous [[48 h]]"
-       ]
-      },
-      {
-       "titre": "La maladie professionnelle (MP)",
-       "points": [
-        "Due à une exposition [[chronique]] à un danger",
-        "C’est le [[salarié]] qui déclare à la CPAM, dans les [[15 jours]] suivant l’arrêt (2 ans au maximum)",
-        "Un [[tableau]] précise maladie, délai et travaux"
-       ]
-      },
-      {
-       "titre": "Les prestations en nature",
-       "points": [
-        "Remboursement des [[soins]]",
-        "Prise en charge à [[100 %]] (tarifs de la Sécurité sociale)"
-       ]
-      },
-      {
-       "titre": "Les prestations en espèces",
-       "points": [
-        "Indemnité journalière : [[60 %]] du salaire journalier pendant 28 jours, puis [[80 %]]",
-        "Séquelle permanente : [[rente]] d’incapacité",
-        "Décès : rente aux [[ayants droit]]"
-       ]
-      },
-      {
-       "titre": "La responsabilité de l’employeur",
-       "points": [
-        "Il a une obligation de [[sécurité]]",
-        "Responsabilité [[civile]] : réparer le dommage",
-        "Responsabilité [[pénale]] : être sanctionné",
-        "Faute [[inexcusable]] : danger connu, ou qui aurait dû l’être, sans mesure prise"
-       ]
-      }
-     ]
-    },
-    {
-     "titre": "Carte mentale : le corrigé",
-     "url": "fichiers/terminale/C8/C8 - Carte mentale corrigee.pdf",
-     "detail": "PDF à ouvrir après avoir cherché. Ne l’imprime pas."
     }
    ],
    "exercice": {
@@ -2832,6 +2778,53 @@ window.CONTENU = {
     "consigne": "<p>Un DM est à rendre pour ce module.</p><p>La fiche élève contient les consignes de la production vidéo. Respecte le format, le contenu et la date de remise donnés en classe.</p><p>Les quiz servent à réviser ; prépare ensuite ta propre production.</p>",
     "prepare": "<p>Avant de produire la vidéo demandée :</p><p><b>1.</b> Relis la consigne et repère tous les thèmes attendus.<br><b>2.</b> Repère dans le cours les documents utiles pour chaque thème.<br><b>3.</b> Vérifie les acteurs, les démarches et les délais dans les documents de référence.<br><b>4.</b> Choisis tes propres exemples.<br><b>5.</b> Organise ta présentation et prépare les supports visuels.</p><p>💡 Les réponses du cours servent à comprendre ; rédige ta propre production pour le public demandé.<br>✅ Ensuite, vérifie ton DM avec « Je vérifie avant de rendre ».</p>",
     "verifie": "<p><i>Compare ta production avec la consigne de la fiche élève.</i></p><ul><li>☐ Je distingue AT et MP et mes exemples sont adaptés.</li><li>☐ J’explique les démarches et les acteurs sans les confondre.</li><li>☐ Les documents et délais sont vérifiés.</li><li>☐ Je distingue les types de prestations.</li><li>☐ Je traite les responsabilités demandées.</li><li>☐ Le vocabulaire et les supports visuels sont clairs.</li><li>☐ La durée, le format et le mode de remise sont respectés.</li></ul><p>Cette liste aide à relire ton travail : ce n’est ni un script ni un corrigé du DM.</p><p>Pour en savoir plus :<br>https://www.ameli.fr/assure/droits-demarches/maladie-accident-hospitalisation/accident-travail-trajet<br>https://www.ameli.fr/entreprise/vos-salaries/maladie-professionnelle/demarches</p>"
+   },
+   "mentale": {
+    "centre": "La déclaration et la réparation des AT et des MP",
+    "question": "Quelles démarches effectuer et à quelle indemnisation a-t-on droit ?",
+    "branches": [
+     {
+      "titre": "L’accident du travail (AT)",
+      "points": [
+       "Événement [[soudain]], par le fait ou à l’occasion du travail",
+       "Le salarié informe l’employeur sous [[24 h]]",
+       "L’employeur déclare à la [[CPAM]] sous [[48 h]]"
+      ]
+     },
+     {
+      "titre": "La maladie professionnelle (MP)",
+      "points": [
+       "Due à une exposition [[chronique]] à un danger",
+       "C’est le [[salarié]] qui déclare à la CPAM, dans les [[15 jours]] suivant l’arrêt (2 ans au maximum)",
+       "Un [[tableau]] précise maladie, délai et travaux"
+      ]
+     },
+     {
+      "titre": "Les prestations en nature",
+      "points": [
+       "Remboursement des [[soins]]",
+       "Prise en charge à [[100 %]] (tarifs de la Sécurité sociale)"
+      ]
+     },
+     {
+      "titre": "Les prestations en espèces",
+      "points": [
+       "Indemnité journalière : [[60 %]] du salaire journalier pendant 28 jours, puis [[80 %]]",
+       "Séquelle permanente : [[rente]] d’incapacité",
+       "Décès : rente aux [[ayants droit]]"
+      ]
+     },
+     {
+      "titre": "La responsabilité de l’employeur",
+      "points": [
+       "Il a une obligation de [[sécurité]]",
+       "Responsabilité [[civile]] : réparer le dommage",
+       "Responsabilité [[pénale]] : être sanctionné",
+       "Faute [[inexcusable]] : danger connu, ou qui aurait dû l’être, sans mesure prise"
+      ]
+     }
+    ],
+    "url": "fichiers/terminale/C8/C8 - Carte mentale corrigee.pdf"
    }
   },
   "A9": {
@@ -3122,68 +3115,61 @@ window.CONTENU = {
      "titre": "Sujet type évaluation 2",
      "detail": "30 min · sans ton cours, sur une feuille, puis corrige-toi avec ton cours et la fiche de révision",
      "url": "fichiers/terminale/A9/A9 - Sujet type évaluation 2.pdf"
-    },
-    {
-     "titre": "Carte mentale à compléter",
-     "detail": "Cherche de mémoire, puis touche pour vérifier · 5 min",
-     "jeu": "mentale",
-     "centre": "La sécurité alimentaire",
-     "question": "Comment garantir la sécurité alimentaire du consommateur ?",
-     "branches": [
-      {
-       "titre": "La qualité sanitaire",
-       "points": [
-        "Qualité [[chimique]] : par exemple les pesticides",
-        "Qualité [[microbiologique]] : bactéries, virus",
-        "[[LMR]] : quantité de pesticide à ne pas dépasser",
-        "[[TIAC]] : au moins deux cas, mêmes symptômes, même aliment"
-       ]
-      },
-      {
-       "titre": "Le froid et l’hygiène",
-       "points": [
-        "Le froid ralentit (+4 °C) ou [[stoppe]] (−18 °C) la multiplication, il ne [[détruit]] pas les microorganismes",
-        "Respecter la [[chaîne du froid]], ne pas [[recongeler]]",
-        "Se laver les [[mains]], nettoyer les surfaces"
-       ]
-      },
-      {
-       "titre": "Les dates",
-       "points": [
-        "[[DLC]] : après la date, risque pour la [[santé]]",
-        "[[DDM]] : après la date, perte de goût ou d’aspect, sans risque"
-       ]
-      },
-      {
-       "titre": "L’allergie alimentaire",
-       "points": [
-        "[[Allergène]] : substance pouvant provoquer une réaction allergique",
-        "[[14]] familles d’allergènes à signaler sur l’étiquette",
-        "Risque mortel : le [[choc anaphylactique]]",
-        "[[Additif]] : lettre E suivie de 3 ou 4 chiffres"
-       ]
-      },
-      {
-       "titre": "Le dispositif de sécurité",
-       "points": [
-        "Réglementation européenne : le [[Paquet hygiène]]",
-        "Des [[contrôles]], avec des sanctions",
-        "Principe de [[prévention]] : risque confirmé",
-        "Principe de [[précaution]] : risque suspecté, sans preuve complète"
-       ]
-      }
-     ]
-    },
-    {
-     "titre": "Carte mentale : le corrigé",
-     "url": "fichiers/terminale/A9/A9 - Carte mentale corrigee.pdf",
-     "detail": "PDF à ouvrir après avoir cherché. Ne l’imprime pas."
     }
    ],
    "exercice": {
     "titre": "Avant le pique-nique",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Pour un pique-nique, un groupe prévoit des sandwiches réfrigérés. Le trajet dure deux heures, sans sac isotherme. Une personne est allergique au lait. Un produit acheté fait l'objet d'un rappel officiel.</p><p><b>1.</b> Relève deux points à vérifier avant le départ.<br><b>2.</b> Explique le risque lié au transport.<br><b>3.</b> Comment prendre en compte l'allergie ?<br><b>4.</b> Que faire du produit rappelé ?</p>",
     "corrige": "<p><b>1.</b> Par exemple : les conditions de conservation, la <b>DLC</b>, les <b>allergènes</b>, les informations du rappel.</p><p><b>2.</b> Sans froid, les micro-organismes peuvent se multiplier dans les aliments périssables : la <b>chaîne du froid</b> est rompue.</p><p><b>3.</b> Lire la liste des ingrédients et les mentions d'allergènes, choisir un produit adapté et éviter les contaminations croisées.</p><p><b>4.</b> Ne pas le manger et suivre les consignes du rappel (retour en magasin, destruction…).</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p><p>Pour en savoir plus :<br>https://www.anses.fr/fr/content/temperature-des-refrigerateurs-des-europeens-proteger-les-consommateurs</p>"
+   },
+   "mentale": {
+    "centre": "La sécurité alimentaire",
+    "question": "Comment garantir la sécurité alimentaire du consommateur ?",
+    "branches": [
+     {
+      "titre": "La qualité sanitaire",
+      "points": [
+       "Qualité [[chimique]] : par exemple les pesticides",
+       "Qualité [[microbiologique]] : bactéries, virus",
+       "[[LMR]] : quantité de pesticide à ne pas dépasser",
+       "[[TIAC]] : au moins deux cas, mêmes symptômes, même aliment"
+      ]
+     },
+     {
+      "titre": "Le froid et l’hygiène",
+      "points": [
+       "Le froid ralentit (+4 °C) ou [[stoppe]] (−18 °C) la multiplication, il ne [[détruit]] pas les microorganismes",
+       "Respecter la [[chaîne du froid]], ne pas [[recongeler]]",
+       "Se laver les [[mains]], nettoyer les surfaces"
+      ]
+     },
+     {
+      "titre": "Les dates",
+      "points": [
+       "[[DLC]] : après la date, risque pour la [[santé]]",
+       "[[DDM]] : après la date, perte de goût ou d’aspect, sans risque"
+      ]
+     },
+     {
+      "titre": "L’allergie alimentaire",
+      "points": [
+       "[[Allergène]] : substance pouvant provoquer une réaction allergique",
+       "[[14]] familles d’allergènes à signaler sur l’étiquette",
+       "Risque mortel : le [[choc anaphylactique]]",
+       "[[Additif]] : lettre E suivie de 3 ou 4 chiffres"
+      ]
+     },
+     {
+      "titre": "Le dispositif de sécurité",
+      "points": [
+       "Réglementation européenne : le [[Paquet hygiène]]",
+       "Des [[contrôles]], avec des sanctions",
+       "Principe de [[prévention]] : risque confirmé",
+       "Principe de [[précaution]] : risque suspecté, sans preuve complète"
+      ]
+     }
+    ],
+    "url": "fichiers/terminale/A9/A9 - Carte mentale corrigee.pdf"
    }
   },
   "B5": {
@@ -3442,66 +3428,6 @@ window.CONTENU = {
        "explication": "Sécheresses, canicules et inondations en sont des conséquences."
       }
      ]
-    },
-    {
-     "titre": "Carte mentale à compléter",
-     "detail": "Cherche de mémoire, puis touche pour vérifier · 5 min",
-     "jeu": "mentale",
-     "centre": "Les ressources en énergie",
-     "question": "Comment préserver les ressources en énergie et limiter le changement climatique ?",
-     "branches": [
-      {
-       "titre": "Les sources d’énergie",
-       "points": [
-        "[[Renouvelables]] : soleil, vent, eau, biomasse, géothermie",
-        "Non renouvelables [[fossiles]] : charbon, pétrole, gaz",
-        "Non renouvelable [[fissile]] : l’[[uranium]], qui produit des déchets radioactifs"
-       ]
-      },
-      {
-       "titre": "La répartition",
-       "points": [
-        "Les réserves sont [[inégalement]] réparties",
-        "L’Europe en a peu : elle [[dépend]] des pays producteurs"
-       ]
-      },
-      {
-       "titre": "La consommation d’un ménage",
-       "points": [
-        "Premier poste du logement : le [[chauffage]]",
-        "Les [[transports]] pèsent aussi lourd",
-        "[[Empreinte carbone]] : quantité de CO<sub>2</sub> émise par une personne, une activité ou un produit"
-       ]
-      },
-      {
-       "titre": "Les impacts",
-       "points": [
-        "Phénomène naturel amplifié par l’homme : l’[[effet de serre]]",
-        "Environnement : [[réchauffement]] climatique, disparition d’espèces",
-        "Santé : maladies [[respiratoires]], maladies du cœur"
-       ]
-      },
-      {
-       "titre": "Les mesures collectives",
-       "points": [
-        "Objectif 2050 : la [[neutralité carbone]]",
-        "[[Réglementation]], énergies renouvelables, aides",
-        "[[Rénovation]] des bâtiments"
-       ]
-      },
-      {
-       "titre": "Les gestes individuels",
-       "points": [
-        "Baisser le [[chauffage]], éteindre les [[veilles]]",
-        "Préférer le [[vélo]] ou les transports en commun"
-       ]
-      }
-     ]
-    },
-    {
-     "titre": "Carte mentale : le corrigé",
-     "url": "fichiers/terminale/B5/B5 - Carte mentale corrigee.pdf",
-     "detail": "PDF à ouvrir après avoir cherché. Ne l’imprime pas."
     }
    ],
    "exercice": {
@@ -3515,7 +3441,60 @@ window.CONTENU = {
      "detail": "Choisis une mesure individuelle et une mesure collective, puis explique leur intérêt.",
      "url": "fichiers/terminale/B5/B5 - Guide economiser eau et energie.pdf"
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Les ressources en énergie",
+    "question": "Comment préserver les ressources en énergie et limiter le changement climatique ?",
+    "branches": [
+     {
+      "titre": "Les sources d’énergie",
+      "points": [
+       "[[Renouvelables]] : soleil, vent, eau, biomasse, géothermie",
+       "Non renouvelables [[fossiles]] : charbon, pétrole, gaz",
+       "Non renouvelable [[fissile]] : l’[[uranium]], qui produit des déchets radioactifs"
+      ]
+     },
+     {
+      "titre": "La répartition",
+      "points": [
+       "Les réserves sont [[inégalement]] réparties",
+       "L’Europe en a peu : elle [[dépend]] des pays producteurs"
+      ]
+     },
+     {
+      "titre": "La consommation d’un ménage",
+      "points": [
+       "Premier poste du logement : le [[chauffage]]",
+       "Les [[transports]] pèsent aussi lourd",
+       "[[Empreinte carbone]] : quantité de CO<sub>2</sub> émise par une personne, une activité ou un produit"
+      ]
+     },
+     {
+      "titre": "Les impacts",
+      "points": [
+       "Phénomène naturel amplifié par l’homme : l’[[effet de serre]]",
+       "Environnement : [[réchauffement]] climatique, disparition d’espèces",
+       "Santé : maladies [[respiratoires]], maladies du cœur"
+      ]
+     },
+     {
+      "titre": "Les mesures collectives",
+      "points": [
+       "Objectif 2050 : la [[neutralité carbone]]",
+       "[[Réglementation]], énergies renouvelables, aides",
+       "[[Rénovation]] des bâtiments"
+      ]
+     },
+     {
+      "titre": "Les gestes individuels",
+      "points": [
+       "Baisser le [[chauffage]], éteindre les [[veilles]]",
+       "Préférer le [[vélo]] ou les transports en commun"
+      ]
+     }
+    ],
+    "url": "fichiers/terminale/B5/B5 - Carte mentale corrigee.pdf"
+   }
   },
   "C12": {
    "eleve": "fichiers/terminale/C12/C12 - Fiche élève.pdf",
@@ -4100,67 +4079,60 @@ window.CONTENU = {
        "explication": "Elle protège notamment les plus fragiles."
       }
      ]
-    },
-    {
-     "titre": "Carte mentale à compléter",
-     "detail": "Cherche de mémoire, puis touche pour vérifier · 5 min",
-     "jeu": "mentale",
-     "centre": "Le suivi de la santé au travail",
-     "question": "Quel est l’intérêt du suivi de la santé au travail et de la vaccination pour un salarié ?",
-     "branches": [
-      {
-       "titre": "Le suivi médical",
-       "points": [
-        "Assuré par le [[SPST]] (service de prévention et de santé au travail)",
-        "Suivi simple : [[VIP]] dans les 3 mois, puis tous les [[5 ans]] au plus",
-        "Suivi adapté (nuit, grossesse, moins de 18 ans…) : tous les [[3 ans]] au plus",
-        "Suivi renforcé : [[EMA]] avant la prise de poste, puis tous les [[4 ans]] au plus"
-       ]
-      },
-      {
-       "titre": "Les défenses de l’organisme",
-       "points": [
-        "1re ligne : la barrière [[cutanéo-muqueuse]]",
-        "2e ligne : réaction [[inflammatoire]] et [[phagocytose]]",
-        "3e ligne : lymphocytes [[B]] (anticorps) et lymphocytes [[T]] (cellules infectées détruites)"
-       ]
-      },
-      {
-       "titre": "Antigène et anticorps",
-       "points": [
-        "[[Antigène]] : substance étrangère à l’organisme",
-        "[[Anticorps]] : molécule qui neutralise l’antigène",
-        "À un antigène correspond un anticorps [[spécifique]]"
-       ]
-      },
-      {
-       "titre": "Le principe de la vaccination",
-       "points": [
-        "On introduit un antigène rendu [[inoffensif]]",
-        "L’organisme garde des lymphocytes [[mémoire]]",
-        "Au vrai contact, la réponse est plus [[rapide]] et plus efficace"
-       ]
-      },
-      {
-       "titre": "L’intérêt de la vaccination",
-       "points": [
-        "Protection [[individuelle]] : le salarié ne développe pas la maladie",
-        "Protection [[collective]] : il ne la transmet pas",
-        "Selon le secteur, vaccins [[obligatoires]] ou recommandés"
-       ]
-      }
-     ]
-    },
-    {
-     "titre": "Carte mentale : le corrigé",
-     "url": "fichiers/terminale/C7/C7 - Carte mentale corrigee.pdf",
-     "detail": "PDF à ouvrir après avoir cherché. Ne l’imprime pas."
     }
    ],
    "exercice": {
     "titre": "Une situation au travail",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Alex commence à travailler dans un laboratoire. Il doit suivre les consignes d'hygiène et porter les protections de son poste. Il dit : « Puisque je suis vacciné contre certaines maladies, je peux oublier les protections et le suivi de santé au travail. »</p><p><b>1.</b> Quel est le rôle du suivi de santé au travail ?<br><b>2.</b> Pourquoi faut-il tenir compte des risques du poste pour ce suivi ?<br><b>3.</b> Explique le principe de la vaccination avec les mots « mémoire immunitaire ».<br><b>4.</b> La phrase d'Alex est-elle correcte ? Justifie et cite deux mesures de prévention à garder.</p>",
     "corrige": "<p><b>1.</b> Il aide à <b>prévenir</b> les atteintes à la santé liées au travail et à repérer les besoins de prévention.</p><p><b>2.</b> Chaque poste expose à des <b>risques différents</b> : le suivi tient compte de ces risques et de la situation du salarié.</p><p><b>3.</b> La vaccination prépare les défenses contre un agent précis. La <b>mémoire immunitaire</b> permet une réponse plus rapide lors d'une nouvelle rencontre avec cet agent.</p><p><b>4.</b> <b>Non</b>. Un vaccin ne protège pas contre tous les agents biologiques et ne remplace ni le suivi ni les autres mesures. Alex doit par exemple respecter l'<b>hygiène des mains</b> et porter ses <b>protections</b>.</p><p>✔️ As-tu répondu aux quatre questions, expliqué la mémoire immunitaire et donné deux mesures ?</p><p>Pour en savoir plus (INRS) :<br>https://www.inrs.fr/risques/biologiques/prevention</p>"
+   },
+   "mentale": {
+    "centre": "Le suivi de la santé au travail",
+    "question": "Quel est l’intérêt du suivi de la santé au travail et de la vaccination pour un salarié ?",
+    "branches": [
+     {
+      "titre": "Le suivi médical",
+      "points": [
+       "Assuré par le [[SPST]] (service de prévention et de santé au travail)",
+       "Suivi simple : [[VIP]] dans les 3 mois, puis tous les [[5 ans]] au plus",
+       "Suivi adapté (nuit, grossesse, moins de 18 ans…) : tous les [[3 ans]] au plus",
+       "Suivi renforcé : [[EMA]] avant la prise de poste, puis tous les [[4 ans]] au plus"
+      ]
+     },
+     {
+      "titre": "Les défenses de l’organisme",
+      "points": [
+       "1re ligne : la barrière [[cutanéo-muqueuse]]",
+       "2e ligne : réaction [[inflammatoire]] et [[phagocytose]]",
+       "3e ligne : lymphocytes [[B]] (anticorps) et lymphocytes [[T]] (cellules infectées détruites)"
+      ]
+     },
+     {
+      "titre": "Antigène et anticorps",
+      "points": [
+       "[[Antigène]] : substance étrangère à l’organisme",
+       "[[Anticorps]] : molécule qui neutralise l’antigène",
+       "À un antigène correspond un anticorps [[spécifique]]"
+      ]
+     },
+     {
+      "titre": "Le principe de la vaccination",
+      "points": [
+       "On introduit un antigène rendu [[inoffensif]]",
+       "L’organisme garde des lymphocytes [[mémoire]]",
+       "Au vrai contact, la réponse est plus [[rapide]] et plus efficace"
+      ]
+     },
+     {
+      "titre": "L’intérêt de la vaccination",
+      "points": [
+       "Protection [[individuelle]] : le salarié ne développe pas la maladie",
+       "Protection [[collective]] : il ne la transmet pas",
+       "Selon le secteur, vaccins [[obligatoires]] ou recommandés"
+      ]
+     }
+    ],
+    "url": "fichiers/terminale/C7/C7 - Carte mentale corrigee.pdf"
    }
   },
   "C9": {

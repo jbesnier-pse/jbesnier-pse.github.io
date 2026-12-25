@@ -518,7 +518,8 @@ function module(n, code){
     lienDispositifs
   ].join("");
   const essentiel = c.essentiel.map((x, i) => ficheWeb(x) ? doc("revision", esc(x.titre), "À lire ici ou à imprimer (PDF).", `#/${n.id}/${code}/fiche/${i}`)
-    : doc("revision", esc(x.titre), esc(x.detail), x.url)).join("");
+    : doc("revision", esc(x.titre), esc(x.detail), x.url)).join("")
+    + (c.mentale ? doc("revision", "Carte mentale", "Cherche les mots de mémoire, puis vérifie.", `#/${n.id}/${code}/carte-mentale`) : "");
   const sectionEssentiel = essentiel ? `<section class="partie"><h2>L'essentiel</h2><div class="boite">${peutReviser(c) ? doc("revision", "Réviser avant l'éval", "Le parcours complet, étape par étape", `#/${n.id}/${code}/reviser`) : ""}${essentiel}</div></section>` : "";
   const sectionCours = cours ? `<section class="partie"><h2>Le cours</h2><div class="boite">${cours}</div></section>` : "";
   const contenuGauche = sectionCours + blocCorrections + reponses;
@@ -618,7 +619,7 @@ function pageJeu(n, code, idx){
       <div class="boite jeu" id="jeu"></div></section></div>`;
 }
 function demarrerJeu(el, j){
-  ({qcm: jeuQcm, cartes: jeuCartes, trier: jeuTrier, completer: jeuCompleter, mentale: jeuMentale})[j.jeu](el, j);
+  ({qcm: jeuQcm, cartes: jeuCartes, trier: jeuTrier, completer: jeuCompleter})[j.jeu](el, j);
 }
 function finJeu(el, texte, rejouer, nbErreurs, refaire){
   el.innerHTML = `<h3>${texte}</h3><div class="choix">${nbErreurs ? `<button class="bj suite" data-e>Refaire ${nbErreurs > 1 ? `mes ${nbErreurs} erreurs` : "mon erreur"}</button>` : ""}
@@ -694,6 +695,20 @@ function jeuCompleter(el, j){
   };
 }
 
+/* page « Carte mentale » (champ mentale du module) : le PDF en haut, puis la carte */
+function pageMentale(n, code){
+  const j = (((window.CONTENU || {})[n.id] || {})[code] || {}).mentale;
+  if (!j) return module(n, code);
+  const L = code[0];
+  return `<header class="entete-module" style="--t:var(--${L})"><div class="cadre large">
+      <a class="retour" href="#/${n.id}/${code}">${ICO.retour}Module ${code}</a>
+      <p>Carte mentale · Module ${code}</p><h1 class="noir">${esc(j.centre)}</h1>
+      <span class="geant noir" aria-hidden="true">${code}</span></div></header>
+    <div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><section class="partie">
+      <a class="bouton-pdf" href="${encodeURI(j.url)}" download>Télécharger en PDF</a>
+      <p>Cherche chaque mot de mémoire, puis touche la case pour vérifier.</p>
+      <div class="boite jeu" id="mentale"></div></section></div>`;
+}
 /* carte mentale à compléter : les mots entre [[ ]] sont cachés, on touche pour vérifier */
 function jeuMentale(el, j){
   const texte = t => typo(t).replace(/\[\[(.+?)\]\]/g, (_, m) => `<button class="trou" data-m="${esc(m)}"></button>`);
@@ -725,9 +740,11 @@ function router(){
     : code && sousPage === "quiz" ? pageJeu(n, code, +numJeu)
     : code && sousPage === "corrige" ? pageCorrige(n, code, +numJeu)
     : code && sousPage === "fiche" ? pageFiche(n, code, +numJeu)
+    : code && sousPage === "carte-mentale" ? pageMentale(n, code)
     : code ? module(n, code) : niveau(n);
   app.innerHTML = page;
   if (jeuEnCours && document.getElementById("jeu")) demarrerJeu(document.getElementById("jeu"), jeuEnCours);
+  if (document.getElementById("mentale")) jeuMentale(document.getElementById("mentale"), window.CONTENU[id][code].mentale);
   window.scrollTo(0, 0);
   brancherOutils();
 }
@@ -806,7 +823,7 @@ document.getElementById("lecteur-fermer").addEventListener("click", fermerPdf);
 
 document.addEventListener("click", e => {
   const pdf = e.target.closest("a[href]");
-  if (lecteurPdfAndroid && pdf && pdf.closest("#app") && /\.pdf(\?|#|$)/i.test(pdf.getAttribute("href"))
+  if (lecteurPdfAndroid && pdf && !pdf.hasAttribute("download") && pdf.closest("#app") && /\.pdf(\?|#|$)/i.test(pdf.getAttribute("href"))
       && e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
     e.preventDefault();
     ouvrirPdf(pdf.href, pdf.textContent.trim().replace(/\s+/g, " ").slice(0, 80) || "Document");
