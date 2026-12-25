@@ -644,7 +644,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/premiere/A6/A6 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A6",
+     "sujet": "fichiers/premiere/A6/A6 - Evaluation sujet.pdf",
+     "correction": "fichiers/premiere/A6/A6 - Evaluation correction.pdf"
+    }
+   ]
   },
   "A7": {
    "eleve": "fichiers/premiere/A7/A7 - Fiche élève.pdf",
@@ -934,7 +941,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/premiere/A7/A7 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A7",
+     "sujet": "fichiers/premiere/A7/A7 - Evaluation sujet.pdf",
+     "correction": "fichiers/premiere/A7/A7 - Evaluation correction.pdf"
+    }
+   ]
   },
   "B3": {
    "eleve": "fichiers/premiere/B3/B3 - Fiche élève.pdf",
@@ -3509,7 +3523,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/terminale/A9/A9 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A9",
+     "sujet": "fichiers/terminale/A9/A9 - Evaluation sujet.pdf",
+     "correction": "fichiers/terminale/A9/A9 - Evaluation correction.pdf"
+    }
+   ]
   },
   "B5": {
    "eleve": "fichiers/terminale/B5/B5 - Fiche élève.pdf",
@@ -3833,7 +3854,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/terminale/B5/B5 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation B5",
+     "sujet": "fichiers/terminale/B5/B5 - Evaluation sujet.pdf",
+     "correction": "fichiers/terminale/B5/B5 - Evaluation correction.pdf"
+    }
+   ]
   },
   "C12": {
    "eleve": "fichiers/terminale/C12/C12 - Fiche élève.pdf",
@@ -5960,7 +5988,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/cap2/C2/C2 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation C2, C3 et C4",
+     "sujet": "fichiers/cap2/C4/C2-C3-C4 - Evaluation sujet.pdf",
+     "correction": "fichiers/cap2/C4/C2-C3-C4 - Evaluation correction.pdf"
+    }
+   ]
   },
   "C3": {
    "eleve": "fichiers/cap2/C3/C3 - Fiche élève.pdf",
@@ -6275,7 +6310,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/cap2/C3/C3 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation C2, C3 et C4",
+     "sujet": "fichiers/cap2/C4/C2-C3-C4 - Evaluation sujet.pdf",
+     "correction": "fichiers/cap2/C4/C2-C3-C4 - Evaluation correction.pdf"
+    }
+   ]
   },
   "C4": {
    "eleve": "fichiers/cap2/C4/C4 - Fiche élève.pdf",
@@ -6565,7 +6607,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/cap2/C4/C4 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation C2, C3 et C4",
+     "sujet": "fichiers/cap2/C4/C2-C3-C4 - Evaluation sujet.pdf",
+     "correction": "fichiers/cap2/C4/C2-C3-C4 - Evaluation correction.pdf"
+    }
+   ]
   },
   "C6": {
    "eleve": "fichiers/cap2/C6/C6 - Fiche élève.pdf",
@@ -8182,7 +8231,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/cap1/A1/A1 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A1",
+     "sujet": "fichiers/cap1/A1/A1 - Evaluation sujet.pdf",
+     "correction": "fichiers/cap1/A1/A1 - Evaluation correction.pdf"
+    }
+   ]
   },
   "A2": {
    "eleve": "fichiers/cap1/A2/A2 - Fiche élève.pdf",
@@ -8475,7 +8531,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/cap1/A2/A2 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A2",
+     "sujet": "fichiers/cap1/A2/A2 - Evaluation sujet.pdf",
+     "correction": "fichiers/cap1/A2/A2 - Evaluation correction.pdf"
+    }
+   ]
   },
   "A4": {
    "eleve": "fichiers/cap1/A4/A4 - Fiche élève.pdf",
@@ -11080,7 +11143,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/seconde/A1/A1 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A1",
+     "sujet": "fichiers/seconde/A1/A1 - Evaluation sujet.pdf",
+     "correction": "fichiers/seconde/A1/A1 - Evaluation correction.pdf"
+    }
+   ]
   },
   "A2": {
    "eleve": "fichiers/seconde/A2/A2 - Fiche élève.pdf",
@@ -11387,7 +11457,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/seconde/A2/A2 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A2",
+     "sujet": "fichiers/seconde/A2/A2 - Evaluation sujet.pdf",
+     "correction": "fichiers/seconde/A2/A2 - Evaluation correction.pdf"
+    }
+   ]
   },
   "A3": {
    "eleve": "fichiers/seconde/A3/A3 - Fiche élève.pdf",
@@ -11697,7 +11774,14 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/seconde/A3/A3 - Carte mentale corrigee.pdf"
-   }
+   },
+   "evaluations": [
+    {
+     "titre": "Évaluation A3",
+     "sujet": "fichiers/seconde/A3/A3 - Evaluation sujet.pdf",
+     "correction": "fichiers/seconde/A3/A3 - Evaluation correction.pdf"
+    }
+   ]
   },
   "A4": {
    "eleve": "fichiers/seconde/A4/A4 - Fiche élève.pdf",

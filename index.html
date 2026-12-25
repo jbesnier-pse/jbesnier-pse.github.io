@@ -528,6 +528,9 @@ function module(n, code){
       <div class="boite exo"><h3>${esc(c.exercice.titre || "")}</h3>${c.exercice.enonce}
       ${c.exercice.corrige ? `<details><summary>Voir le corrigé</summary><div class="corrige">${c.exercice.corrige}</div></details>` : ""}</div></section>` : "";
 
+  const evaluations = (c.evaluations || []).map(x => doc("quiz", esc(x.titre) + " : le sujet", "Refais-la sans ton cours, puis corrige-toi.", x.sujet)
+    + doc("revision", esc(x.titre) + " : la correction", "À ouvrir après avoir cherché.", x.correction)).join("");
+
   return entete + `<div class="cadre large" style="--t:var(--${L});--tp:var(--${L}-p)"><div class="colonnes">
     <div>
       ${contenuGauche || sectionEssentiel}
@@ -537,6 +540,7 @@ function module(n, code){
       ${quiz ? `<section class="partie"><h2>Les quiz</h2><div class="boite">${quiz}</div></section>` : ""}
       ${dv}
       ${ex}
+      ${evaluations ? `<section class="partie"><h2>Évaluations</h2><div class="boite">${evaluations}</div></section>` : ""}
     </div></div></div>`;
 }
 
