@@ -136,56 +136,61 @@ DESCRIPTION:Séance précédente : A4 exposés oraux (lun. 14/12)\nPrévu
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-e9a66b55b7070991eb4c65571bb65c9b@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270111T101000
 DTEND;TZID=Europe/Paris:20270111T110500
-SUMMARY:EPC1 · EVARS
+SUMMARY:🖨️ EPC1 · EVARS
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : Fin A5\nPrévu : EVARS\nSéance suivan
- te : A6
+DESCRIPTION:Séance précédente : Fin A5\nPrévu : EVARS\nSéance suivant
+ e : A6\n🖨️ À imprimer pour la séance suivante :\nA6 aménagées (v
+ ersion du 26/12) : 4 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-02149dee3647f58f93c3116b8acdda0a@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270118T101000
 DTEND;TZID=Europe/Paris:20270118T110500
 SUMMARY:🖨️ EPC1 · A6
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : EVARS\nPrévu : A6\nSéance suivante :
-  Eval a5/a6\n🖨️ À imprimer pour la séance suivante :\nEval a5/a6 
- : 12 normales + 4 Arial 14
+DESCRIPTION:Séance précédente : EVARS\nPrévu : A6\nSéance suivante : 
+ Eval a5/a6\n🖨️ À imprimer (cette séance) :\nA6 aménagées (versio
+ n du 26/12) : 4 Arial 14\n🖨️ À imprimer pour la séance suivante :\
+ nEval a5/a6 : 12 normales + 4 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-760ce52c6e05bd56c277c7f3d487ad80@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270125T101000
 DTEND;TZID=Europe/Paris:20270125T110500
 SUMMARY:🖨️ EPC1 · Eval a5/a6
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : A6\nPrévu : Eval a5/a6\nSéance suiva
- nte : B1\n🖨️ À imprimer (cette séance) :\nEval a5/a6 : 12 normale
- s + 4 Arial 14
+DESCRIPTION:Séance précédente : A6\nPrévu : Eval a5/a6\nSéance suivan
+ te : B1\n🖨️ À imprimer (cette séance) :\nEval a5/a6 : 12 normales 
+ + 4 Arial 14\n🖨️ À imprimer pour la séance suivante :\nB1 aménag
+ ées (version du 26/12) : 4 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-5d284ef92abffbb6fdfbd338050421b4@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270201T101000
 DTEND;TZID=Europe/Paris:20270201T110500
 SUMMARY:🖨️ EPC1 · B1
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : Eval a5/a6\nPrévu : B1\nSéance suiva
- nte : B1/B2\n🖨️ À imprimer pour la séance suivante :\nB2 : 5 copi
- es manquantes
+DESCRIPTION:Séance précédente : Eval a5/a6\nPrévu : B1\nSéance suivan
+ te : B1/B2\n🖨️ À imprimer (cette séance) :\nB1 aménagées (versio
+ n du 26/12) : 4 Arial 14\n🖨️ À imprimer pour la séance suivante :\
+ nB2 : 5 copies manquantes\nB2 aménagées (version du 26/12) : 4 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-3d88627f2deb033805425538ef860830@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270208T101000
 DTEND;TZID=Europe/Paris:20270208T110500
 SUMMARY:🖨️ EPC1 · B1/B2
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : B1\nPrévu : B1/B2\nSéance suivante :
-  B2\n🖨️ À imprimer (cette séance) :\nB2 : 5 copies manquantes
+DESCRIPTION:Séance précédente : B1\nPrévu : B1/B2\nSéance suivante : 
+ B2\n🖨️ À imprimer (cette séance) :\nB2 : 5 copies manquantes\nB2 a
+ ménagées (version du 26/12) : 4 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-21a099ec4476c7ee85f7532a28b47409@pse
@@ -421,14 +426,15 @@ DESCRIPTION:Séance précédente : QCM C6/C7 + D1 situation\, act. 1-2 (v
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-b2ebee65c1bb94932a81c42f69b42dca@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270108T110500
 DTEND;TZID=Europe/Paris:20270108T120000
 SUMMARY:🖨️ EPC2 · D2 + QCM D1
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : D1 terminé (éval au prochain cours)\
- nPrévu : D2 + QCM D1\nSéance suivante : CINEMA\n🖨️ À imprimer (c
- ette séance) :\nQCM D1 : 15 normales + 2 Arial 14
+DESCRIPTION:Séance précédente : D1 terminé (éval au prochain cours)\n
+ Prévu : D2 + QCM D1\nSéance suivante : CINEMA\n🖨️ À imprimer (cet
+ te séance) :\nQCM D1 : 15 normales + 2 Arial 14\nD2 aménagées (version
+  du 26/12) : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-6b1ed87f371a00eb0c9fb6669be0b8b5@pse
@@ -442,25 +448,25 @@ DESCRIPTION:Séance précédente : D2 + QCM D1\nPrévu : CINEMA\nSéance
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-c70797653e26230da579ca2134ba8690@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270212T110500
 DTEND;TZID=Europe/Paris:20270212T120000
 SUMMARY:🖨️ EPC2 · D2
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : CINEMA\nPrévu : D2\nSéance suivante 
- : D3 + QCM D2\n🖨️ À imprimer pour la séance suivante :\nQCM D2 : 
- 15 normales + 2 Arial 14
+DESCRIPTION:Séance précédente : CINEMA\nPrévu : D2\nSéance suivante :
+  D3 + QCM D2\n🖨️ À imprimer pour la séance suivante :\nQCM D2 : 15
+  normales + 2 Arial 14\nD3 aménagées (version du 26/12) : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-a93e62a53a71aaee9af2db392099a55f@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270219T110500
 DTEND;TZID=Europe/Paris:20270219T120000
 SUMMARY:🖨️ EPC2 · D3 + QCM D2
 LOCATION:G24 atel commerce
-DESCRIPTION:Séance précédente : D2\nPrévu : D3 + QCM D2\nSéance suiv
- ante : D3\n🖨️ À imprimer (cette séance) :\nQCM D2 : 15 normales +
-  2 Arial 14
+DESCRIPTION:Séance précédente : D2\nPrévu : D3 + QCM D2\nSéance suiva
+ nte : D3\n🖨️ À imprimer (cette séance) :\nQCM D2 : 15 normales + 2
+  Arial 14\nD3 aménagées (version du 26/12) : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-951829ffef64a85ab46037c43636c42a@pse
@@ -642,43 +648,49 @@ DESCRIPTION:Séance précédente : A6 situation + act. 1-2\nCette séance
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-6b436e821c6348bac3666dbff9832369@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270106T101000
 DTEND;TZID=Europe/Paris:20270106T110500
 SUMMARY:🖨️ OOL1 · Éval A4/A5/A6 / suite A7
 LOCATION:G33
-DESCRIPTION:Séance précédente : Fin A6 (act. 3 + Proposer des solution
- s) / A7 situation\nPrévu : Éval A4/A5/A6 / suite A7\nSéance suivante 
- : B1\n🖨️ À imprimer (cette séance) :\nÉval A4/A5/A6 : 13 normale
- s + 2 Arial 14
+DESCRIPTION:Séance précédente : Fin A6 (act. 3 + Proposer des solutions
+ ) / A7 situation\nPrévu : Éval A4/A5/A6 / suite A7\nSéance suivante : 
+ B1\n🖨️ À imprimer (cette séance) :\nÉval A4/A5/A6 : 13 normales +
+  2 Arial 14\n🖨️ À imprimer pour la séance suivante :\nB1 aménagé
+ es (version du 26/12) : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-42b3887f5c4b64cc234984dc9e0f3144@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270113T101000
 DTEND;TZID=Europe/Paris:20270113T110500
-SUMMARY:OOL1 · B1
+SUMMARY:🖨️ OOL1 · B1
 LOCATION:G33
-DESCRIPTION:Séance précédente : Éval A4/A5/A6 / suite A7\nPrévu : B1
- \nSéance suivante : B1
+DESCRIPTION:Séance précédente : Éval A4/A5/A6 / suite A7\nPrévu : B1\
+ nSéance suivante : B1\n🖨️ À imprimer (cette séance) :\nB1 aménag
+ ées (version du 26/12) : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-b2ff94022f16ef0cbaf9668571ff05dc@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270120T101000
 DTEND;TZID=Europe/Paris:20270120T110500
-SUMMARY:OOL1 · B1
+SUMMARY:🖨️ OOL1 · B1
 LOCATION:G33
-DESCRIPTION:Séance précédente : B1\nPrévu : B1\nSéance suivante : B2
+DESCRIPTION:Séance précédente : B1\nPrévu : B1\nSéance suivante : B2\
+ n🖨️ À imprimer pour la séance suivante :\nB2 aménagées (version 
+ du 26/12) : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-e5d466b24bd2a50360e5996635fa1b12@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270127T101000
 DTEND;TZID=Europe/Paris:20270127T110500
-SUMMARY:OOL1 · B2
+SUMMARY:🖨️ OOL1 · B2
 LOCATION:G33
-DESCRIPTION:Séance précédente : B1\nPrévu : B2\nSéance suivante : B2
+DESCRIPTION:Séance précédente : B1\nPrévu : B2\nSéance suivante : B2\
+ n🖨️ À imprimer (cette séance) :\nB2 aménagées (version du 26/12)
+  : 2 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-7945c8c0ff02417e5fc2a0ea224ddf96@pse
@@ -867,46 +879,51 @@ DESCRIPTION:Séance précédente : C6\nCette séance : C6 act. 2-4\nSéan
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-d93442d8b59ea306d2bf43b481c6ce01@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270105T110500
 DTEND;TZID=Europe/Paris:20270105T120000
 SUMMARY:🖨️ OOL2 · C7
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : C6 act. 2-4\nPrévu : C7\nSéance suiv
- ante : Éval C6/C7\n🖨️ À imprimer pour la séance suivante :\nÉva
- l C6/C7 : 11 normales + 5 Arial 14
+DESCRIPTION:Séance précédente : C6 act. 2-4\nPrévu : C7\nSéance suiva
+ nte : Éval C6/C7\n🖨️ À imprimer (cette séance) :\nC7 aménagées 
+ (version du 26/12) : 5 Arial 14\n🖨️ À imprimer pour la séance suiv
+ ante :\nÉval C6/C7 : 11 normales + 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-c38dd57b466066678ed0cf7a1ab56397@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270112T110500
 DTEND;TZID=Europe/Paris:20270112T120000
 SUMMARY:🖨️ OOL2 · Éval C6/C7
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : C7\nPrévu : Éval C6/C7\nSéance suiv
- ante : D1\n🖨️ À imprimer (cette séance) :\nÉval C6/C7 : 11 norma
- les + 5 Arial 14
+DESCRIPTION:Séance précédente : C7\nPrévu : Éval C6/C7\nSéance suiva
+ nte : D1\n🖨️ À imprimer (cette séance) :\nÉval C6/C7 : 11 normale
+ s + 5 Arial 14\n🖨️ À imprimer pour la séance suivante :\nD1 aména
+ gées (version du 26/12) : 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-96508dddf3a59f1e7f5c84d30038038a@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270119T110500
 DTEND;TZID=Europe/Paris:20270119T120000
-SUMMARY:OOL2 · D1
+SUMMARY:🖨️ OOL2 · D1
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : Éval C6/C7\nPrévu : D1\nSéance suiv
- ante : D2
+DESCRIPTION:Séance précédente : Éval C6/C7\nPrévu : D1\nSéance suiva
+ nte : D2\n🖨️ À imprimer (cette séance) :\nD1 aménagées (version 
+ du 26/12) : 5 Arial 14\n🖨️ À imprimer pour la séance suivante :\nD
+ 2 aménagées (version du 26/12) : 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-35bd0c3b022d39caf63adb6d4ea4ecb3@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270126T110500
 DTEND;TZID=Europe/Paris:20270126T120000
 SUMMARY:🖨️ OOL2 · D2
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : D1\nPrévu : D2\nSéance suivante : D3
- \n🖨️ À imprimer pour la séance suivante :\nD3 : 11 normales + 5 A
- rial 14
+DESCRIPTION:Séance précédente : D1\nPrévu : D2\nSéance suivante : D3\
+ n🖨️ À imprimer (cette séance) :\nD2 aménagées (version du 26/12)
+  : 5 Arial 14\n🖨️ À imprimer pour la séance suivante :\nD3 : 11 no
+ rmales + 5 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-35f4501b2703ce26ec9ea0bf3ea8959c@pse
@@ -1143,24 +1160,27 @@ DESCRIPTION:Séance précédente : A5\nPrévu : A5\nSéance suivante : Ev
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-1032c6977ede2a2ab3f34fc600fc701f@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270119T150000
 DTEND;TZID=Europe/Paris:20270119T155500
 SUMMARY:🖨️ 2PM2C · Eval A5
 LOCATION:A09
-DESCRIPTION:Séance précédente : A5\nPrévu : Eval A5\nSéance suivante
-  : B1\n🖨️ À imprimer (cette séance) :\nEval A5 : 19 normales + 4 
- Arial 14 + 1 Arial 16 + 1 sujet sur clé
+DESCRIPTION:Séance précédente : A5\nPrévu : Eval A5\nSéance suivante 
+ : B1\n🖨️ À imprimer (cette séance) :\nEval A5 : 19 normales + 4 Ar
+ ial 14 + 1 Arial 16 + 1 sujet sur clé\n🖨️ À imprimer pour la séan
+ ce suivante :\nB1 aménagées (version du 26/12) : 4 Arial 14 + 1 Arial 1
+ 6
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-718ec22622c43dfff15fead827b42594@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270209T150000
 DTEND;TZID=Europe/Paris:20270209T155500
-SUMMARY:2PM2C · B1
+SUMMARY:🖨️ 2PM2C · B1
 LOCATION:A09
-DESCRIPTION:Séance précédente : Eval A5\nPrévu : B1\nSéance suivante
-  : B1
+DESCRIPTION:Séance précédente : Eval A5\nPrévu : B1\nSéance suivante 
+ : B1\n🖨️ À imprimer (cette séance) :\nB1 aménagées (version du 2
+ 6/12) : 4 Arial 14 + 1 Arial 16
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-fa948f0ffc1cf73b3ded913bee0b4d67@pse
@@ -1396,28 +1416,30 @@ DESCRIPTION:Séance précédente : A5 situation + act. 1-2 (EVARS)\nPrév
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-41f75cd6c535431ac45cab97aee0adf2@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270111T090000
 DTEND;TZID=Europe/Paris:20270111T095500
-SUMMARY:🖨️ 2PCIEL A · A5 act. 5-6 (sans tableau comparatif ni Propo
- ser des solutions)
+SUMMARY:🖨️ 2PCIEL A · A5 act. 5-6 (sans tableau comparatif ni Propos
+ er des solutions)
 LOCATION:A09
-DESCRIPTION:Séance précédente : A5 act. 3-4\nPrévu : A5 act. 5-6 (san
- s tableau comparatif ni Proposer des solutions)\nSéance suivante : Éva
- l A5 + B1 situation\n🖨️ À imprimer pour la séance suivante :\nÉv
- al A5 : 10 normales + 9 Arial 14 + 2 sujets sur clé
+DESCRIPTION:Séance précédente : A5 act. 3-4\nPrévu : A5 act. 5-6 (sans
+  tableau comparatif ni Proposer des solutions)\nSéance suivante : Éval 
+ A5 + B1 situation\n🖨️ À imprimer pour la séance suivante :\nÉval 
+ A5 : 10 normales + 9 Arial 14 + 2 sujets sur clé\nB1 aménagées (versio
+ n du 26/12) : 9 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-7cc3861fe43b90578f0710b7c4d5b6ea@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270118T090000
 DTEND;TZID=Europe/Paris:20270118T095500
 SUMMARY:🖨️ 2PCIEL A · Éval A5 + B1 situation
 LOCATION:A09
-DESCRIPTION:Séance précédente : A5 act. 5-6 (sans tableau comparatif n
- i Proposer des solutions)\nPrévu : Éval A5 + B1 situation\nSéance sui
- vante : B1\n🖨️ À imprimer (cette séance) :\nÉval A5 : 10 normale
- s + 9 Arial 14 + 2 sujets sur clé
+DESCRIPTION:Séance précédente : A5 act. 5-6 (sans tableau comparatif ni
+  Proposer des solutions)\nPrévu : Éval A5 + B1 situation\nSéance suiva
+ nte : B1\n🖨️ À imprimer (cette séance) :\nÉval A5 : 10 normales +
+  9 Arial 14 + 2 sujets sur clé\nB1 aménagées (version du 26/12) : 9 Ar
+ ial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-bec23cde3cf61562331b5428fef639db@pse
@@ -1665,17 +1687,18 @@ DESCRIPTION:Séance précédente : A5 act. 2-3\nCette séance : A5 act. 4
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-7389ccd7e77a246b908953cd246ee3e0@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270108T135000
 DTEND;TZID=Europe/Paris:20270108T144500
-SUMMARY:🖨️ 2PCIEL B · Fin A5 (act. 6 + Proposer des solutions) / B1
-  situation
+SUMMARY:🖨️ 2PCIEL B · Fin A5 (act. 6 + Proposer des solutions) / B1 
+ situation
 LOCATION:A09
-DESCRIPTION:Séance précédente : A5 act. 4-5 (act. 5 faite) · tableau 
- comparatif à faire\nPrévu : Fin A5 (act. 6 + Proposer des solutions) /
-  B1 situation\nSéance suivante : Éval A4/A5 (30 min) / B1 (suite)\n
- 🖨️ À imprimer pour la séance suivante :\nÉval A4/A5 (30 min) : 1
- 8 normales + 3 Arial 14
+DESCRIPTION:Séance précédente : A5 act. 4-5 (act. 5 faite) · tableau c
+ omparatif à faire\nPrévu : Fin A5 (act. 6 + Proposer des solutions) / B
+ 1 situation\nSéance suivante : Éval A4/A5 (30 min) / B1 (suite)\n🖨
+ ️ À imprimer (cette séance) :\nB1 aménagées (version du 26/12) : 3 
+ Arial 14\n🖨️ À imprimer pour la séance suivante :\nÉval A4/A5 (30
+  min) : 18 normales + 3 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-4cb6147b5cbb8e4b0627529bdb75e212@pse
@@ -1943,30 +1966,32 @@ DESCRIPTION:Séance précédente : B4\nCette séance : B4 terminé\nSéan
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-a20d9b7e4003261024c2ee274531e45a@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270108T125500
 DTEND;TZID=Europe/Paris:20270108T135000
 SUMMARY:🖨️ 1PCIEL A · C3 situation (15 min) / éval B3/B4
 LOCATION:D11
-DESCRIPTION:Séance précédente : B4 terminé\nPrévu : C3 situation (15
-  min) / éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (d
- ébut C4 si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 14 no
- rmales + 5 Arial 14 + 1 Arial 16\néval B3/B4 : 11 normales + 5 Arial 14
-  + 1 Arial 16 + 3 sujets sur clé\n🖨️ À imprimer pour la séance s
- uivante :\nC4 : 14 normales + 5 Arial 14 + 1 Arial 16
+DESCRIPTION:Séance précédente : B4 terminé\nPrévu : C3 situation (15 
+ min) / éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (dé
+ but C4 si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 14 norma
+ les + 5 Arial 14 + 1 Arial 16\néval B3/B4 : 11 normales + 5 Arial 14 + 1
+  Arial 16 + 3 sujets sur clé\n🖨️ À imprimer pour la séance suivan
+ te :\nC4 : 14 normales + 5 Arial 14 + 1 Arial 16\nTableau C3 : 1 par bin
+ ôme\, soit 10 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-b1163546db9bd6f42f511df251bf192d@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270115T125500
 DTEND;TZID=Europe/Paris:20270115T135000
-SUMMARY:🖨️ 1PCIEL A · C3 tableau en binôme + bilan (début C4 si l
- e temps)
+SUMMARY:🖨️ 1PCIEL A · C3 tableau en binôme + bilan (début C4 si le
+  temps)
 LOCATION:D11
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4 (séance 1)\n🖨️ À imprimer (cette séance) :\nC4 : 14
-  normales + 5 Arial 14 + 1 Arial 16
+DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nPr
+ évu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4 (séance 1)\n🖨️ À imprimer (cette séance) :\nC4 : 14 no
+ rmales + 5 Arial 14 + 1 Arial 16\nTableau C3 : 1 par binôme\, soit 10 fe
+ uilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-8f3dd4a12838ef3fc787912d2e1296f5@pse
@@ -2180,30 +2205,31 @@ DESCRIPTION:Séance précédente : Fin B3 / B4 situation + act. 1 (vidéo
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-af7933d29c5d0fbb9cae1f92b2fbba23@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270104T125500
 DTEND;TZID=Europe/Paris:20270104T135000
 SUMMARY:🖨️ 1PCIEL B · C3 situation (15 min)
 LOCATION:A08
-DESCRIPTION:Séance précédente : B4 act. 1-2 + début act. 3 (vidéo)\n
- Prévu : C3 situation (15 min)\nSéance suivante : Éval B3/B4 / C3 tabl
- eau en binôme + bilan (début C4 si le temps)\n🖨️ À imprimer (cet
- te séance) :\nC3 : 17 normales + 5 Arial 14\n🖨️ À imprimer pour l
- a séance suivante :\nC4 : 17 normales + 5 Arial 14\nÉval B3/B4 : 17 no
- rmales + 5 Arial 14
+DESCRIPTION:Séance précédente : B4 act. 1-2 + début act. 3 (vidéo)\nP
+ révu : C3 situation (15 min)\nSéance suivante : Éval B3/B4 / C3 tablea
+ u en binôme + bilan (début C4 si le temps)\n🖨️ À imprimer (cette 
+ séance) :\nC3 : 17 normales + 5 Arial 14\n🖨️ À imprimer pour la s
+ éance suivante :\nC4 : 17 normales + 5 Arial 14\nÉval B3/B4 : 17 normal
+ es + 5 Arial 14\nTableau C3 : 1 par binôme\, soit 11 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-68c5f57c160e7b01788ab090fce57ff2@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270111T125500
 DTEND;TZID=Europe/Paris:20270111T135000
-SUMMARY:🖨️ 1PCIEL B · Éval B3/B4 / C3 tableau en binôme + bilan (
- début C4 si le temps)
+SUMMARY:🖨️ 1PCIEL B · Éval B3/B4 / C3 tableau en binôme + bilan (d
+ ébut C4 si le temps)
 LOCATION:A08
-DESCRIPTION:Séance précédente : C3 situation (15 min)\nPrévu : Éval 
- B3/B4 / C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4 (séance 1)\n🖨️ À imprimer (cette séance) :\nC4 : 17
-  normales + 5 Arial 14\nÉval B3/B4 : 17 normales + 5 Arial 14
+DESCRIPTION:Séance précédente : C3 situation (15 min)\nPrévu : Éval B
+ 3/B4 / C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4 (séance 1)\n🖨️ À imprimer (cette séance) :\nC4 : 17 no
+ rmales + 5 Arial 14\nÉval B3/B4 : 17 normales + 5 Arial 14\nTableau C3 :
+  1 par binôme\, soit 11 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-c00762a527dec90dc1f9474111c0da7c@pse
@@ -2391,13 +2417,14 @@ DESCRIPTION:Séance précédente : Fin A7 / B3 situation\nCette séance :
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-a6ac40d025f71b11178a5dc0933c666d@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270108T155500
 DTEND;TZID=Europe/Paris:20270108T165000
-SUMMARY:1PAGORA1 · Fin B3 / B4
+SUMMARY:🖨️ 1PAGORA1 · Fin B3 / B4
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : Mini éval A7 / B3 act. 1-2\nPrévu : 
- Fin B3 / B4\nSéance suivante : B4
+DESCRIPTION:Séance précédente : Mini éval A7 / B3 act. 1-2\nPrévu : F
+ in B3 / B4\nSéance suivante : B4\n🖨️ À imprimer (cette séance) :\
+ nB4 aménagées (version du 26/12) : 1 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-a02b709bb67a48bdda011f6b0a69d77c@pse
@@ -2423,29 +2450,30 @@ DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C3
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-5da0f57cf5b75c89686aa16b3dd8c2ca@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270129T155500
 DTEND;TZID=Europe/Paris:20270129T165000
 SUMMARY:🖨️ 1PAGORA1 · C3 situation (15 min) / éval B3/B4
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
- éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
-  si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 26 normales +
-  1 Arial 14\néval B3/B4 : 26 normales + 1 Arial 14\n🖨️ À imprimer
-  pour la séance suivante :\nC4 : 26 normales + 1 Arial 14
+DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / é
+ val B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4 si
+  le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 26 normales + 1 A
+ rial 14\néval B3/B4 : 26 normales + 1 Arial 14\n🖨️ À imprimer pour
+  la séance suivante :\nC4 : 26 normales + 1 Arial 14\nTableau C3 : 1 par
+  binôme\, soit 14 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-7dc4aed19382cb6088075b4c4c004f5d@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270205T155500
 DTEND;TZID=Europe/Paris:20270205T165000
-SUMMARY:🖨️ 1PAGORA1 · C3 tableau en binôme + bilan (début C4 si l
- e temps)
+SUMMARY:🖨️ 1PAGORA1 · C3 tableau en binôme + bilan (début C4 si le
+  temps)
 LOCATION:G22 info
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 26 normales + 
- 1 Arial 14
+DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nPr
+ évu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 26 normales + 1 A
+ rial 14\nTableau C3 : 1 par binôme\, soit 14 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-271d34ed3dab676582312d24d2722fbc@pse
@@ -2631,23 +2659,25 @@ DESCRIPTION:Séance précédente : Fin A7 / B3 situation\nCette séance :
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-249a0e970c81b23b4127039d9f678c6b@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270105T090000
 DTEND;TZID=Europe/Paris:20270105T095500
-SUMMARY:1PAGORA2 · Fin B3
+SUMMARY:🖨️ 1PAGORA2 · Fin B3
 LOCATION:G32
-DESCRIPTION:Séance précédente : Mini éval A7 / B3 act. 1-2\nPrévu : 
- Fin B3\nSéance suivante : B3/B4
+DESCRIPTION:Séance précédente : Mini éval A7 / B3 act. 1-2\nPrévu : F
+ in B3\nSéance suivante : B3/B4\n🖨️ À imprimer pour la séance suiv
+ ante :\nB4 aménagées (version du 26/12) : 1 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-041201063062a4181e1db2fb34ab4cbf@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270112T090000
 DTEND;TZID=Europe/Paris:20270112T095500
-SUMMARY:1PAGORA2 · B3/B4
+SUMMARY:🖨️ 1PAGORA2 · B3/B4
 LOCATION:G32
-DESCRIPTION:Séance précédente : Fin B3\nPrévu : B3/B4\nSéance suivan
- te : B4
+DESCRIPTION:Séance précédente : Fin B3\nPrévu : B3/B4\nSéance suivant
+ e : B4\n🖨️ À imprimer (cette séance) :\nB4 aménagées (version du
+  26/12) : 1 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-1b5daa63d691216a1c2e4bfd10897b6d@pse
@@ -2673,29 +2703,30 @@ DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C3
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-0e3aaa42efd2fca54a940522b3f3be7c@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270202T090000
 DTEND;TZID=Europe/Paris:20270202T095500
 SUMMARY:🖨️ 1PAGORA2 · C3 situation (15 min) / éval B3/B4
 LOCATION:G32
-DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
- éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
-  si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 24 normales +
-  1 Arial 14\néval B3/B4 : 24 normales + 1 Arial 14\n🖨️ À imprimer
-  pour la séance suivante :\nC4 : 24 normales + 1 Arial 14
+DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / é
+ val B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4 si
+  le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 24 normales + 1 A
+ rial 14\néval B3/B4 : 24 normales + 1 Arial 14\n🖨️ À imprimer pour
+  la séance suivante :\nC4 : 24 normales + 1 Arial 14\nTableau C3 : 1 par
+  binôme\, soit 13 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-b7cb40acf1f6f50a340b02b2d61cedde@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270209T090000
 DTEND;TZID=Europe/Paris:20270209T095500
-SUMMARY:🖨️ 1PAGORA2 · C3 tableau en binôme + bilan (début C4 si l
- e temps)
+SUMMARY:🖨️ 1PAGORA2 · C3 tableau en binôme + bilan (début C4 si le
+  temps)
 LOCATION:G32
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 24 normales + 
- 1 Arial 14
+DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nPr
+ évu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 24 normales + 1 A
+ rial 14\nTableau C3 : 1 par binôme\, soit 13 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-c1a5db618148f706621158f69cf0d2a5@pse
@@ -2936,29 +2967,30 @@ DESCRIPTION:Séance précédente : B4 fin act. 1 + act. 2 + début act. 3
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-837e19dd06134d6cffd5c169bc76d485@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270209T135000
 DTEND;TZID=Europe/Paris:20270209T144500
 SUMMARY:🖨️ 1PMA · C3 situation (15 min) / éval B3/B4
 LOCATION:G32
-DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
- éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
-  si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 24 normales +
-  4 Arial 14\néval B3/B4 : 24 normales + 4 Arial 14\n🖨️ À imprimer
-  pour la séance suivante :\nC4 : 24 normales + 4 Arial 14
+DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / é
+ val B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4 si
+  le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 24 normales + 4 A
+ rial 14\néval B3/B4 : 24 normales + 4 Arial 14\n🖨️ À imprimer pour
+  la séance suivante :\nC4 : 24 normales + 4 Arial 14\nTableau C3 : 1 par
+  binôme\, soit 14 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-24cfaf7ed6425464bca7cf4d0fa06f56@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270216T135000
 DTEND;TZID=Europe/Paris:20270216T144500
-SUMMARY:🖨️ 1PMA · C3 tableau en binôme + bilan (début C4 si le te
- mps)
+SUMMARY:🖨️ 1PMA · C3 tableau en binôme + bilan (début C4 si le tem
+ ps)
 LOCATION:G32
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 24 normales + 
- 4 Arial 14
+DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nPr
+ évu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 24 normales + 4 A
+ rial 14\nTableau C3 : 1 par binôme\, soit 14 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-acb0b10e60f6b98dd337c39775ef527e@pse
@@ -3136,23 +3168,25 @@ DESCRIPTION:Séance précédente : Fin A7 / B3 situation\nCette séance :
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-614164f17cb41c76deef76eae90565c1@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270105T101000
 DTEND;TZID=Europe/Paris:20270105T110500
-SUMMARY:1PM2C · B3
+SUMMARY:🖨️ 1PM2C · B3
 LOCATION:D02
-DESCRIPTION:Séance précédente : Éval A7 10 min (lun. 14/12) / B3 act.
-  1-2\nPrévu : B3\nSéance suivante : B3/B4
+DESCRIPTION:Séance précédente : Éval A7 10 min (lun. 14/12) / B3 act. 
+ 1-2\nPrévu : B3\nSéance suivante : B3/B4\n🖨️ À imprimer pour la s
+ éance suivante :\nB4 aménagées (version du 26/12) : 6 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-1c0f916d714cc800b05d02a9ae7e6051@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270112T101000
 DTEND;TZID=Europe/Paris:20270112T110500
-SUMMARY:1PM2C · B3/B4
+SUMMARY:🖨️ 1PM2C · B3/B4
 LOCATION:D02
-DESCRIPTION:Séance précédente : B3\nPrévu : B3/B4\nSéance suivante :
-  B4
+DESCRIPTION:Séance précédente : B3\nPrévu : B3/B4\nSéance suivante : 
+ B4\n🖨️ À imprimer (cette séance) :\nB4 aménagées (version du 26/
+ 12) : 6 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-5d36a09fca7ba0a1edafb8364653881c@pse
@@ -3178,29 +3212,30 @@ DESCRIPTION:Séance précédente : B4\nPrévu : B4\nSéance suivante : C3
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-e5652976b965cf6dba83c4e25b8a4af5@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270202T101000
 DTEND;TZID=Europe/Paris:20270202T110500
 SUMMARY:🖨️ 1PM2C · C3 situation (15 min) / éval B3/B4
 LOCATION:D02
-DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / 
- éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4
-  si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 17 normales +
-  6 Arial 14\néval B3/B4 : 17 normales + 6 Arial 14\n🖨️ À imprimer
-  pour la séance suivante :\nC4 : 17 normales + 6 Arial 14
+DESCRIPTION:Séance précédente : B4\nPrévu : C3 situation (15 min) / é
+ val B3/B4\nSéance suivante : C3 tableau en binôme + bilan (début C4 si
+  le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 17 normales + 6 A
+ rial 14\néval B3/B4 : 17 normales + 6 Arial 14\n🖨️ À imprimer pour
+  la séance suivante :\nC4 : 17 normales + 6 Arial 14\nTableau C3 : 1 par
+  binôme\, soit 12 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-5e37e644bb3082cdd63976f25775c438@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270209T101000
 DTEND;TZID=Europe/Paris:20270209T110500
-SUMMARY:🖨️ 1PM2C · C3 tableau en binôme + bilan (début C4 si le t
- emps)
+SUMMARY:🖨️ 1PM2C · C3 tableau en binôme + bilan (début C4 si le te
+ mps)
 LOCATION:D02
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 17 normales + 
- 6 Arial 14
+DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nPr
+ évu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 17 normales + 6 A
+ rial 14\nTableau C3 : 1 par binôme\, soit 12 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-7c7cb65a9c95551366941eba7ce2aa50@pse
@@ -3440,29 +3475,30 @@ DESCRIPTION:Séance précédente : B4 fin act. 1 + act. 2 + début act. 3
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-46617cf3d514a9e8de7bf29441a1bd2b@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270205T101000
 DTEND;TZID=Europe/Paris:20270205T110500
 SUMMARY:🖨️ 1PLT · C3 situation (15 min) / éval B3/B4
 LOCATION:G35
-DESCRIPTION:Séance précédente : B4 terminé\nPrévu : C3 situation (15
-  min) / éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (d
- ébut C4 si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 22 no
- rmales + 7 Arial 14\néval B3/B4 : 22 normales + 7 Arial 14\n🖨️ À 
- imprimer pour la séance suivante :\nC4 : 22 normales + 7 Arial 14
+DESCRIPTION:Séance précédente : B4 terminé\nPrévu : C3 situation (15 
+ min) / éval B3/B4\nSéance suivante : C3 tableau en binôme + bilan (dé
+ but C4 si le temps)\n🖨️ À imprimer (cette séance) :\nC3 : 22 norma
+ les + 7 Arial 14\néval B3/B4 : 22 normales + 7 Arial 14\n🖨️ À impr
+ imer pour la séance suivante :\nC4 : 22 normales + 7 Arial 14\nTableau C
+ 3 : 1 par binôme\, soit 15 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-065cf3ec9f03f854866fd4f791492203@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270212T101000
 DTEND;TZID=Europe/Paris:20270212T110500
-SUMMARY:🖨️ 1PLT · C3 tableau en binôme + bilan (début C4 si le te
- mps)
+SUMMARY:🖨️ 1PLT · C3 tableau en binôme + bilan (début C4 si le tem
+ ps)
 LOCATION:G35
-DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nP
- révu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance s
- uivante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 22 normales + 
- 7 Arial 14
+DESCRIPTION:Séance précédente : C3 situation (15 min) / éval B3/B4\nPr
+ évu : C3 tableau en binôme + bilan (début C4 si le temps)\nSéance sui
+ vante : C4\n🖨️ À imprimer (cette séance) :\nC4 : 22 normales + 7 A
+ rial 14\nTableau C3 : 1 par binôme\, soit 15 feuilles
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-b2931422e0d512cc3899d17341aebfb3@pse
@@ -3690,23 +3726,26 @@ DESCRIPTION:Séance précédente : Éval B5 + C7 situation\, act. 1\nCett
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-b1e14c45232dd309fa95132009db6711@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270125T135000
 DTEND;TZID=Europe/Paris:20270125T144500
-SUMMARY:TPCIEL B · C12 / C12
+SUMMARY:🖨️ TPCIEL B · C12 / C12
 LOCATION:A08
-DESCRIPTION:Séance précédente : C7 act. 2-3\nPrévu : C12 / C12\nSéan
- ce suivante : C9
+DESCRIPTION:Séance précédente : C7 act. 2-3\nPrévu : C12 / C12\nSéanc
+ e suivante : C9\n🖨️ À imprimer (cette séance) :\nC12 aménagées (
+ version du 26/12) : 6 Arial 14\n🖨️ À imprimer pour la séance suiva
+ nte :\nC9 aménagées (version du 26/12) : 6 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-03429ba7a0b1e1b6f03b2c500aceeb20@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270201T110500
 DTEND;TZID=Europe/Paris:20270201T120000
-SUMMARY:TPCIEL B · C9
+SUMMARY:🖨️ TPCIEL B · C9
 LOCATION:D13
-DESCRIPTION:Séance précédente : C12 / C12\nPrévu : C9\nSéance suivan
- te : Suite : C9
+DESCRIPTION:Séance précédente : C12 / C12\nPrévu : C9\nSéance suivant
+ e : Suite : C9\n🖨️ À imprimer (cette séance) :\nC9 aménagées (ve
+ rsion du 26/12) : 6 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-192cbe459dfa1b6fcee39da3e1d3b25e@pse
@@ -3998,23 +4037,25 @@ DESCRIPTION:Séance précédente : Fin C7 (act. 3) + C12 situation\nPrév
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-bae934bc47d28f10a9c924638c9a0b8d@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270127T110500
 DTEND;TZID=Europe/Paris:20270127T120000
-SUMMARY:TPCIEL A · Suite : C12
+SUMMARY:🖨️ TPCIEL A · Suite : C12
 LOCATION:G23
-DESCRIPTION:Séance précédente : C12\nPrévu : Suite : C12\nSéance sui
- vante : C12 / C9
+DESCRIPTION:Séance précédente : C12\nPrévu : Suite : C12\nSéance suiv
+ ante : C12 / C9\n🖨️ À imprimer pour la séance suivante :\nC9 amén
+ agées (version du 26/12) : 6 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-f241164a07ca3ea37b0288c4ed75a5f6@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270203T110500
 DTEND;TZID=Europe/Paris:20270203T120000
-SUMMARY:TPCIEL A · C12 / C9
+SUMMARY:🖨️ TPCIEL A · C12 / C9
 LOCATION:G23
-DESCRIPTION:Séance précédente : Suite : C12\nPrévu : C12 / C9\nSéanc
- e suivante : C9
+DESCRIPTION:Séance précédente : Suite : C12\nPrévu : C12 / C9\nSéance
+  suivante : C9\n🖨️ À imprimer (cette séance) :\nC9 aménagées (ve
+ rsion du 26/12) : 6 Arial 14
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-f5b069d2a7bbed9020dd8dd4c29e796f@pse
@@ -4325,23 +4366,25 @@ DESCRIPTION:Séance précédente : C12\nPrévu : Suite : C12\nSéance sui
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-d320be1d82a22ce000353b8ffc4c0813@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270310T090000
 DTEND;TZID=Europe/Paris:20270310T095500
-SUMMARY:TPM2C · C12
+SUMMARY:🖨️ TPM2C · C12
 LOCATION:D13
-DESCRIPTION:Séance précédente : Suite : C12\nPrévu : C12\nSéance sui
- vante : C9
+DESCRIPTION:Séance précédente : Suite : C12\nPrévu : C12\nSéance suiv
+ ante : C9\n🖨️ À imprimer pour la séance suivante :\nC9 aménagées
+  (version du 26/12) : 8 Arial 14 + 1 Arial 16
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-5526a22e8be6780f68ef567b428c14d7@pse
-DTSTAMP:20261223T080000Z
+DTSTAMP:20261226T225752Z
 DTSTART;TZID=Europe/Paris:20270315T155500
 DTEND;TZID=Europe/Paris:20270315T165000
-SUMMARY:TPM2C · C9
+SUMMARY:🖨️ TPM2C · C9
 LOCATION:A08
-DESCRIPTION:Séance précédente : C12\nPrévu : C9\nSéance suivante : C
- 9
+DESCRIPTION:Séance précédente : C12\nPrévu : C9\nSéance suivante : C9
+ \n🖨️ À imprimer (cette séance) :\nC9 aménagées (version du 26/12
+ ) : 8 Arial 14 + 1 Arial 16
 END:VEVENT
 BEGIN:VEVENT
 UID:suivipse-005a7911b16eb292a74aa3ffcfe49aee@pse
