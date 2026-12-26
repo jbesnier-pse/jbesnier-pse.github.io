@@ -137,14 +137,14 @@
   .trou{font:inherit;line-height:1.3;min-width:76px;min-height:34px;padding:3px 8px;border:0;border-bottom:2px dashed var(--encre);border-radius:6px;background:#fff0c2;color:#1b1f3b;cursor:pointer}
   .trou.vu{min-width:0;padding:3px 2px;border-bottom:2px solid #0a6b29;background:none;color:#0a6b29;font-weight:700}
   .jeu .origine{font-size:14px;color:var(--doux)}
-  .page-bac{--t:#3f4aa8;--tp:var(--C-p)}
-  .page-bac .doc .ico{color:var(--C)}
-  .page-bac .jeu ul.a-revoir{list-style:none;margin:0 0 16px;padding:0;border:1px solid var(--trait);border-radius:12px;overflow:hidden}
+  .page-examen{--t:#3f4aa8;--tp:var(--C-p)}
+  .page-examen .doc .ico{color:var(--C)}
+  .page-examen .jeu ul.a-revoir{list-style:none;margin:0 0 16px;padding:0;border:1px solid var(--trait);border-radius:12px;overflow:hidden}
   .a-revoir a{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;color:var(--encre)}
   .a-revoir li+li{border-top:1px solid var(--trait)}
   .a-revoir b{flex:none;width:44px}
-  .page-bac .jeu h4{margin:0 0 8px;font-size:17px;color:var(--encre)}
-  .page-bac .dernier{margin:0 0 20px;padding:0 0 4px;border-bottom:1px solid var(--trait)}
+  .page-examen .jeu h4{margin:0 0 8px;font-size:17px;color:var(--encre)}
+  .page-examen .dernier{margin:0 0 20px;padding:0 0 4px;border-bottom:1px solid var(--trait)}
   .bj small{display:block;font-weight:400;font-size:14px;opacity:.85}
   .score-jeu{margin:14px 0 0;font-weight:700;color:var(--encre)}
   .exo{padding:18px 20px;font-size:16px}
@@ -277,7 +277,7 @@ body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
 <script src="donnees/fiches.js"></script>
 <script src="donnees/corriges/liste.js"></script>
 <script src="donnees/definitions.js?v=5"></script>
-<script src="outils.js?v=8"></script>
+<script src="outils.js?v=9"></script>
 <script>
 /* une rubrique oubliée dans contenu.js ne doit pas bloquer la page */
 for (const niv of Object.values(window.CONTENU || {})) if (niv && typeof niv === "object" && !Array.isArray(niv))
@@ -460,7 +460,7 @@ function niveau(n){
   return `<div class="cadre"><header class="haut">
       <a class="retour" href="#/">${ICO.retour}Toutes les classes</a>
       <h1 class="titre-page noir">${n.nom}</h1></header></div>
-    ${maintenant(n)}${lienBac(n)}
+    ${maintenant(n)}${lienExamen(n)}
     <div class="onglets"><div class="cadre">${onglets}</div></div>
     <div class="cadre"><div class="feuille">${blocs}${blocMethode}
       ${avenir.length ? `<div class="avenir">Pas encore en ligne : <b>${avenir.join(", ")}</b></div>` : ""}
@@ -480,7 +480,7 @@ function rendreNavigationLaterale(n, code, id){
       <span class="nav-indicateur"></span><span>${moduleCode} · ${esc(titre)}</span></a>`).join("")}</div>` : "";
   navigationLaterale.innerHTML = `<a class="nav-marque" href="#/"><span class="nav-sigle">PSE</span><span>Ressources<br>pédagogiques</span></a>
     <p class="nav-section">Niveaux</p><div>${niveaux}</div>${modules}
-    <p class="nav-section">Outils</p>${n && n.id === "terminale" ? `<a href="#/terminale/bac" ${code === "bac" ? 'aria-current="page"' : ""} style="--nav-c:#3f4aa8"><span class="nav-indicateur"></span><span>Réviser le bac</span></a>` : ""}<a href="#/" data-panneau="glossaire" role="button" style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Lexique</span></a>${n ? "" : `
+    <p class="nav-section">Outils</p>${n && EXAMENS[n.id] ? `<a href="#/${n.id}/${EXAMENS[n.id].page}" ${examenDe(n, code) ? 'aria-current="page"' : ""} style="--nav-c:#3f4aa8"><span class="nav-indicateur"></span><span>${EXAMENS[n.id].titre}</span></a>` : ""}<a href="#/" data-panneau="glossaire" role="button" style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Lexique</span></a>${n ? "" : `
     <a href="#/manuels" data-panneau="manuels" role="button" style="--nav-c:var(--encre)">
       <span class="nav-indicateur"></span><span>Mon manuel</span></a>`}`;
   document.querySelector('.ouvrir-panneau[data-panneau="manuels"]').hidden = !!n; /* manuels : sur l'accueil seulement */
@@ -767,7 +767,7 @@ function router(){
     : code ? module(n, code) : niveau(n);
   app.innerHTML = page;
   if (jeuEnCours && document.getElementById("jeu")) demarrerJeu(document.getElementById("jeu"), jeuEnCours);
-  if (document.getElementById("jeu-bac")) demarrerBac(document.getElementById("jeu-bac"), n);
+  if (document.getElementById("jeu-examen")) demarrerExamen(document.getElementById("jeu-examen"), examenDe(n, code));
   if (document.getElementById("mentale")) jeuMentale(document.getElementById("mentale"), carteMentale(n, code, +numJeu || 0));
   window.scrollTo(0, 0);
   brancherOutils();
