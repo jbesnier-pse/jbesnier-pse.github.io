@@ -209,8 +209,82 @@ document.addEventListener("click", e => {
 document.addEventListener("keydown", e => { if (e.key === "Escape") fermerPanneaux(); });
 document.addEventListener("reglages-lecture", () => { const o = panneauOuvert(); if (o && o.id === "glossaire") voirGlossaire(); });
 
+/* ---------- Réviser le bac : 20 questions au hasard, prises dans les QCM des modules des trois années ---------- */
+const BAC = {
+  niveaux: ["seconde", "premiere", "terminale"],
+  sans: ["C6"],   /* C6 : le risque étudié change selon le métier */
+  nombre: 20
+};
+/* en terminale, un module entre dans le tirage dès que sa première correction est en ligne */
+function modulesBac(lettre){
+  return BAC.niveaux.flatMap(id => {
+    const n = NIVEAUX.find(x => x.id === id);
+    return n.modules.map(([code, titre]) => {
+      const c = contenuDe(n, code), vues = new Set();
+      if (!c || BAC.sans.includes(code) || (lettre && code[0] !== lettre) || (id === "terminale" && !c.corrections.length)) return null;
+      const questions = c.quiz.filter(q => q.jeu === "qcm").flatMap(q => q.questions)
+        .filter(q => { const k = norme(q.q); return vues.has(k) ? false : vues.add(k); })
+        .map(q => ({...q, module: {niv: id, code, titre}, origine: `Module ${code} · ${titre}`}));
+      return questions.length ? {niv: id, code, titre, questions} : null;
+    }).filter(Boolean);
+  });
+}
+/* une question par module à chaque tour : le tirage couvre le plus de modules possible */
+function tirerBac(lettre){
+  const piles = modulesBac(lettre).map(m => melanger(m.questions)), serie = [];
+  while (serie.length < BAC.nombre && piles.some(p => p.length))
+    for (const p of melanger(piles)) if (p.length && serie.length < BAC.nombre) serie.push(p.pop());
+  return serie;
+}
+function lienBac(n){
+  return n.id !== "terminale" ? "" : `<section class="maintenant page-bac"><h2>Réviser le bac</h2><div class="boite">
+    ${doc("quiz", `${BAC.nombre} questions au hasard`, "Sur les modules des trois années. À la fin, tu sais quoi revoir.", "#/terminale/bac")}</div></section>`;
+}
+function pageBac(){
+  return `<div class="page-bac"><header class="entete-module"><div class="cadre large">
+      <a class="retour" href="#/terminale">${ICO.retour}Terminale bac pro</a>
+      <p>Seconde · Première · Terminale</p><h1 class="noir">Réviser le bac</h1>
+      <span class="geant noir" aria-hidden="true">BAC</span></div></header>
+    <div class="cadre large"><section class="partie"><div class="boite jeu" id="jeu-bac"></div></section></div></div>`;
+}
+function listeARevoir(cles){
+  const M = modulesBac(), L = cles.map(k => M.find(m => `${m.niv}/${m.code}` === k)).filter(Boolean);
+  return L.length ? `<h4>${L.length > 1 ? `Les ${L.length} modules à revoir` : "Le module à revoir"}</h4><ul class="a-revoir">${L.map(m =>
+    `<li><a href="#/${m.niv}/${m.code}/reviser"><b class="noir">${m.code}</b><span>${esc(m.titre)}</span>${ICO.suite}</a></li>`).join("")}</ul>` : "";
+}
+function demarrerBac(el){
+  const CLE = "pse-bac";
+  const lancer = lettre => { jouer(tirerBac(lettre), lettre, true); };
+  const jouer = (serie, lettre, complete) => {
+    jeuQcm(el, {questions: serie, fin: (_, score, Q, rates) => {
+      const revoir = [...new Set(rates.map(q => `${q.module.niv}/${q.module.code}`))]
+        .sort((a, b) => a.split("/")[1].localeCompare(b.split("/")[1], "fr", {numeric: true}));
+      if (complete) memo.ecrire(CLE, {score, total: Q.length, revoir});
+      el.innerHTML = `<h3>${score} / ${Q.length}${score === Q.length ? " · Parfait !" : ""}</h3>${listeARevoir(revoir)}
+        <div class="choix">${rates.length ? `<button class="bj suite" data-e>${rates.length > 1 ? `Refaire mes ${rates.length} erreurs` : "Refaire mon erreur"}</button>` : ""}
+          <button class="bj ${rates.length ? "" : "suite"}" data-n>Nouvelle série</button><button class="bj" data-c>Changer de thématique</button></div>`;
+      if (rates.length) el.querySelector("[data-e]").onclick = () => jouer(rates, lettre, false);
+      el.querySelector("[data-n]").onclick = () => lancer(lettre);
+      el.querySelector("[data-c]").onclick = choisir;
+      el.scrollIntoView({block: "start"});
+    }});
+  };
+  function choisir(){
+    const d = memo.lire(CLE, null), M = modulesBac();
+    const nb = L => { const k = M.filter(m => !L || m.code[0] === L).length; return `${k} modules`; };
+    el.innerHTML = `${d && d.total ? `<div class="dernier"><h3>Ta dernière série : ${+d.score} / ${+d.total}</h3>${listeARevoir(d.revoir || [])}</div>` : ""}
+      <h3>${BAC.nombre} questions au hasard</h3><div class="choix">
+        <button class="bj suite" data-l="">Tout le programme<small>${nb("")}</small></button>
+        ${["A", "B", "C"].map(L => `<button class="bj" data-l="${L}">Thématique ${L}<small>${esc(THEMES[L])} · ${nb(L)}</small></button>`).join("")}</div>
+      <p class="note">Les modules de terminale s'ajoutent au fur et à mesure du cours. Ton résultat reste seulement sur ton appareil.</p>`;
+    el.querySelectorAll("[data-l]").forEach(b => b.onclick = () => lancer(b.dataset.l));
+  }
+  choisir();
+}
+
 /* ---------- Aiguillage, appelé par router() ---------- */
 function pageOutil(n, id, code, sousPage){
+  if (n && n.id === "terminale" && code === "bac") return pageBac();
   if (n && code && sousPage === "reviser") return pageReviser(n, code);
   return null;
 }
