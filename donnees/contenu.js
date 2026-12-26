@@ -1221,17 +1221,6 @@ window.CONTENU = {
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>En atelier, une machine bruyante fonctionne pendant plusieurs heures. Les élèves doivent élever la voix pour se comprendre. Ils ont du mal à entendre certaines consignes et à se concentrer. L'un dit : « Tant que ça ne fait pas mal aux oreilles, il n'y a pas de risque. »</p><p><b>1.</b> Quels sont les deux paramètres à examiner pour évaluer l'exposition sonore ?<br><b>2.</b> Explique pourquoi l'affirmation de l'élève est fausse.<br><b>3.</b> Relève un effet extra-auditif et explique un risque pour la sécurité.<br><b>4.</b> Propose une mesure collective et une protection individuelle. Justifie.</p>",
     "corrige": "<p><b>1.</b> Le <b>niveau sonore</b> et la <b>durée d'exposition</b>. Il faut les mesurer : parler fort ne donne pas une valeur précise en dB.</p><p><b>2.</b> L'absence de douleur ne veut pas dire que l'audition ne risque rien.</p><p><b>3.</b> La difficulté à se concentrer est un <b>effet extra-auditif</b>. Des consignes mal entendues peuvent provoquer des erreurs et un accident.</p><p><b>4.</b> <b>Mesure collective</b> : réduire le bruit à la source, choisir une machine moins bruyante ou installer un capotage acoustique. <b>Protection individuelle</b> : bouchons ou casque antibruit adaptés et bien portés. La protection individuelle complète les actions collectives.</p><p>D'autres réponses justifiées sont possibles.</p><p>✔️ As-tu distingué niveau et durée, effets auditifs et extra-auditifs, mesure collective et protection individuelle ?</p><p>Références INRS :<br>https://www.inrs.fr/risques/bruit/exposition-risque.html<br>https://www.inrs.fr/risques/bruit/effets-sante.html<br>https://www.inrs.fr/risques/bruit/ce-qu-il-faut-retenir</p>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/B3/B3 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/B3/B3 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "Le bruit au quotidien",
     "question": "Comment le bruit agit-il sur la santé et comment s’en protéger ?",
@@ -1576,17 +1565,6 @@ window.CONTENU = {
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>La mairie de Valmont publie l’analyse de l’eau du robinet :<br>• nitrates : 62 mg/L (limite de qualité : 50 mg/L)<br>• bactéries Escherichia coli : 0 pour 100 mL (limite : 0)<br>• pH : 7,4 (limites : 6,5 à 9)</p><p>La famille Roux, qui habite la commune, utilise l’eau du robinet pour tout : douche, chasse d’eau, arrosage du jardin et lavage de la voiture.</p><p><b>1.</b> Relève le paramètre non conforme et justifie.<br><b>2.</b> Cite deux usages de la famille Roux qui n’ont pas besoin d’eau potable.<br><b>3.</b> Distingue consommation directe et consommation indirecte, avec un exemple de chacune.<br><b>4.</b> Propose deux gestes écocitoyens à l’intérieur et un à l’extérieur de la maison.</p>",
     "corrige": "<p><b>1.</b> Les <b>nitrates</b> : 62 mg/L dépassent la limite de qualité de 50 mg/L, donc l’eau est non conforme. Les deux autres paramètres respectent leur limite.</p><p><b>2.</b> La chasse d’eau, l’arrosage du jardin, le lavage de la voiture (deux au choix).</p><p><b>3.</b> La <b>consommation directe</b> est l’eau prélevée et utilisée directement, par exemple pour se doucher. La <b>consommation indirecte</b> est l’eau utilisée pour produire les aliments ou les objets, par exemple pour cultiver le coton d’un tee-shirt.</p><p><b>4.</b> À l’intérieur : douche courte plutôt qu’un bain, réparer les fuites, lancer le lave-vaisselle seulement quand il est plein. À l’extérieur : récupérer l’eau de pluie, pailler les plantes, arroser le soir.</p><p>✔️ As-tu comparé la valeur à la limite de qualité et utilisé les mots « directe » et « indirecte » ?</p>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/B4/B4 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/B4/B4 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "L’eau et le développement durable",
     "question": "Comment préserver les ressources en eau ?",
@@ -1859,18 +1837,7 @@ window.CONTENU = {
     "titre": "Un accident dans le magasin",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Nadia, 17 ans, est en PFMP dans un magasin de bricolage de 45 salariés. Un vendeur se coupe la main avec un cutter. Une collègue formée aux premiers secours le prend en charge. Le lendemain, des élus du CSE enquêtent avec le salarié compétent. La directrice annonce qu’elle va demander conseil à la Carsat pour limiter les accidents.</p><p><b>1.</b> Donne le nom de la collègue qui porte secours et son rôle.<br><b>2.</b> Explique le rôle du CSE et indique pourquoi il existe dans ce magasin.<br><b>3.</b> Indique pourquoi la directrice a intérêt à réduire les accidents du travail.<br><b>4.</b> Nadia voit un sol mouillé dans une allée. Propose deux actions qu’elle peut faire et une personne à qui elle peut s’adresser.</p>",
     "corrige": "<p><b>1.</b> C’est un <b>SST</b>, sauveteur secouriste du travail : il participe à la prévention et assure les premiers secours. Il est le premier maillon de la chaîne des secours.</p><p><b>2.</b> Le <b>CSE</b> (comité social et économique) représente les salariés et veille à leur santé, à leur sécurité et à leurs conditions de travail. Il est obligatoire dès 11 salariés : le magasin en compte 45.</p><p><b>3.</b> Moins l’entreprise a d’accidents du travail et de maladies professionnelles, plus son <b>taux de cotisation AT/MP</b> fixé par la <b>Carsat</b> est bas.</p><p><b>4.</b> Actions : signaler le danger, poser un panneau ou essuyer le sol, respecter les consignes, porter ses EPI. Personne à qui s’adresser : son responsable ou l’employeur, le salarié compétent ou les élus du CSE.</p><p>✔️ As-tu cité le SST, le CSE et la Carsat avec leur rôle ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/C3/C3 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/C3/C3 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C4": {
    "eleve": "fichiers/premiere/C4/C4 - Fiche élève.pdf",
@@ -2042,18 +2009,7 @@ window.CONTENU = {
     "titre": "Accident au rayon peinture",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Lina est en PFMP dans le magasin Brico’Loire, 18 route de Paris à Saran. Au rayon peinture, un client tombe d’un escabeau. Il est conscient, saigne beaucoup de l’avant-bras et a très mal. Une collègue SST comprime la plaie et demande à Lina d’alerter. Il n’y a pas de consigne particulière d’alerte à proximité.</p><p><b>1.</b> Indique le numéro à appeler et justifie.<br><b>2.</b> Rédige le message d’alerte de Lina.<br><b>3.</b> Justifie le fait de ne pas raccrocher en premier.<br><b>4.</b> Explique ce que risque un témoin qui ne fait rien alors qu’il peut agir sans danger.</p>",
     "corrige": "<p><b>1.</b> Le <b>15</b> (Samu) : c’est une urgence médicale. Le 112 est aussi accepté.</p><p><b>2.</b> Exemple : « Je m’appelle Lina, je suis en stage au magasin Brico’Loire, 18 route de Paris à Saran, rayon peinture ; mon numéro est le … . Un client est tombé d’un escabeau. Il y a une victime, consciente, qui saigne beaucoup de l’avant-bras et a très mal. Une collègue SST comprime la plaie. »</p><p><b>3.</b> Les secours peuvent conseiller ou guider les gestes à faire ou à ne pas faire jusqu’à leur arrivée.</p><p><b>4.</b> C’est une <b>non-assistance à personne en danger</b>, un délit (article 223-6 du Code pénal) : jusqu’à 5 ans de prison et 75 000 euros d’amende.</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/C4/C4 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/C4/C4 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C5": {
    "eleve": "fichiers/premiere/C5/C5 - Fiche élève.pdf",
@@ -2282,18 +2238,7 @@ window.CONTENU = {
     "titre": "J’applique · Sofiane en réserve",
     "enonce": "<p>Sofiane, employé de magasin, range des cartons en réserve. Pour atteindre l’étagère du haut, il monte sur un escabeau dont une marche est abîmée, un carton dans les bras. Un jour, la marche cède : il tombe et se fracture le poignet.</p><p><i>Réponds sur ta feuille.</i></p><ol><li>Identifier le danger et l’opérateur.</li><li>Identifier la situation dangereuse, l’événement déclencheur et le dommage.</li><li>Estimer la gravité du dommage et justifier.</li><li>Proposer trois mesures de prévention, de la plus efficace à la moins efficace.</li></ol>",
     "corrige": "<ol><li>Danger : la hauteur (escabeau abîmé). Opérateur : Sofiane.</li><li>Situation dangereuse : ranger des cartons en hauteur sur un escabeau abîmé. Événement déclencheur : la marche cède. Dommage : fracture du poignet.</li><li>Gravité 2 (moyen) : accident avec arrêt de travail. Gravité 3 acceptée si des séquelles sont justifiées.</li><li>Supprimer le risque (ranger les cartons à hauteur d’homme), puis protection collective (remplacer l’escabeau par une plate-forme avec garde-corps), puis information ou formation (consignes de rangement).</li></ol>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/C5/C5 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/premiere/C5/C5 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C6": {
    "eleve": null,
@@ -2726,53 +2671,6 @@ window.CONTENU = {
     "enonce": "<p>⏱ 10 min · Réponds sur une feuille. Fais la situation de ta classe.</p><p><b>Lumière (1PAGORA, 1PCIEL, 1PMA)</b><br>Noah, technicien, lit de petites références dans une réserve éclairée par une seule ampoule. En fin de journée, il a les yeux fatigués et il confond deux cartons.</p><p><b>Machine (1PLT, 1PM2C)</b><br>Sarah coupe des bandes de tissu avec une machine dont le protège-lame a été retiré. Elle se coupe le doigt.</p><p><b>1.</b> Indique le danger et la situation dangereuse.<br><b>2.</b> Indique l’événement déclencheur et le dommage.<br><b>3.</b> Propose deux mesures de prévention.<br><b>4.</b> Justifie laquelle est prioritaire.</p>",
     "corrige": "<p><b>Lumière</b></p><p><b>1.</b> Danger : l’éclairage insuffisant. Situation dangereuse : Noah lit de petites références sous cet éclairage.</p><p><b>2.</b> Événement déclencheur : un effort prolongé des yeux. Dommage : fatigue visuelle.</p><p><b>3.</b> Ajouter des luminaires (réduire le risque, protection collective) ; porter des verres correcteurs si besoin.</p><p><b>4.</b> L’éclairage est prioritaire : il protège toutes les personnes (principe n° 8).</p><p><b>Machine</b></p><p><b>1.</b> Danger : la lame. Situation dangereuse : Sarah coupe le tissu près de la lame non protégée.</p><p><b>2.</b> Événement déclencheur : le doigt touche la lame. Dommage : une coupure.</p><p><b>3.</b> Remettre le protège-lame ; former Sarah à la consigne.</p><p><b>4.</b> Le protège-lame est prioritaire : il protège sans dépendre du comportement.</p>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆ 1PM2C",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee 1PM2C.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PM2C",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee Arial 16 1PM2C.pdf",
-     "police": 16
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PMA",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee ACCUEIL.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PMA",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee Arial 16 ACCUEIL.pdf",
-     "police": 16
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PAGORA",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee AGORA.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PAGORA",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee Arial 16 AGORA.pdf",
-     "police": 16
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PCIEL",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee CIEL.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PCIEL",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee Arial 16 CIEL.pdf",
-     "police": 16
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PLT",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee LT.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆ 1PLT",
-     "url": "fichiers/premiere/C6/C6 - Version amenagee Arial 16 LT.pdf",
-     "police": 16
-    }
-   ],
    "mentale": [
     {
      "centre": "Les ambiances lumineuses",
@@ -4550,18 +4448,7 @@ window.CONTENU = {
     "titre": "La promotion d’Amel",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Amel travaille depuis trois ans comme assistante dans une entreprise de 120 salariés. Elle annonce qu’elle est enceinte. Quelques jours plus tard, la promotion promise lui est refusée au profit d’un collègue moins ancien. Son responsable lui dit : « Avec un bébé, tu ne seras pas assez disponible. » L’index de l’égalité de l’entreprise est de 68/100.</p><p><b>1.</b> Relève le critère de discrimination et le domaine concerné.<br><b>2.</b> Explique pourquoi cette situation est une discrimination.<br><b>3.</b> Propose un interlocuteur dans l’entreprise et un interlocuteur hors de l’entreprise pour Amel.<br><b>4.</b> Que doit faire l’entreprise au vu de son index de 68/100 ?</p>",
     "corrige": "<p><b>1.</b> Critère : la <b>grossesse</b>. Domaine : la <b>promotion</b> (déroulement de carrière).</p><p><b>2.</b> Une discrimination = un <b>motif interdit par la loi</b> (la grossesse) + un <b>domaine cité par la loi</b> (la promotion). Amel est traitée moins favorablement qu’un collègue pour ce motif.</p><p><b>3.</b> Dans l’entreprise : un membre du <b>CSE</b> ou un délégué syndical. Hors de l’entreprise : l’<b>inspection du travail</b>, le <b>Défenseur des droits</b> (3928) ou le <b>conseil de prud’hommes</b>. Amel doit aussi garder des preuves.</p><p><b>4.</b> L’index est <b>inférieur à 75 points</b> : l’entreprise doit prendre des <b>mesures correctives</b>, sinon elle risque une pénalité jusqu’à 1 % de la masse salariale.</p><p>✔️ As-tu cité le motif ET le domaine, et deux interlocuteurs ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C12/C12 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C12/C12 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C7": {
    "eleve": "fichiers/terminale/C7/C7 - Fiche élève.pdf",
@@ -5112,18 +4999,7 @@ window.CONTENU = {
     "titre": "J’applique : Inès, technicienne au support informatique",
     "enonce": "<p>Inès est technicienne au support informatique. Depuis le départ de deux collègues, non remplacés, elle doit traiter deux fois plus de demandes, dans l’urgence. Des utilisateurs mécontents l’insultent au téléphone. Elle dort mal, devient irritable et s’est arrêtée deux fois ce mois-ci.</p><ol><li>Repérer deux facteurs de RPS dans la situation.</li><li>Indiquer deux conséquences pour la santé d’Inès.</li><li>Indiquer une conséquence pour l’entreprise.</li><li>Proposer une mesure de prévention primaire et une mesure de prévention secondaire.</li></ol>",
     "corrige": "<ol><li><b>Intensité du travail</b> (deux fois plus de demandes, urgence) et <b>violence externe / exigences émotionnelles</b> (insultes des utilisateurs).</li><li><b>Troubles du sommeil</b> et <b>irritabilité</b>.</li><li>L’<b>absentéisme</b> (deux arrêts en un mois).</li><li>Primaire : <b>remplacer les collègues</b> ou répartir la charge de travail. Secondaire : <b>former</b> Inès à la gestion du stress et des appels difficiles. Toute mesure juste est acceptée.</li></ol>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C9/C9 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C9/C9 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C10": {
    "eleve": "fichiers/terminale/C10/C10 - Fiche élève.pdf",
@@ -5342,18 +5218,7 @@ window.CONTENU = {
     "titre": "J’applique : Karim, employé en magasin de bricolage",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Karim est employé dans un magasin de bricolage. Chaque matin, il met en rayon des sacs de ciment de 25 kg en se penchant le dos courbé. Il répète ce geste des dizaines de fois, sans aide au déplacement. Depuis quatre mois, il a mal dans le bas du dos.</p><p><b>1.</b> Repère deux facteurs de risques liés à l’activité physique.<br><b>2.</b> Nomme l’atteinte et indique si elle est aiguë ou chronique. Justifie.<br><b>3.</b> Explique le rôle du disque intervertébral.<br><b>4.</b> Propose trois mesures de prévention, de la plus efficace à la moins efficace.</p>",
     "corrige": "<p><b>1.</b> La <b>manutention manuelle de charges</b> (sacs de 25 kg) et les <b>gestes répétitifs</b>. On accepte la posture contraignante (dos courbé).</p><p><b>2.</b> Une <b>lombalgie</b>, <b>chronique</b> car la douleur dure depuis quatre mois (plus de trois mois).</p><p><b>3.</b> Il <b>amortit et répartit les pressions</b> et permet les mouvements de la colonne.</p><p><b>4.</b> D’abord une <b>aide technique</b> (diable, chariot, transpalette), puis <b>organiser</b> le travail (rotation des tâches, pauses), puis <b>former</b> Karim (PRAP, dos droit). Toute mesure juste est acceptée.</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C10/C10 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C10/C10 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C11": {
    "eleve": "fichiers/terminale/C11/C11 - Fiche eleve.pdf",
@@ -5573,18 +5438,7 @@ window.CONTENU = {
     "titre": "J’applique : la situation d’Inès",
     "enonce": "<p>Inès, 19 ans, 1,55 m, est employée en magasin depuis un mois. Elle doit mettre en rayon 30 cartons de 10 kg chaque matin avant l’ouverture. Il n’y a pas de chariot et les étagères les plus hautes sont à 2 m. Elle porte les cartons à la main et lève les bras au-dessus de sa tête. Depuis une semaine, elle a mal aux épaules.</p><ol><li>Formuler la problématique.</li><li>Classer un déterminant opérateur, un déterminant entreprise, une activité et un effet.</li><li>Formuler une hypothèse : « Il semble que… amènent… ce qui entraîne… ».</li><li>Proposer deux mesures de prévention de niveaux différents.</li></ol>",
     "corrige": "<ol><li>Comment prévenir les douleurs aux épaules d’Inès, liées à la mise en rayon ?</li><li>Opérateur : 1,55 m (ou 19 ans). Entreprise : pas de chariot (ou étagères à 2 m, 30 cartons de 10 kg). Activité : lever les bras au-dessus de la tête. Effet : douleurs aux épaules.</li><li>Il semble que la hauteur des étagères et la petite taille d’Inès amènent Inès à lever les bras au-dessus de sa tête avec des charges, ce qui entraîne des douleurs aux épaules.</li><li>Par exemple : ranger les cartons lourds à mi-hauteur (réduction du risque) ; fournir un chariot et une plateforme sécurisée (protection collective) ; former aux gestes et postures (formation).</li></ol>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C11/C11 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/terminale/C11/C11 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   }
  },
  "cap2": {
@@ -6108,17 +5962,6 @@ window.CONTENU = {
      "titre": "Diaporama du cours",
      "detail": "",
      "url": "fichiers/cap2/D2/D2 - Diaporama du cours.pptx"
-    }
-   ],
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/D2/D2 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/D2/D2 - Version amenagee Arial 16.pdf",
-     "police": 16
     }
    ]
   },
@@ -7586,18 +7429,7 @@ window.CONTENU = {
     "titre": "Situation de Karim",
     "enonce": "<p>Réponds sur une feuille, sans ton cours.</p><p>Karim, 35 ans, est cariste dans un entrepôt : conduite d'engins et manutention, un poste à risques particuliers. Il revient travailler après 3 mois d'arrêt à la suite d'une maladie non professionnelle. Son employeur lui demande aussi s'il est à jour de ses vaccinations.</p><p><b>1.</b> Quel type de suivi individuel correspond au poste de Karim ?<br><b>2.</b> Quelle visite doit-il passer à son retour ? Pourquoi ?<br><b>3.</b> Quel est l'intérêt de la vaccination pour Karim ?<br><b>4.</b> Qui peut l'aider à vérifier ses vaccinations ?</p>",
     "corrige": "<p><b>1.</b> Le <b>suivi individuel renforcé (SIR)</b> : poste à risques particuliers, avec un examen d'aptitude.</p><p><b>2.</b> Une <b>visite de reprise</b> : l'arrêt pour maladie non professionnelle dépasse 60 jours. Elle vérifie que le poste est compatible avec sa santé et prévoit les adaptations nécessaires.</p><p><b>3.</b> La vaccination protège Karim <b>individuellement</b> en entraînant ses défenses immunitaires (anticorps, mémoire immunitaire). Pour certaines maladies, elle protège aussi les autres.</p><p><b>4.</b> Le <b>SPST</b> (service de prévention et de santé au travail) ou un professionnel de santé.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/C7/C7 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/C7/C7 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "D1": {
    "eleve": "fichiers/cap2/D1/D1 - Fiche élève.pdf",
@@ -7829,18 +7661,7 @@ window.CONTENU = {
     "titre": "Situation de Lina",
     "enonce": "<p>Réponds sur une feuille, sans ton cours.</p><p>Lina est locataire d’un appartement. Un jour, elle découvre une fuite d’eau sous son évier : l’eau s’infiltre chez son voisin du dessous. Elle a un contrat d’assurance habitation, mais elle ne l’a jamais relu.</p><p><b>1.</b> Qui verse une cotisation, et à qui ?<br><b>2.</b> Quelle assurance est obligatoire pour Lina, locataire ? Pourquoi est-elle utile ici ?<br><b>3.</b> Que doit-elle vérifier dans son contrat (garanties, exclusions, franchise) ?<br><b>4.</b> Quelles démarches doit-elle faire après la découverte de la fuite ?</p>",
     "corrige": "<p><b>1.</b> L’<b>assuré</b> (Lina) verse une <b>cotisation</b> à l’<b>assureur</b>.</p><p><b>2.</b> Les <b>risques locatifs</b> sont obligatoires pour un locataire. Ils couvrent les dommages causés au logement ; la <b>responsabilité civile</b> oblige à réparer les dommages causés à autrui, ici chez le voisin.</p><p><b>3.</b> Elle vérifie que le dégât des eaux est une <b>garantie</b> (risque couvert), qu’il n’est pas une <b>exclusion</b> (non couvert) et quelle <b>franchise</b> reste à sa charge.</p><p><b>4.</b> Limiter les dégâts sans se mettre en danger (couper l’eau), prévenir l’assureur, garder photos et factures, et déclarer le sinistre dans le délai du contrat (dégât des eaux : au moins 5 jours ouvrés après la découverte).</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/D1/D1 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/D1/D1 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "D3": {
    "eleve": "fichiers/cap2/D3/D3 - Fiche élève.pdf",
@@ -8061,18 +7882,7 @@ window.CONTENU = {
     "titre": "Les achats d'Inès",
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Inès, 19 ans, est opératrice logistique. Elle veut acheter un casque antibruit sur Internet. Offre A : 39 € + 5,90 € de livraison. Offre B : 42 €, livraison gratuite. Elle reçoit son colis le lundi 8 mars 2027. Au supermarché, elle hésite devant des biscuits « à consommer de préférence avant fin 02/2027 » (nous sommes le 10 mars 2027) et devant un chocolat « commerce équitable » qu'elle croit moins cher.</p><p><b>1.</b> Calcule le prix total de chaque offre. Laquelle est la moins chère ? Cite un autre critère de choix à regarder.<br><b>2.</b> Jusqu'à quelle date Inès peut-elle se rétracter ? Explique ce que c'est.<br><b>3.</b> Les biscuits sont-ils dangereux ? Explique la différence entre DDM et DLC.<br><b>4.</b> Inès a-t-elle raison de penser que le chocolat équitable est moins cher ? Que garantit ce signe ?</p>",
     "corrige": "<p><b>1.</b> Offre A : 39 + 5,90 = <b>44,90 €</b>. Offre B : <b>42 €</b>. L'offre <b>B</b> est la moins chère. Autre critère : la <b>qualité</b> (rapport qualité/prix), la marque, la provenance…</p><p><b>2.</b> Le délai de rétractation est de <b>14 jours après la réception</b> : du 8 mars au <b>22 mars 2027</b>. La rétractation, c'est la possibilité d'<b>annuler son achat</b>.</p><p><b>3.</b> Les biscuits portent une <b>DDM</b> : passé la date, le produit peut avoir perdu certaines de ses qualités, mais il n'est <b>pas dangereux</b> s'il est bien conservé. Une <b>DLC</b> est une limite à ne pas dépasser, sinon il y a un danger pour la santé.</p><p><b>4.</b> Non : le commerce équitable ne garantit pas un prix plus bas. Il vise une <b>rétribution plus juste des producteurs</b> (ce n'est pas un signe officiel).</p><p>✔️ As-tu utilisé les mots « prix total », « rétractation », « DDM / DLC » et « commerce équitable » à bon escient ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/D3/D3 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap2/D3/D3 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   }
  },
  "cap1": {
@@ -9826,18 +9636,7 @@ window.CONTENU = {
     "titre": "La soirée de Karim",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Karim, 19 ans, est préparateur de commandes. Samedi soir, il a un rapport sexuel avec une nouvelle partenaire. Le préservatif se rompt. Sa partenaire prend la pilule, il pense donc qu’il n’y a aucun risque. Il n’a aucun symptôme.</p><p><b>1.</b> Relève la prise de risque de Karim.<br><b>2.</b> Explique pourquoi la pilule et l’absence de symptômes ne suffisent pas à le rassurer.<br><b>3.</b> Indique ce que Karim doit faire dès maintenant et pourquoi il doit agir vite.<br><b>4.</b> Propose deux moyens de prévention pour la suite et justifie l’un d’eux.</p>",
     "corrige": "<p><b>1.</b> Le <b>préservatif</b> s’est rompu pendant le rapport.</p><p><b>2.</b> La pilule évite une grossesse mais <b>ne protège pas des IST</b>. Une IST peut être présente <b>sans aucun symptôme</b>.</p><p><b>3.</b> Aller vite aux urgences ou dans un <b>CeGIDD</b> : le traitement post-exposition au VIH est à prendre au mieux dans les 4 heures et au plus tard dans les 48 heures. Prévenir sa partenaire, se faire <b>dépister</b> au moment conseillé et suivre le traitement s’il est prescrit.</p><p><b>4.</b> Par exemple : utiliser un préservatif, se faire vacciner contre l’hépatite B et le papillomavirus, se faire dépister à chaque changement de partenaire. Justification : le préservatif protège des IST pendant le rapport.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/A6/A6 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/A6/A6 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "A7": {
    "eleve": "fichiers/cap1/A7/A7 - Fiche élève.pdf",
@@ -10096,18 +9895,7 @@ window.CONTENU = {
     "titre": "La journée d’Inès",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Inès, 18 ans, est vendeuse dans une boulangerie. Elle commence à 5 h et ne mange rien avant de partir. Le matin, elle grignote des viennoiseries entre deux clients. Sa pause de midi dure 20 minutes : elle avale un sandwich et un soda. Vers 15 h, elle est très fatiguée et fait des erreurs en rendant la monnaie.</p><p><b>1.</b> Relève deux erreurs alimentaires d’Inès.<br><b>2.</b> Indique une conséquence possible sur son travail et une conséquence sur sa santé si ces habitudes durent.<br><b>3.</b> Cite les trois types de besoins nutritionnels.<br><b>4.</b> Propose une organisation de ses repas adaptée à ses horaires et justifie un de tes choix.</p>",
     "corrige": "<p><b>1.</b> Elle saute le <b>petit déjeuner</b> et elle <b>grignote</b> des viennoiseries. On accepte aussi : le soda au repas.</p><p><b>2.</b> Travail : somnolence, fatigue et baisse de <b>vigilance</b>, donc des erreurs de caisse. Santé : surpoids, obésité, diabète ou maladies cardiovasculaires.</p><p><b>3.</b> Les besoins <b>énergétiques</b>, <b>plastiques</b> et <b>fonctionnels</b>.</p><p><b>4.</b> Par exemple : un petit déjeuner avant de partir (produit laitier, tartines, fruit), un fruit vers 9 h au lieu des viennoiseries, un repas apporté de la maison facile à manger en 20 minutes, et de l’eau dans la journée. Justification : le petit déjeuner couvre ses besoins énergétiques dès 5 h et évite le grignotage.</p><p>✔️ As-tu utilisé les mots « grignotage », « vigilance » et « besoins énergétiques » à bon escient ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/A7/A7 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/A7/A7 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "B1": {
    "eleve": "fichiers/cap1/B1/B1 - Fiche élève.pdf",
@@ -10345,18 +10133,7 @@ window.CONTENU = {
     "titre": "L’entrepôt de Yanis",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Yanis, 18 ans, est apprenti en CAP logistique. Chaque soir, il nettoie le quai de l’entrepôt au jet d’eau pendant 30 minutes. Le robinet des toilettes du personnel fuit depuis un mois. À la maison, il prend un bain tous les jours. Un collègue lui dit : « L’eau, il y en a partout sur Terre, ce n’est pas grave. »</p><p><b>1.</b> Relève deux gaspillages d’eau dans la situation.<br><b>2.</b> Corrige l’idée du collègue : quelle part de l’eau sur Terre est de l’eau douce, et pourquoi ne peut-on pas toute l’utiliser ?<br><b>3.</b> Nomme la station qui dépollue l’eau usée avant son rejet dans la nature.<br><b>4.</b> Propose deux mesures individuelles pour Yanis et justifie l’une d’elles.</p>",
     "corrige": "<p><b>1.</b> Le nettoyage du quai au jet d’eau pendant 30 minutes ; la fuite du robinet non réparée. On accepte aussi : le bain tous les jours.</p><p><b>2.</b> L’<b>eau douce</b> ne représente que 2,5 % de l’eau sur Terre (97,5 % est salée). L’homme peut utiliser moins de 1 % de l’eau, car la majorité de l’eau douce est gelée ou enfouie dans les sols.</p><p><b>3.</b> La <b>station d’épuration</b>.</p><p><b>4.</b> Par exemple : prendre une douche courte au lieu d’un bain, signaler la fuite pour qu’elle soit réparée, nettoyer le quai au balai ou avec moins d’eau. Justification : une douche courte consomme beaucoup moins d’eau qu’un bain ; bains et douches sont le premier poste de consommation d’eau à la maison (40 %).</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B1/B1 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B1/B1 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "B2": {
    "eleve": "fichiers/cap1/B2/B2 - Fiche élève.pdf",
@@ -10587,18 +10364,7 @@ window.CONTENU = {
     "titre": "La sirène sonne à l’entrepôt",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Lina, 17 ans, est apprentie en CAP commerce dans un magasin situé près d’une usine chimique. Un après-midi, la sirène émet un son qui monte et descend : un accident vient de se produire à l’usine. Lina veut sortir pour voir la fumée et appeler ses parents.</p><p><b>1.</b> Indique s’il s’agit d’un risque naturel ou technologique et justifie.<br><b>2.</b> Identifie l’aléa et un enjeu.<br><b>3.</b> Propose trois consignes que Lina doit appliquer.<br><b>4.</b> Explique comment Lina saura que l’alerte est terminée.</p>",
     "corrige": "<p><b>1.</b> C’est un <b>risque technologique</b> : il est lié à l’activité humaine (accident industriel).</p><p><b>2.</b> Aléa : l’<b>accident à l’usine chimique</b>. Enjeu : les <b>habitants</b>, les salariés et les clients, les bâtiments, l’environnement.</p><p><b>3.</b> Se mettre à l’abri ; ne pas se déplacer ; écouter la radio et respecter les instructions ; ne pas téléphoner ; ne pas aller chercher les enfants à l’école (trois au choix).</p><p><b>4.</b> La sirène émet un <b>son continu de 30 secondes</b>. La radio l’informe aussi.</p><p>✔️ As-tu bien justifié ta réponse à la question 1 ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B2/B2 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B2/B2 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "B3": {
    "eleve": "fichiers/cap1/B3/B3 - Fiche élève.pdf",
@@ -10817,18 +10583,7 @@ window.CONTENU = {
     "titre": "La réserve surchauffée",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Noé, 17 ans, est apprenti en CAP commerce dans un magasin. La réserve est chauffée à 24 °C, la porte du quai reste ouverte et les écrans restent allumés toute la nuit. Il vient au travail seul en voiture diesel, pour un trajet de 4 km.</p><p><b>1.</b> Relève trois gaspillages d’énergie.<br><b>2.</b> Indique un effet des particules fines sur la santé.<br><b>3.</b> Propose trois mesures pour réduire la consommation d’énergie.<br><b>4.</b> Justifie le choix d’un autre moyen de transport.</p>",
     "corrige": "<p><b>1.</b> Chauffage à 24 °C, porte du quai ouverte, écrans allumés la nuit.</p><p><b>2.</b> Maladies respiratoires (asthme), maladies cardio-vasculaires, cancers ou irritations (un au choix).</p><p><b>3.</b> Baisser le chauffage, fermer la porte du quai, éteindre les écrans le soir.</p><p><b>4.</b> Le <b>vélo</b>, car son empreinte carbone est très faible comparée à la voiture diesel et il ne rejette pas de particules fines par un moteur.</p><p>✔️ As-tu bien écrit « car » à la question 4 ?</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B3/B3 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B3/B3 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "B4": {
    "eleve": "fichiers/cap1/B4/B4 - Fiche élève.pdf",
@@ -11043,18 +10798,7 @@ window.CONTENU = {
     "titre": "Le bruit à l’atelier",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Inès, 17 ans, est apprentie en CAP commerce dans un magasin de sport. La musique du magasin est très forte toute la journée. À la pause, elle écoute ses écouteurs au volume maximum. Le soir, ses oreilles sifflent et elle dort mal.</p><p><b>1.</b> Relève deux sources de bruit.<br><b>2.</b> Indique un effet auditif et un effet extra-auditif présents dans la situation.<br><b>3.</b> Propose trois mesures pour protéger son audition.<br><b>4.</b> Explique pourquoi la durée d’écoute compte.</p>",
     "corrige": "<p><b>1.</b> La musique du magasin, les écouteurs.</p><p><b>2.</b> Effet auditif : les sifflements (acouphènes). Effet extra-auditif : le mauvais sommeil.</p><p><b>3.</b> Baisser le volume des écouteurs, faire des pauses au calme, demander à baisser la musique du magasin.</p><p><b>4.</b> Le danger pour l’audition dépend du niveau sonore <b>et</b> de la durée d’exposition.</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B4/B4 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/B4/B4 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   },
   "C1": {
    "eleve": "fichiers/cap1/C1/C1 - Fiche élève.pdf",
@@ -11269,18 +11013,7 @@ window.CONTENU = {
     "titre": "L’été d’Inès",
     "enonce": "<p>⏱ 5 à 10 min · Réponds sur une feuille.</p><p>Inès, 17 ans, prépare un CAP. Un magasin lui propose de remplacer une vendeuse du 6 juillet au 28 août. Elle reprendra les cours en septembre. Le contrat prévoit 35 h par semaine et une période d’essai.</p><p><b>1.</b> De quel contrat s’agit-il ? Justifie.<br><b>2.</b> Cite trois informations qu’elle doit trouver dans ce contrat.<br><b>3.</b> Indique une obligation d’Inès et une obligation de l’employeur.<br><b>4.</b> Aura-t-elle la prime de précarité ? Explique.</p>",
     "corrige": "<p><b>1.</b> Un <b>CDD</b>, car il a une date de fin.</p><p><b>2.</b> Au choix : nom et adresse des parties, emploi, dates, période d’essai, rémunération, lieu et horaires.</p><p><b>3.</b> Inès : faire le travail demandé, respecter les horaires. Employeur : fournir le travail convenu, verser le salaire.</p><p><b>4.</b> <b>Non</b> : c’est un job pendant ses vacances et elle poursuit ses études.</p>"
-   },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/C1/C1 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/cap1/C1/C1 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ]
+   }
   }
  },
  "seconde": {
@@ -12749,17 +12482,6 @@ window.CONTENU = {
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Dans une discussion, deux affirmations apparaissent : « La pilule protège aussi contre les IST. » et « La contraception d’urgence interrompt une grossesse déjà installée. »</p><p><b>1.</b> Explique pourquoi la première affirmation est fausse.<br><b>2.</b> Quel moyen contribue à prévenir à la fois une grossesse et la transmission des IST ?<br><b>3.</b> Distingue contraception d’urgence et IVG.<br><b>4.</b> Cite deux interlocuteurs pour obtenir une information fiable sur la contraception.</p>",
     "corrige": "<p><b>1.</b> La pilule prévient une grossesse mais ne protège <b>pas</b> contre les IST.</p><p><b>2.</b> Le <b>préservatif</b>, correctement utilisé.</p><p><b>3.</b> La <b>contraception d’urgence</b> vise à éviter une grossesse après un rapport non ou mal protégé. L’<b>IVG</b> interrompt une grossesse. Ce sont des démarches différentes.</p><p><b>4.</b> Par exemple : médecin, sage-femme, pharmacien, infirmier scolaire ou centre de santé sexuelle. Après une prise de risque, il faut demander rapidement un conseil adapté.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p><p>Pour en savoir plus :<br>https://www.ameli.fr/assure/sante/themes/mst-ist/prevention<br>https://www.ameli.fr/assure/remboursements/rembourse/contraception-ivg/contraception</p>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/A5/A5 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/A5/A5 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "La sexualité et la contraception",
     "question": "Comment avoir une sexualité responsable pour éviter une grossesse non désirée et les IST ?",
@@ -13038,17 +12760,6 @@ window.CONTENU = {
     "enonce": "<p>⏱ 5 min · Réponds sur une feuille.</p><p>Léo, élève de seconde bac pro, fait un stage dans un supermarché. Chaque soir, il voit jeter des fruits et légumes abîmés ou au calibre irrégulier, des paquets de pâtes dont la DDM est dépassée depuis quelques jours et de la viande dont la DLC est atteinte. Il se demande comment le magasin pourrait gaspiller moins.</p><p><b>1.</b> Cite deux causes de gaspillage alimentaire chez les professionnels.<br><b>2.</b> Distingue DLC et DDM, puis indique quel produit jeté (pâtes ou viande) pourrait encore être consommé sans danger.<br><b>3.</b> Cite une loi antigaspillage qui concerne le supermarché et la mesure qu’elle impose.<br><b>4.</b> Propose deux mesures pour que ce magasin réduise son gaspillage.</p>",
     "corrige": "<p><b>1.</b> Par exemple : aliments écartés pour leur aspect ; quantités commandées trop importantes et non vendues ; mauvaises conditions de transport.</p><p><b>2.</b> La <b>DLC</b> (date limite de consommation) ne doit pas être dépassée : il y a un risque pour la santé. Après la <b>DDM</b> (date de durabilité minimale), le produit reste consommable sans danger. Les <b>pâtes</b> peuvent encore être consommées ; pas la viande.</p><p><b>3.</b> La <b>loi Garot (2016)</b> : le supermarché doit signer des conventions de dons avec des associations et ne peut pas détruire les invendus encore consommables.</p><p><b>4.</b> Par exemple : donner les invendus à des associations ; valoriser les fruits et légumes « moches » (soupes, confitures) ; vendre les invendus du jour à prix réduit avec une application antigaspillage.</p><p>✔️ As-tu utilisé le vocabulaire du cours ? As-tu justifié tes réponses ?</p>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/B1/B1 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/B1/B1 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "L’alimentation écoresponsable",
     "question": "Comment réduire le gaspillage alimentaire et consommer de façon plus écoresponsable ?",
@@ -13330,17 +13041,6 @@ window.CONTENU = {
     "enonce": "<p>Sami est en PFMP dans une entreprise de maintenance informatique à Orléans, près de la Loire. À la suite de fortes pluies, le niveau du fleuve monte rapidement. Les sirènes diffusent le signal national d’alerte. La salle des serveurs se trouve au sous-sol.</p><ol><li>Identifier l’aléa et deux enjeux.</li><li>Indiquer la catégorie de ce risque majeur.</li><li>Indiquer où Sami peut s’informer sur les risques de la commune.</li><li>Proposer trois conduites à tenir pour Sami.</li></ol>",
     "corrige": "<ol><li>Aléa : la montée de la Loire (inondation). Enjeux : les personnes de l’entreprise (enjeu humain), les serveurs et les locaux (enjeux matériels).</li><li>Risque naturel.</li><li>Dans le DICRIM, consultable en mairie et sur le site de la commune, ou sur le site Géorisques.</li><li>Se mettre en sécurité en montant dans les étages et ne pas descendre au sous-sol ; se tenir informé (radio, FR-Alert) ; ne pas téléphoner sauf urgence vitale.</li></ol>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/B2/B2 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/B2/B2 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "Les risques majeurs",
     "question": "Comment se protéger face à un risque majeur ?",
@@ -13604,17 +13304,6 @@ window.CONTENU = {
     "enonce": "<p>Inès, 17 ans, est en PFMP dans un magasin. En rangeant des cartons en hauteur, elle monte sur une caisse, tombe et se fracture le poignet. Elle est arrêtée six semaines.</p><ol><li>Indiquer s’il s’agit d’un accident du travail ou d’une maladie professionnelle. Justifier.</li><li>Citer un enjeu humain et un enjeu socio-économique.</li><li>Indiquer une obligation de l’employeur.</li><li>Proposer deux mesures pour éviter cet accident.</li></ol>",
     "corrige": "<ol><li>Un accident du travail : l’événement est soudain, il se produit pendant le travail et provoque une lésion (fracture).</li><li>Enjeu humain : la douleur, la blessure au poignet. Enjeu socio-économique : l’arrêt de travail, la perte d’une partie des revenus ou du temps de formation.</li><li>L’employeur a une obligation de sécurité : il protège la santé des travailleurs et les forme à la sécurité.</li><li>Utiliser un escabeau ou une plateforme stable au lieu d’une caisse ; ranger les cartons lourds à hauteur accessible ; former à la sécurité.</li></ol>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/C1/C1 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/C1/C1 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "Les enjeux de la santé et de la sécurité au travail",
     "question": "Quelles sont les conséquences d’un accident du travail et quelles règles protègent les salariés ?",
@@ -13795,17 +13484,6 @@ window.CONTENU = {
     "enonce": "<p>Léa, 17 ans, est en PFMP dans un magasin. Dans la réserve, elle ouvre des cartons avec un cutter à lame sortie. En tirant sur le carton, la lame dérape et lui entaille la main.</p><ol><li><b>Identifier</b> le danger et la situation dangereuse.</li><li><b>Identifier</b> l’événement déclencheur et le dommage.</li><li><b>Expliquer</b> pourquoi il y a un risque professionnel.</li><li><b>Proposer</b> deux mesures de prévention.</li></ol>",
     "corrige": "<ol><li>Danger : la lame du cutter. Situation dangereuse : Léa ouvre des cartons avec le cutter.</li><li>Événement déclencheur : la lame dérape. Dommage : une coupure à la main.</li><li>Il y a un risque car Léa est exposée au danger.</li><li>Par exemple : utiliser un cutter à lame rétractable, porter des gants anti-coupure, couper en éloignant la lame de la main, former Léa à la consigne.</li></ol>"
    },
-   "adaptes": [
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/C2/C2 - Version amenagee.pdf"
-    },
-    {
-     "titre": "Fiche élève à compléter ◆",
-     "url": "fichiers/seconde/C2/C2 - Version amenagee Arial 16.pdf",
-     "police": 16
-    }
-   ],
    "mentale": {
     "centre": "Les notions de base en prévention",
     "question": "Comment repérer les dangers et appliquer les consignes de sécurité ?",
