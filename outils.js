@@ -293,8 +293,42 @@ function demarrerExamen(el, x){
   choisir();
 }
 
+/* ---------- Besoin d'en parler ? Numéros vérifiés le 26/12/2026 (Santé publique France, solidarites.gouv.fr, sante.fr) ---------- */
+const PARLER = [
+  {titre: "Tu vas mal", lignes: [
+    ["Fil santé jeunes", "0 800 235 236", "Santé, amour, sexualité, moral : tu peux tout demander. Pour les 12-25 ans.", "Tous les jours, de 9 h à 23 h. Gratuit et anonyme."],
+    ["Le 3114", "3114", "Tu as des idées suicidaires, ou tu t'inquiètes pour quelqu'un. Un professionnel de santé te répond.", "Jour et nuit, 7 jours sur 7. Gratuit."]]},
+  {titre: "On te fait du mal", lignes: [
+    ["Harcèlement et cyberharcèlement", "3018", "Tu es victime ou témoin, au lycée ou sur les réseaux. Il y a aussi un tchat sur 3018.fr.", "Tous les jours, de 9 h à 23 h. Gratuit et anonyme."],
+    ["Enfants et ados en danger", "119", "Violences, négligence, chez toi ou ailleurs. L'appel n'apparaît pas sur la facture.", "Jour et nuit, 7 jours sur 7. Gratuit et confidentiel."]]},
+  {titre: "Sexualité, contraception, IST", lignes: [
+    ["Sexualités, contraception, IVG", "0 800 08 11 11", "Toutes tes questions sur la contraception, la sexualité ou l'IVG.", "Du lundi au samedi, de 9 h à 20 h. Gratuit et anonyme."],
+    ["Sida info service", "0 800 840 800", "VIH et autres IST : risques, dépistage, traitements.", "Jour et nuit, 7 jours sur 7. Gratuit et anonyme."]]},
+  {titre: "Alcool, tabac, drogues, jeux", lignes: [
+    ["Drogues info service", "0 800 23 13 13", "Pour toi ou pour un proche.", "Tous les jours, de 8 h à 2 h du matin. Gratuit et anonyme."],
+    ["Alcool info service", "0 980 980 930", "Pour toi ou pour un proche.", "Tous les jours, de 8 h à 2 h du matin. Anonyme, appel non surtaxé."],
+    ["Joueurs info service", "09 74 75 13 13", "Jeux d'argent, paris en ligne.", "Tous les jours, de 8 h à 2 h du matin. Anonyme, appel non surtaxé."],
+    ["Tabac info service", "39 89", "Pour arrêter de fumer, avec un suivi.", "Du lundi au samedi, de 8 h à 20 h. Service gratuit, prix d'un appel."]]}
+];
+const MODULES_PARLER = ["seconde/A4", "seconde/A5", "premiere/A6", "premiere/A8", "cap1/A4", "cap1/A5", "cap1/A6"];
+const lienParler = (n, code) => MODULES_PARLER.includes(`${n.id}/${code}`) ? `<section class="partie"><h2>Besoin d'en parler ?</h2><div class="boite">
+  ${doc("fiche", "Les numéros d'écoute", "Des personnes t'écoutent, sans te juger.", "#/en-parler")}</div></section>` : "";
+function pageParler(){
+  const appel = num => `<a class="appel noir" href="tel:${num.replace(/ /g, "")}">${num}</a>`;
+  return `<div class="cadre page-parler"><header class="haut"><a class="retour" href="#/">${ICO.retour}Accueil</a>
+      <h1 class="titre-page noir">Besoin d'en parler ?</h1>
+      <p class="chapeau">Tu peux aussi en parler à un adulte de confiance, au lycée ou dans ta famille.</p></header>
+    <section class="boite urgence"><h2>Danger immédiat</h2>
+      <div class="secours">${[["15", "Samu"], ["17", "Police"], ["18", "Pompiers"], ["112", "Toutes les urgences"]].map(([x, t]) => `<div>${appel(x)}<span>${t}</span></div>`).join("")}
+        <div><a class="appel noir" href="sms:114">114</a><span>Par SMS, si tu ne peux pas parler ou entendre</span></div></div></section>
+    ${PARLER.map(g => `<section class="partie"><h2>${g.titre}</h2><div class="boite">${g.lignes.map(([nom, num, quoi, quand]) =>
+      `<div class="ecoute"><div><b>${nom}</b><p>${quoi}</p><small>${quand}</small></div>${appel(num)}</div>`).join("")}</div></section>`).join("")}
+    <p class="note">Numéros vérifiés en décembre 2026. Le site ne compte pas les visites de cette page.</p></div>`;
+}
+
 /* ---------- Aiguillage, appelé par router() ---------- */
 function pageOutil(n, id, code, sousPage){
+  if (id === "en-parler") return pageParler();
   const x = examenDe(n, code); if (x) return pageExamen(n, x);
   if (n && code && sousPage === "reviser") return pageReviser(n, code);
   return null;

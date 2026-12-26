@@ -146,6 +146,14 @@
   .page-examen .jeu h4{margin:0 0 8px;font-size:17px;color:var(--encre)}
   .page-examen .dernier{margin:0 0 20px;padding:0 0 4px;border-bottom:1px solid var(--trait)}
   .bj small{display:block;font-weight:400;font-size:14px;opacity:.85}
+  .page-parler h2{margin:0 0 10px}
+  .ecoute{display:flex;align-items:center;gap:16px;padding:16px 18px;border-bottom:1px solid var(--trait)}
+  .ecoute:last-child{border-bottom:0}
+  .ecoute>div{flex:1;min-width:0}.ecoute b{color:var(--encre);font-size:17px}.ecoute p{margin:2px 0 4px}.ecoute small{color:var(--doux);font-size:14px}
+  .appel{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border-radius:12px;background:#0f766e;color:#fff;font-size:18px;white-space:nowrap}
+  .urgence{margin-top:22px;padding:16px 18px;border:3px solid #c4213a}.urgence h2{font-size:20px;color:var(--encre)}.secours{display:grid;gap:10px 22px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.secours div{display:flex;align-items:center;gap:12px;color:var(--encre)}.secours .appel{min-width:66px;flex:none}.urgence .appel{background:#c4213a}
+  .page-parler .note{margin:18px 0 0;padding:10px 14px;border-radius:12px;background:var(--papier)}
+  @media (max-width:560px){.ecoute{flex-direction:column;align-items:stretch;gap:10px}}
   .score-jeu{margin:14px 0 0;font-weight:700;color:var(--encre)}
   .exo{padding:18px 20px;font-size:16px}
   .exo h3{margin:0 0 8px;font-size:17px;color:var(--encre)}
@@ -263,7 +271,7 @@ body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
 <body>
 <aside id="navigation-laterale" class="navigation-laterale" aria-label="Navigation principale"></aside>
 <main id="app"></main>
-<p class="pied-page" style="text-align:center;font-size:13px;margin:0;padding:8px 16px 96px"><a href="#/confidentialite" style="display:inline-block;padding:10px;color:inherit;text-decoration:underline">Confidentialité</a></p>
+<p class="pied-page" style="text-align:center;font-size:13px;margin:0;padding:8px 16px 96px"><a href="#/en-parler" style="display:inline-block;padding:10px;color:inherit;text-decoration:underline">Besoin d'en parler ?</a><a href="#/confidentialite" style="display:inline-block;padding:10px;color:inherit;text-decoration:underline">Confidentialité</a></p>
 <button class="lecture-toggle ouvrir-panneau" type="button" data-panneau="glossaire">Lexique</button>
 <button class="lecture-toggle ouvrir-panneau" type="button" data-panneau="manuels">Manuel</button>
 <button id="toggle-lecture" class="lecture-toggle" type="button" aria-pressed="false">Aa Lire mieux</button>
@@ -277,7 +285,7 @@ body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
 <script src="donnees/fiches.js"></script>
 <script src="donnees/corriges/liste.js"></script>
 <script src="donnees/definitions.js?v=5"></script>
-<script src="outils.js?v=9"></script>
+<script src="outils.js?v=10"></script>
 <script>
 /* une rubrique oubliée dans contenu.js ne doit pas bloquer la page */
 for (const niv of Object.values(window.CONTENU || {})) if (niv && typeof niv === "object" && !Array.isArray(niv))
@@ -480,7 +488,8 @@ function rendreNavigationLaterale(n, code, id){
       <span class="nav-indicateur"></span><span>${moduleCode} · ${esc(titre)}</span></a>`).join("")}</div>` : "";
   navigationLaterale.innerHTML = `<a class="nav-marque" href="#/"><span class="nav-sigle">PSE</span><span>Ressources<br>pédagogiques</span></a>
     <p class="nav-section">Niveaux</p><div>${niveaux}</div>${modules}
-    <p class="nav-section">Outils</p>${n && EXAMENS[n.id] ? `<a href="#/${n.id}/${EXAMENS[n.id].page}" ${examenDe(n, code) ? 'aria-current="page"' : ""} style="--nav-c:#3f4aa8"><span class="nav-indicateur"></span><span>${EXAMENS[n.id].titre}</span></a>` : ""}<a href="#/" data-panneau="glossaire" role="button" style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Lexique</span></a>${n ? "" : `
+    <p class="nav-section">Outils</p>${n && EXAMENS[n.id] ? `<a href="#/${n.id}/${EXAMENS[n.id].page}" ${examenDe(n, code) ? 'aria-current="page"' : ""} style="--nav-c:#3f4aa8"><span class="nav-indicateur"></span><span>${EXAMENS[n.id].titre}</span></a>` : ""}<a href="#/" data-panneau="glossaire" role="button" style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Lexique</span></a>
+    <a href="#/en-parler" ${id === "en-parler" ? 'aria-current="page"' : ""} style="--nav-c:#0f766e"><span class="nav-indicateur"></span><span>Besoin d'en parler ?</span></a>${n ? "" : `
     <a href="#/manuels" data-panneau="manuels" role="button" style="--nav-c:var(--encre)">
       <span class="nav-indicateur"></span><span>Mon manuel</span></a>`}`;
   document.querySelector('.ouvrir-panneau[data-panneau="manuels"]').hidden = !!n; /* manuels : sur l'accueil seulement */
@@ -552,6 +561,7 @@ function module(n, code){
       ${dv}
       ${ex}
       ${evaluations ? `<section class="partie"><h2>Évaluations</h2><div class="boite">${evaluations}</div></section>` : ""}
+      ${lienParler(n, code)}
     </div></div></div>`;
 }
 
@@ -865,7 +875,7 @@ window.addEventListener("hashchange", router);
 router();
 </script>
 <script src="confort.js?v=14"></script>
-<script src="visites.js?v=2"></script>
+<script src="visites.js?v=3"></script>
 <script>
 /* sur téléphone, les boutons flottants s'effacent quand on descend et reviennent quand on remonte */
 (() => { let avant = scrollY;
