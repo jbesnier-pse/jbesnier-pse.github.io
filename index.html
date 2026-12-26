@@ -4,10 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PSE</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="images/icone/icone-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="images/icone/icone-180.png">
-<meta name="apple-mobile-web-app-title" content="PSE">
 <meta name="description" content="Ressources de Prévention Santé Environnement : corrections, cours, fiches de révision, quiz et fiches méthode pour les classes de bac pro et CAP.">
 <style>
   :root{
@@ -167,7 +163,6 @@
   .choix-classe select{font:inherit;font-weight:700;min-height:48px;width:100%;max-width:340px;padding:8px 12px;border:2px solid var(--trait);border-radius:12px;background:var(--papier);color:var(--encre)}
   .module-classe{display:flex;align-items:center;gap:16px;padding:16px 18px;border-left:6px solid var(--t);border-bottom:1px solid var(--trait)}
   .module-classe>b{font-size:28px;color:var(--t)}.module-classe span b{display:block;color:var(--encre);font-size:18px;line-height:1.3}.module-classe small{color:var(--doux);font-size:14px}
-  .installer{margin:26px 0 0;padding:4px 18px}.installer summary{padding:13px 0;font-weight:700;color:var(--encre);cursor:pointer}.installer p{margin:0 0 12px}
   .cases label{display:flex;align-items:center;gap:14px;min-height:52px;padding:10px 16px;border-bottom:1px solid var(--trait);color:var(--encre);cursor:pointer}
   .cases label:last-child{border-bottom:0}.cases input{width:24px;height:24px;flex:none;margin:0;accent-color:#3f4aa8}.cases label b{flex:none;width:38px}
   .page-examen .cases{margin:0 0 16px;border:1px solid var(--trait);border-radius:12px;overflow:hidden}
@@ -307,7 +302,7 @@ body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
 <script src="donnees/fiches.js"></script>
 <script src="donnees/corriges/liste.js"></script>
 <script src="donnees/definitions.js?v=5"></script>
-<script src="outils.js?v=12"></script>
+<script src="outils.js?v=13"></script>
 <script>
 /* une rubrique oubliée dans contenu.js ne doit pas bloquer la page */
 for (const niv of Object.values(window.CONTENU || {})) if (niv && typeof niv === "object" && !Array.isArray(niv))
@@ -443,7 +438,6 @@ function accueil(){
         <span class="onglet onglet-manuel noir">PFMP</span>
         <b>Avant ta PFMP</b><small>Quoi repérer, quoi faire en cas de danger</small>
       </a></nav>
-    ${blocInstaller()}
   </div>`;
 }
 

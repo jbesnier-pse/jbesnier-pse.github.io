@@ -343,12 +343,6 @@ function rafraichirClasse(){
 document.addEventListener("change", e => { if (e.target.matches("[data-classe]") && e.target.value) { memo.ecrire("pse-classe", e.target.value); rafraichirClasse(); } });
 document.addEventListener("click", e => { if (e.target.closest("[data-changer]")) { memo.ecrire("pse-classe", ""); rafraichirClasse(); } });
 
-/* ---------- Le site sur l'écran d'accueil du téléphone ---------- */
-const dejaInstalle = () => navigator.standalone || ["standalone", "minimal-ui", "fullscreen"].some(m => matchMedia(`(display-mode: ${m})`).matches);
-const blocInstaller = () => dejaInstalle() ? "" : `<details class="installer boite"><summary>Mettre PSE sur l'écran d'accueil de ton téléphone</summary>
-  <p><b>iPhone :</b> dans Safari, touche Partager, puis « Sur l'écran d'accueil ».</p>
-  <p><b>Android :</b> dans Chrome, touche les trois points ⋮, puis « Ajouter à l'écran d'accueil ».</p></details>`;
-
 /* ---------- Avant ta PFMP ---------- */
 const PREPARER_PFMP = [
   "Ma convention est signée.",
