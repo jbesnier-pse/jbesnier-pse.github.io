@@ -7938,7 +7938,7 @@ window.CONTENU = {
       },
       {
        "recto": "Fréquence cardiaque",
-       "verso": "Elle augmente pendant l’effort pour apporter plus de O₂ et de glucose aux muscles."
+       "verso": "Elle augmente pendant l’effort pour apporter plus d’O₂ et de glucose aux muscles."
       }
      ]
     },
@@ -8057,7 +8057,7 @@ window.CONTENU = {
         "s’arrête"
        ],
        "bonne": 2,
-       "explication": "Le sang apporte plus de O₂ et de glucose aux muscles."
+       "explication": "Le sang apporte plus d’O₂ et de glucose aux muscles."
       },
       {
        "q": "Pourquoi respire-t-on plus vite pendant l’effort ?",

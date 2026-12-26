@@ -759,7 +759,8 @@ function jeuMentale(el, j){
 }
 
 function router(){
-  const [, id, code, sousPage, numJeu] = location.hash.replace(/^#/, "").split("/");
+  let [, id, code, sousPage, numJeu] = location.hash.replace(/^#/, "").split("/");
+  if (/^[a-d]\d+$/.test(code || "")) code = code.toUpperCase(); // QR de la fiche de révision B5 : « /b5 »
   jeuEnCours = null;
   const n = NIVEAUX.find(x => x.id === id);
   if (n) document.body.dataset.niveau = n.id; else delete document.body.dataset.niveau;
