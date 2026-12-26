@@ -12327,7 +12327,58 @@ window.CONTENU = {
      "url": "fichiers/seconde/A5/A5 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "La sexualité et la contraception",
+    "question": "Comment avoir une sexualité responsable pour éviter une grossesse non désirée et les IST ?",
+    "branches": [
+     {
+      "titre": "Les gamètes et les hormones",
+      "points": [
+       "Testicules : [[spermatozoïdes]] et testostérone",
+       "Ovaires : [[ovules]], œstrogènes et [[progestérone]]",
+       "[[Gamète]] : cellule sexuelle"
+      ]
+     },
+     {
+      "titre": "Le cycle menstruel",
+      "points": [
+       "Environ [[28 jours]]",
+       "[[Ovulation]] : au 14e jour, l’ovaire libère un ovule",
+       "[[Règles]] : la muqueuse utérine se détache"
+      ]
+     },
+     {
+      "titre": "Le début d’une grossesse",
+      "points": [
+       "[[Fécondation]] : union dans la [[trompe]], cellule-œuf",
+       "[[Nidation]] : implantation dans la muqueuse utérine"
+      ]
+     },
+     {
+      "titre": "La contraception préventive",
+      "points": [
+       "Pilule, implant, patch, anneau : ils bloquent l’[[ovulation]]",
+       "Seul le [[préservatif]] protège aussi des [[IST]]"
+      ]
+     },
+     {
+      "titre": "Après un rapport non protégé",
+      "points": [
+       "Contraception d’[[urgence]] : le plus tôt possible",
+       "[[IVG]] : arrêt d’une grossesse, jusqu’à [[14 semaines]] ; ce n’est pas une contraception"
+      ]
+     },
+     {
+      "titre": "Trouver de l’aide",
+      "points": [
+       "[[Centre de santé sexuelle]], infirmerie, pharmacie, médecin",
+       "[[CeGIDD]] : dépistage des IST"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/A5/A5 - Carte mentale corrigee.pdf"
+   }
   },
   "B1": {
    "eleve": "fichiers/seconde/B1/B1 - Fiche élève.pdf",
@@ -12565,7 +12616,61 @@ window.CONTENU = {
      "url": "fichiers/seconde/B1/B1 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "L’alimentation écoresponsable",
+    "question": "Comment réduire le gaspillage alimentaire et consommer de façon plus écoresponsable ?",
+    "branches": [
+     {
+      "titre": "Le consommateur écoresponsable",
+      "points": [
+       "Quatre critères : [[environnement]], économie, équité sociale, [[santé]]",
+       "Produits de [[saison]], [[locaux]], peu emballés",
+       "[[Circuit court]] : au plus un intermédiaire"
+      ]
+     },
+     {
+      "titre": "Les mots à connaître",
+      "points": [
+       "Agriculture [[biologique]] : sans produits chimiques de synthèse ni OGM",
+       "Agriculture [[raisonnée]] : produits chimiques limités",
+       "[[Empreinte carbone]] : quantité de CO<sub>2</sub> émise"
+      ]
+     },
+     {
+      "titre": "Les causes du gaspillage",
+      "points": [
+       "[[Achats]] supérieurs aux besoins, pas de liste",
+       "Mauvaise gestion des [[stocks]]",
+       "[[Chaîne du froid]] non respectée"
+      ]
+     },
+     {
+      "titre": "Les conséquences",
+      "points": [
+       "Gaspillage d’[[eau]], d’[[énergie]] et de terres",
+       "Déchets, pollution et [[gaz à effet de serre]]"
+      ]
+     },
+     {
+      "titre": "Les mesures individuelles",
+      "points": [
+       "Faire une [[liste]] de courses, cuisiner les [[restes]]",
+       "[[DLC]] : après la date, risque pour la santé",
+       "[[DDM]] : après la date, perte de goût, sans risque"
+      ]
+     },
+     {
+      "titre": "Les mesures collectives",
+      "points": [
+       "Des [[lois]] contre le gaspillage",
+       "[[Dons]] des invendus aux associations",
+       "[[Doggy bag]] au restaurant, label antigaspillage"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/B1/B1 - Carte mentale corrigee.pdf"
+   }
   },
   "B2": {
    "eleve": "fichiers/seconde/B2/B2 - Fiche élève.pdf",
@@ -12803,7 +12908,59 @@ window.CONTENU = {
      "url": "fichiers/seconde/B2/B2 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Les risques majeurs",
+    "question": "Comment se protéger face à un risque majeur ?",
+    "branches": [
+     {
+      "titre": "Le risque majeur",
+      "points": [
+       "[[Aléa]] : événement plus ou moins prévisible",
+       "[[Enjeux]] : humains, économiques, matériels, environnementaux",
+       "Fréquence [[faible]] et gravité [[énorme]]"
+      ]
+     },
+     {
+      "titre": "Les familles de risques",
+      "points": [
+       "Risques [[naturels]] : inondation, séisme, canicule…",
+       "Risques [[technologiques]] : nucléaire, industriel, rupture de barrage…"
+      ]
+     },
+     {
+      "titre": "S’informer",
+      "points": [
+       "[[DICRIM]] : risques de la commune et consignes, consultable en [[mairie]]",
+       "Site [[Géorisques]] : les risques près de chez soi"
+      ]
+     },
+     {
+      "titre": "L’alerte",
+      "points": [
+       "Signal d’alerte : son [[modulé]], répété [[trois]] fois",
+       "Fin d’alerte : son [[continu]] de 30 secondes",
+       "Aussi : [[FR-Alert]] sur téléphone, radio"
+      ]
+     },
+     {
+      "titre": "Les bons réflexes",
+      "points": [
+       "Se mettre en [[sécurité]] et se tenir [[informé]]",
+       "Ne pas aller chercher ses enfants à l’[[école]]",
+       "Ne pas [[téléphoner]], sauf urgence vitale"
+      ]
+     },
+     {
+      "titre": "Se préparer",
+      "points": [
+       "À l’école : le [[PPMS]], déclenché par le chef d’établissement",
+       "À la maison : un [[kit d’urgence]] pour tenir 72 heures"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/B2/B2 - Carte mentale corrigee.pdf"
+   }
   },
   "C1": {
    "eleve": "fichiers/seconde/C1/C1 - Fiche élève.pdf",
@@ -13025,7 +13182,50 @@ window.CONTENU = {
      "url": "fichiers/seconde/C1/C1 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Les enjeux de la santé et de la sécurité au travail",
+    "question": "Quelles sont les conséquences d’un accident du travail et quelles règles protègent les salariés ?",
+    "branches": [
+     {
+      "titre": "Les enjeux",
+      "points": [
+       "[[Humain]] : préserver sa santé physique et mentale",
+       "[[Socio-économique]] : préserver son [[emploi]] et son salaire"
+      ]
+     },
+     {
+      "titre": "L’accident du travail (AT)",
+      "points": [
+       "Événement [[soudain]], par le fait ou à l’occasion du [[travail]]",
+       "Il provoque une [[lésion]]"
+      ]
+     },
+     {
+      "titre": "La maladie professionnelle (MP)",
+      "points": [
+       "Exposition [[chronique]] à un danger",
+       "En général inscrite dans un [[tableau]] de la Sécurité sociale"
+      ]
+     },
+     {
+      "titre": "L’employeur et le salarié",
+      "points": [
+       "Employeur : obligation générale de [[sécurité]]",
+       "Salarié : respecte les [[consignes]]",
+       "Danger grave et imminent : droit d’[[alerte]] et droit de [[retrait]]"
+      ]
+     },
+     {
+      "titre": "Les jeunes et les nouveaux",
+      "points": [
+       "Nouvel embauché : [[formation]] à la sécurité",
+       "Moins de 18 ans : travail de [[nuit]] interdit, travaux [[dangereux]] interdits sauf dérogation"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/C1/C1 - Carte mentale corrigee.pdf"
+   }
   },
   "C2": {
    "eleve": "fichiers/seconde/C2/C2 - Fiche élève.pdf",
@@ -13173,7 +13373,55 @@ window.CONTENU = {
      "url": "fichiers/seconde/C2/C2 - Version amenagee Arial 16.pdf",
      "police": 16
     }
-   ]
+   ],
+   "mentale": {
+    "centre": "Les notions de base en prévention",
+    "question": "Comment repérer les dangers et appliquer les consignes de sécurité ?",
+    "branches": [
+     {
+      "titre": "Les panneaux",
+      "points": [
+       "Rond rouge : [[interdiction]]",
+       "Rond bleu : [[obligation]]",
+       "Triangle jaune : [[avertissement]] d’un danger",
+       "Vert : [[secours]], évacuation"
+      ]
+     },
+     {
+      "titre": "Les consignes",
+      "points": [
+       "Orales ou écrites : [[fiche de poste]], affiches",
+       "Elles sont propres à chaque [[métier]]"
+      ]
+     },
+     {
+      "titre": "Du danger au dommage",
+      "points": [
+       "[[Danger]] : cause capable de provoquer un dommage",
+       "Situation [[dangereuse]] : le travailleur est en présence du danger",
+       "Événement [[déclencheur]] : il peut causer le dommage",
+       "[[Dommage]] : lésion ou atteinte à la santé"
+      ]
+     },
+     {
+      "titre": "Le risque professionnel",
+      "points": [
+       "[[Probabilité]] d’une rencontre entre l’individu et un danger",
+       "Classés en [[20]] familles : chutes, risque électrique…",
+       "Sans [[exposition]], pas de risque"
+      ]
+     },
+     {
+      "titre": "En PFMP",
+      "points": [
+       "Porter les [[EPI]]",
+       "Demander au [[tuteur]] avant d’utiliser une machine",
+       "[[Signaler]] une situation dangereuse"
+      ]
+     }
+    ],
+    "url": "fichiers/seconde/C2/C2 - Carte mentale corrigee.pdf"
+   }
   }
  },
  "methode": [
