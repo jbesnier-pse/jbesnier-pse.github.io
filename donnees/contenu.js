@@ -2003,6 +2003,45 @@ window.CONTENU = {
        "cat": "18 · Pompiers"
       }
      ]
+    },
+    {
+     "titre": "Complète le cours",
+     "detail": "Phrases · 3 min",
+     "jeu": "completer",
+     "banque": [
+      "employeur",
+      "plan d’évacuation",
+      "SST",
+      "six mois",
+      "114",
+      "lieu précis"
+     ],
+     "phrases": [
+      {
+       "texte": "L’___ organise les secours et les moyens d’alerte dans l’entreprise.",
+       "reponse": "employeur"
+      },
+      {
+       "texte": "Le ___ indique « Vous êtes ici », les issues et les équipements.",
+       "reponse": "plan d’évacuation"
+      },
+      {
+       "texte": "Le ___ est un membre du personnel formé pour donner les premiers secours.",
+       "reponse": "SST"
+      },
+      {
+       "texte": "Des exercices d’évacuation ont lieu au moins tous les ___.",
+       "reponse": "six mois"
+      },
+      {
+       "texte": "Le ___ permet d’alerter les secours par SMS.",
+       "reponse": "114"
+      },
+      {
+       "texte": "Dans mon message d’alerte, j’indique le ___ de l’accident.",
+       "reponse": "lieu précis"
+      }
+     ]
     }
    ],
    "exercice": {
@@ -4991,6 +5030,45 @@ window.CONTENU = {
        ],
        "bonne": 1,
        "explication": "Elle aide à réduire les RPS sans les supprimer à la source."
+      }
+     ]
+    },
+    {
+     "titre": "Complète le cours",
+     "detail": "Phrases · 3 min",
+     "jeu": "completer",
+     "banque": [
+      "stress chronique",
+      "burn-out",
+      "bore-out",
+      "climat social",
+      "absentéisme",
+      "prévention primaire"
+     ],
+     "phrases": [
+      {
+       "texte": "Quand l’exposition aux contraintes se prolonge, on parle de ___.",
+       "reponse": "stress chronique"
+      },
+      {
+       "texte": "L’épuisement professionnel s’appelle aussi le ___.",
+       "reponse": "burn-out"
+      },
+      {
+       "texte": "Le ___ est lié à une sous-charge de travail ou à un manque de sens.",
+       "reponse": "bore-out"
+      },
+      {
+       "texte": "Le degré de satisfaction des salariés au sein d’une entreprise est le ___.",
+       "reponse": "climat social"
+      },
+      {
+       "texte": "Pour l’entreprise, les RPS entraînent une hausse de l’___.",
+       "reponse": "absentéisme"
+      },
+      {
+       "texte": "Supprimer les causes des RPS, c’est faire de la ___.",
+       "reponse": "prévention primaire"
       }
      ]
     }
@@ -12475,6 +12553,89 @@ window.CONTENU = {
        "verso": "Acte médical encadré par la loi permettant l’arrêt d’une grossesse non désirée."
       }
      ]
+    },
+    {
+     "titre": "Appareil masculin ou féminin ?",
+     "detail": "Tri · 2 min",
+     "jeu": "trier",
+     "consigne": "À quel appareil reproducteur appartient chaque organe ?",
+     "categories": [
+      "Masculin",
+      "Féminin"
+     ],
+     "items": [
+      {
+       "t": "Testicules",
+       "cat": "Masculin"
+      },
+      {
+       "t": "Ovaires",
+       "cat": "Féminin"
+      },
+      {
+       "t": "Prostate",
+       "cat": "Masculin"
+      },
+      {
+       "t": "Utérus",
+       "cat": "Féminin"
+      },
+      {
+       "t": "Épididymes",
+       "cat": "Masculin"
+      },
+      {
+       "t": "Trompes",
+       "cat": "Féminin"
+      },
+      {
+       "t": "Canaux déférents",
+       "cat": "Masculin"
+      },
+      {
+       "t": "Vulve",
+       "cat": "Féminin"
+      }
+     ]
+    },
+    {
+     "titre": "Complète le cours",
+     "detail": "Phrases · 3 min",
+     "jeu": "completer",
+     "banque": [
+      "ovulation",
+      "trompe",
+      "nidation",
+      "muqueuse utérine",
+      "préservatif",
+      "urgence"
+     ],
+     "phrases": [
+      {
+       "texte": "L’___ est l’expulsion d’un ovule de l’ovaire vers une trompe.",
+       "reponse": "ovulation"
+      },
+      {
+       "texte": "La fécondation a lieu dans une ___.",
+       "reponse": "trompe"
+      },
+      {
+       "texte": "L’implantation de l’embryon dans l’utérus s’appelle la ___.",
+       "reponse": "nidation"
+      },
+      {
+       "texte": "Les règles sont dues au détachement de la ___.",
+       "reponse": "muqueuse utérine"
+      },
+      {
+       "texte": "Seul le ___ protège à la fois d’une grossesse et des IST.",
+       "reponse": "préservatif"
+      },
+      {
+       "texte": "Après un rapport non ou mal protégé, il faut penser au plus vite à la contraception d’___.",
+       "reponse": "urgence"
+      }
+     ]
     }
    ],
    "exercice": {
@@ -13475,6 +13636,91 @@ window.CONTENU = {
        ],
        "bonne": 0,
        "explication": "On distingue 20 familles de risques professionnels."
+      }
+     ]
+    },
+    {
+     "titre": "Quelle couleur de panneau ?",
+     "detail": "Tri · 2 min",
+     "jeu": "trier",
+     "consigne": "De quelle couleur est le panneau de sécurité ?",
+     "categories": [
+      "Rouge",
+      "Bleu",
+      "Jaune",
+      "Vert"
+     ],
+     "items": [
+      {
+       "t": "Ne pas fumer",
+       "cat": "Rouge"
+      },
+      {
+       "t": "Porter des gants",
+       "cat": "Bleu"
+      },
+      {
+       "t": "Danger électrique",
+       "cat": "Jaune"
+      },
+      {
+       "t": "Issue de secours",
+       "cat": "Vert"
+      },
+      {
+       "t": "Accès interdit aux piétons",
+       "cat": "Rouge"
+      },
+      {
+       "t": "Porter un casque",
+       "cat": "Bleu"
+      },
+      {
+       "t": "Sol glissant",
+       "cat": "Jaune"
+      },
+      {
+       "t": "Défibrillateur",
+       "cat": "Vert"
+      }
+     ]
+    },
+    {
+     "titre": "Complète le cours",
+     "detail": "Phrases · 3 min",
+     "jeu": "completer",
+     "banque": [
+      "danger",
+      "situation dangereuse",
+      "dommage",
+      "risque",
+      "fiche de poste",
+      "EPI"
+     ],
+     "phrases": [
+      {
+       "texte": "Une cause capable de provoquer un dommage est un ___.",
+       "reponse": "danger"
+      },
+      {
+       "texte": "Quand le travailleur est en présence d’un danger, il est en ___.",
+       "reponse": "situation dangereuse"
+      },
+      {
+       "texte": "Une plaie, une fracture ou une brûlure est un ___.",
+       "reponse": "dommage"
+      },
+      {
+       "texte": "La probabilité d’une rencontre entre l’individu et un danger est un ___ professionnel.",
+       "reponse": "risque"
+      },
+      {
+       "texte": "Les consignes propres à un poste de travail sont écrites sur la ___.",
+       "reponse": "fiche de poste"
+      },
+      {
+       "texte": "Le casque, les gants et les chaussures de sécurité sont des ___.",
+       "reponse": "EPI"
       }
      ]
     }

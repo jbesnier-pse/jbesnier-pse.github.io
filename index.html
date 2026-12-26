@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>PSE</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="images/icone/icone-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/icone/icone-180.png">
+<meta name="apple-mobile-web-app-title" content="PSE">
 <meta name="description" content="Ressources de Prévention Santé Environnement : corrections, cours, fiches de révision, quiz et fiches méthode pour les classes de bac pro et CAP.">
 <style>
   :root{
@@ -154,6 +158,24 @@
   .urgence{margin-top:22px;padding:16px 18px;border:3px solid #c4213a}.urgence h2{font-size:20px;color:var(--encre)}.secours{display:grid;gap:10px 22px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.secours div{display:flex;align-items:center;gap:12px;color:var(--encre)}.secours .appel{min-width:66px;flex:none}.urgence .appel{background:#c4213a}
   .page-parler .note{margin:18px 0 0;padding:10px 14px;border-radius:12px;background:var(--papier)}
   @media (max-width:560px){.ecoute{flex-direction:column;align-items:stretch;gap:10px}}
+  .ma-classe{margin:22px 0 0}
+  .ma-classe h2{margin:0;font-size:18px;color:var(--encre)}
+  .tete-classe{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .ma-classe .boite{margin-top:8px}
+  .tete-classe button,.lien{font:inherit;font-size:15px;min-height:44px;padding:0 6px;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+  .choix-classe{display:grid;gap:10px;padding:16px 18px;color:var(--texte)}
+  .choix-classe select{font:inherit;font-weight:700;min-height:48px;width:100%;max-width:340px;padding:8px 12px;border:2px solid var(--trait);border-radius:12px;background:var(--papier);color:var(--encre)}
+  .module-classe{display:flex;align-items:center;gap:16px;padding:16px 18px;border-left:6px solid var(--t);border-bottom:1px solid var(--trait)}
+  .module-classe>b{font-size:28px;color:var(--t)}.module-classe span b{display:block;color:var(--encre);font-size:18px;line-height:1.3}.module-classe small{color:var(--doux);font-size:14px}
+  .installer{margin:26px 0 0;padding:4px 18px}.installer summary{padding:13px 0;font-weight:700;color:var(--encre);cursor:pointer}.installer p{margin:0 0 12px}
+  .cases label{display:flex;align-items:center;gap:14px;min-height:52px;padding:10px 16px;border-bottom:1px solid var(--trait);color:var(--encre);cursor:pointer}
+  .cases label:last-child{border-bottom:0}.cases input{width:24px;height:24px;flex:none;margin:0;accent-color:#3f4aa8}.cases label b{flex:none;width:38px}
+  .page-examen .cases{margin:0 0 16px;border:1px solid var(--trait);border-radius:12px;overflow:hidden}
+  .page-examen .bj.suite:disabled{opacity:.6}
+  .texte-pfmp{padding:16px 18px}.texte-pfmp p{margin:0 0 10px}.texte-pfmp p:last-child{margin:0}
+  .etapes-pfmp{margin:0 0 12px;padding-left:24px;color:var(--encre)}.etapes-pfmp li{margin:0 0 6px;padding-left:4px}
+  .page-pfmp .urgence{margin:30px 0}.page-pfmp .urgence .etapes-pfmp{margin-top:10px}
+  .revoir-pfmp{padding:6px 18px 10px}.revoir-pfmp h3{margin:14px 0 2px;font-size:16px;color:var(--encre)}
   .score-jeu{margin:14px 0 0;font-weight:700;color:var(--encre)}
   .exo{padding:18px 20px;font-size:16px}
   .exo h3{margin:0 0 8px;font-size:17px;color:var(--encre)}
@@ -285,7 +307,7 @@ body[data-fond-niveau]::before{background:rgba(238,241,246,.65)}
 <script src="donnees/fiches.js"></script>
 <script src="donnees/corriges/liste.js"></script>
 <script src="donnees/definitions.js?v=5"></script>
-<script src="outils.js?v=11"></script>
+<script src="outils.js?v=12"></script>
 <script>
 /* une rubrique oubliée dans contenu.js ne doit pas bloquer la page */
 for (const niv of Object.values(window.CONTENU || {})) if (niv && typeof niv === "object" && !Array.isArray(niv))
@@ -407,7 +429,8 @@ function accueil(){
     <header class="haut"><p class="signature">M. Besnier, lycée Saint-Paul Bourdon Blanc</p>
       <h1 class="titre-page noir">Prévention Santé Environnement</h1>
       <p class="chapeau">Les corrections, les fiches de révision et les quiz de chaque module, au fur et à mesure des séances.</p></header>
-    <nav class="classeur" aria-label="Choisir une classe, ouvrir le lexique ou les manuels">${tiroirs}
+    ${blocClasse()}
+    <nav class="classeur" aria-label="Choisir une classe, préparer sa PFMP, ouvrir le lexique ou les manuels">${tiroirs}
       <a class="intercalaire" href="#/manuels" data-panneau="manuels" role="button" style="--c:var(--encre);--decal:0px">
         <span class="onglet onglet-manuel noir">Manuels</span>
         <b>Mon manuel</b><small>Les manuels utilisés en CAP et en bac pro</small>
@@ -415,7 +438,12 @@ function accueil(){
       <a class="intercalaire" href="#/" data-panneau="glossaire" role="button" style="--c:var(--encre);--decal:64px">
         <span class="onglet onglet-manuel noir">Lexique</span>
         <b>Lexique</b><small>Les mots clés de tous les modules</small>
+      </a>
+      <a class="intercalaire" href="#/pfmp" style="--c:var(--encre);--decal:128px">
+        <span class="onglet onglet-manuel noir">PFMP</span>
+        <b>Avant ta PFMP</b><small>Quoi repérer, quoi faire en cas de danger</small>
       </a></nav>
+    ${blocInstaller()}
   </div>`;
 }
 
@@ -442,7 +470,7 @@ function confidentialite(){
     <section class="boite" style="padding:18px 20px">
       <p style="margin:0 0 10px">Ce site utilise GoatCounter pour mesurer la fréquentation des ressources pédagogiques, sans déposer de cookies.</p>
       <p style="margin:0 0 10px">Les statistiques servent uniquement à analyser la consultation du site, sans finalité publicitaire. Elles ne permettent pas de savoir qui a consulté une page.</p>
-      <p style="margin:0">Les réglages de lecture, les cases cochées et le résultat de ta dernière série de révision restent seulement sur ton appareil.</p></section></div>`;
+      <p style="margin:0">Les réglages de lecture, ta classe, les cases cochées et le résultat de ta dernière série de révision restent seulement sur ton appareil.</p></section></div>`;
 }
 
 function niveau(n){
@@ -489,7 +517,8 @@ function rendreNavigationLaterale(n, code, id){
   navigationLaterale.innerHTML = `<a class="nav-marque" href="#/"><span class="nav-sigle">PSE</span><span>Ressources<br>pédagogiques</span></a>
     <p class="nav-section">Niveaux</p><div>${niveaux}</div>${modules}
     <p class="nav-section">Outils</p>${n && EXAMENS[n.id] ? `<a href="#/${n.id}/${EXAMENS[n.id].page}" ${examenDe(n, code) ? 'aria-current="page"' : ""} style="--nav-c:#3f4aa8"><span class="nav-indicateur"></span><span>${EXAMENS[n.id].titre}</span></a>` : ""}<a href="#/" data-panneau="glossaire" role="button" style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Lexique</span></a>
-    <a href="#/en-parler" ${id === "en-parler" ? 'aria-current="page"' : ""} style="--nav-c:#0f766e"><span class="nav-indicateur"></span><span>Besoin d'en parler ?</span></a>${n ? "" : `
+    <a href="#/en-parler" ${id === "en-parler" ? 'aria-current="page"' : ""} style="--nav-c:#0f766e"><span class="nav-indicateur"></span><span>Besoin d'en parler ?</span></a>
+    <a href="#/pfmp" ${id === "pfmp" ? 'aria-current="page"' : ""} style="--nav-c:var(--encre)"><span class="nav-indicateur"></span><span>Avant ta PFMP</span></a>${n ? "" : `
     <a href="#/manuels" data-panneau="manuels" role="button" style="--nav-c:var(--encre)">
       <span class="nav-indicateur"></span><span>Mon manuel</span></a>`}`;
   document.querySelector('.ouvrir-panneau[data-panneau="manuels"]').hidden = !!n; /* manuels : sur l'accueil seulement */
@@ -561,7 +590,7 @@ function module(n, code){
       ${dv}
       ${ex}
       ${evaluations ? `<section class="partie"><h2>Évaluations</h2><div class="boite">${evaluations}</div></section>` : ""}
-      ${lienParler(n, code)}
+      ${lienParler(n, code)}${lienPfmp(n, code)}
     </div></div></div>`;
 }
 

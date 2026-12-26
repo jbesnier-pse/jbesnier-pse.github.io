@@ -209,8 +209,15 @@ document.addEventListener("click", e => {
 document.addEventListener("keydown", e => { if (e.key === "Escape") fermerPanneaux(); });
 document.addEventListener("reglages-lecture", () => { const o = panneauOuvert(); if (o && o.id === "glossaire") voirGlossaire(); });
 
-/* ---------- Réviser l'examen (bac ou CCF) : 20 questions au hasard, prises dans les QCM des modules de toutes les années ---------- */
+/* ---------- Réviser l'examen (bac ou CCF) ou une évaluation : questions au hasard, prises dans les QCM des modules ---------- */
+/* évaluation (choix: true) : l'élève coche les modules, parmi ceux qui ont au moins une correction en ligne */
+const revisionEvaluation = (niveau, nom, lettres, sans) => ({page: "evaluation", titre: "Réviser l'évaluation", sigle: "ÉVAL", annees: nom,
+  ligne: "Choisis tes modules", detail: "Des questions mélangées sur les modules de ton évaluation. À la fin, tu sais quoi revoir.",
+  niveaux: [niveau], lettres, sans, choix: true});
 const EXAMENS = {
+  seconde: revisionEvaluation("seconde", "Seconde bac pro", ["A", "B", "C"], []),
+  premiere: revisionEvaluation("premiere", "Première bac pro", ["A", "B", "C"], ["premiere/C6"]),
+  cap1: revisionEvaluation("cap1", "CAP 1re année", ["A", "B", "C"], []),
   terminale: {page: "bac", titre: "Réviser le bac", sigle: "BAC", annees: "Seconde · Première · Terminale",
     detail: "Sur les modules des trois années. À la fin, tu sais quoi revoir.", fin: "Les modules de terminale",
     niveaux: ["seconde", "premiere", "terminale"], lettres: ["A", "B", "C"],
@@ -236,9 +243,11 @@ function modulesExamen(x, lettre){
     }).filter(Boolean);
   });
 }
-/* une question par module à chaque tour : le tirage couvre le plus de modules possible */
-function tirerExamen(x, lettre){
-  const piles = modulesExamen(x, lettre).map(m => melanger(m.questions)), serie = [];
+/* une question par module à chaque tour : le tirage couvre le plus de modules possible.
+   choix : une lettre de thématique, "" pour tout, ou la liste des codes cochés */
+function tirerExamen(x, choix){
+  const M = Array.isArray(choix) ? modulesExamen(x).filter(m => choix.includes(m.code)) : modulesExamen(x, choix);
+  const piles = M.map(m => melanger(m.questions)), serie = [];
   while (serie.length < NB_EXAMEN && piles.some(p => p.length))
     for (const p of melanger(piles)) if (p.length && serie.length < NB_EXAMEN) serie.push(p.pop());
   return serie;
@@ -246,7 +255,7 @@ function tirerExamen(x, lettre){
 function lienExamen(n){
   const x = EXAMENS[n.id];
   return !x ? "" : `<section class="maintenant page-examen"><h2>${x.titre}</h2><div class="boite">
-    ${doc("quiz", `${NB_EXAMEN} questions au hasard`, x.detail, `#/${n.id}/${x.page}`)}</div></section>`;
+    ${doc("quiz", x.ligne || `${NB_EXAMEN} questions au hasard`, x.detail, `#/${n.id}/${x.page}`)}</div></section>`;
 }
 function pageExamen(n, x){
   return `<div class="page-examen"><header class="entete-module"><div class="cadre large">
@@ -261,7 +270,7 @@ function listeARevoir(x, cles){
     `<li><a href="#/${m.niv}/${m.code}/reviser"><b class="noir">${m.code}</b><span>${esc(m.titre)}</span>${ICO.suite}</a></li>`).join("")}</ul>` : "";
 }
 function demarrerExamen(el, x){
-  const CLE = "pse-" + x.page;
+  const CLE = "pse-" + x.page + (x.choix ? "-" + x.niveaux[0] : "");
   const lancer = lettre => jouer(tirerExamen(x, lettre), lettre, true);
   const jouer = (serie, lettre, complete) => {
     jeuQcm(el, {questions: serie, fin: (_, score, Q, rates) => {
@@ -270,14 +279,33 @@ function demarrerExamen(el, x){
       if (complete) memo.ecrire(CLE, {score, total: Q.length, revoir});
       el.innerHTML = `<h3>${score} / ${Q.length}${score === Q.length ? " · Parfait !" : ""}</h3>${listeARevoir(x, revoir)}
         <div class="choix">${rates.length ? `<button class="bj suite" data-e>${rates.length > 1 ? `Refaire mes ${rates.length} erreurs` : "Refaire mon erreur"}</button>` : ""}
-          <button class="bj ${rates.length ? "" : "suite"}" data-n>Nouvelle série</button><button class="bj" data-c>Changer de thématique</button></div>`;
+          <button class="bj ${rates.length ? "" : "suite"}" data-n>Nouvelle série</button><button class="bj" data-c>${x.choix ? "Changer de modules" : "Changer de thématique"}</button></div>`;
       if (rates.length) el.querySelector("[data-e]").onclick = () => jouer(rates, lettre, false);
       el.querySelector("[data-n]").onclick = () => lancer(lettre);
       el.querySelector("[data-c]").onclick = choisir;
       el.scrollIntoView({block: "start"});
     }});
   };
+  function choisirModules(){
+    const d = memo.lire(CLE, null), M = modulesExamen(x), k = maClasse();
+    const coches = memo.lire(CLE + "-modules", null) || (k && k.n.id === x.niveaux[0] ? [k.code] : []);
+    el.innerHTML = `${d && d.total ? `<div class="dernier"><h3>Ta dernière série : ${+d.score} / ${+d.total}</h3>${listeARevoir(x, d.revoir || [])}</div>` : ""}
+      <h3>Quels modules sont dans ton évaluation ?</h3>
+      <div class="cases">${M.map(m => `<label><input type="checkbox" value="${m.code}" ${coches.includes(m.code) ? "checked" : ""}><b class="noir">${m.code}</b><span>${esc(m.titre)}</span></label>`).join("")}</div>
+      <div class="choix"><button class="bj suite" data-go></button></div>
+      <p class="note">Les modules s'ajoutent au fur et à mesure du cours. Ton résultat reste seulement sur ton appareil.</p>`;
+    const cases = [...el.querySelectorAll(".cases input")], go = el.querySelector("[data-go]");
+    const pris = () => cases.filter(c => c.checked).map(c => c.value);
+    const voir = () => {
+      const t = pris(), nb = Math.min(NB_EXAMEN, M.filter(m => t.includes(m.code)).reduce((s, m) => s + m.questions.length, 0));
+      go.disabled = !nb; go.textContent = nb ? `Commencer · ${nb} questions` : "Coche au moins un module";
+    };
+    cases.forEach(c => c.onchange = () => { memo.ecrire(CLE + "-modules", pris()); voir(); });
+    go.onclick = () => { lancer(pris()); el.scrollIntoView({block: "start"}); };
+    voir();
+  }
   function choisir(){
+    if (x.choix) return choisirModules();
     const d = memo.lire(CLE, null), M = modulesExamen(x);
     const nb = L => {
       const m = M.filter(y => !L || y.code[0] === L), q = m.reduce((t, y) => t + y.questions.length, 0);
@@ -291,6 +319,82 @@ function demarrerExamen(el, x){
     el.querySelectorAll("[data-l]").forEach(b => b.onclick = () => lancer(b.dataset.l));
   }
   choisir();
+}
+
+/* ---------- Ma classe : un raccourci vers le module en cours ; tous les niveaux restent ouverts ---------- */
+function maClasse(){
+  const nom = memo.lire("pse-classe", "");
+  for (const n of NIVEAUX) { const x = (EN_COURS[n.id] || []).find(y => y[0] === nom); if (x) return {n, nom, code: x[1]}; }
+  return null;
+}
+function blocClasse(){
+  const k = maClasse();
+  if (!k) return `<section class="ma-classe"><h2>Ma classe</h2><div class="boite"><label class="choix-classe"><span>Choisis ta classe pour aller plus vite à ton module.</span>
+      <select data-classe><option value="">Ma classe…</option>${NIVEAUX.map(n => `<optgroup label="${esc(n.nom)}">${(EN_COURS[n.id] || []).map(([c]) => `<option>${esc(c)}</option>`).join("")}</optgroup>`).join("")}</select></label></div></section>`;
+  const m = k.n.modules.find(y => y[0] === k.code), x = EXAMENS[k.n.id];
+  return `<section class="ma-classe"><div class="tete-classe"><h2>Ma classe : ${esc(k.nom)}</h2><button type="button" data-changer>Changer</button></div><div class="boite">
+      <a class="module-classe" href="#/${k.n.id}/${k.code}" style="--t:var(--${k.code[0]})"><b class="noir">${k.code}</b><span><b>${m ? esc(m[1]) : ""}</b><small>En ce moment en classe</small></span>${ICO.suite}</a>
+      ${doc("fiche", "Tous les modules", esc(k.n.nom), "#/" + k.n.id)}${x ? doc("quiz", x.titre, x.ligne || `${NB_EXAMEN} questions au hasard`, `#/${k.n.id}/${x.page}`) : ""}</div></section>`;
+}
+function rafraichirClasse(){
+  const z = document.querySelector(".ma-classe"); if (!z) return;
+  z.outerHTML = blocClasse(); const f = document.querySelector(".ma-classe h2"); f.tabIndex = -1; f.style.outline = "none"; f.focus({preventScroll: true});
+}
+document.addEventListener("change", e => { if (e.target.matches("[data-classe]") && e.target.value) { memo.ecrire("pse-classe", e.target.value); rafraichirClasse(); } });
+document.addEventListener("click", e => { if (e.target.closest("[data-changer]")) { memo.ecrire("pse-classe", ""); rafraichirClasse(); } });
+
+/* ---------- Le site sur l'écran d'accueil du téléphone ---------- */
+const dejaInstalle = () => navigator.standalone || ["standalone", "minimal-ui", "fullscreen"].some(m => matchMedia(`(display-mode: ${m})`).matches);
+const blocInstaller = () => dejaInstalle() ? "" : `<details class="installer boite"><summary>Mettre PSE sur l'écran d'accueil de ton téléphone</summary>
+  <p><b>iPhone :</b> dans Safari, touche Partager, puis « Sur l'écran d'accueil ».</p>
+  <p><b>Android :</b> dans Chrome, touche les trois points ⋮, puis « Ajouter à l'écran d'accueil ».</p></details>`;
+
+/* ---------- Avant ta PFMP ---------- */
+const PREPARER_PFMP = [
+  "Ma convention est signée.",
+  "J'ai l'adresse, mes horaires et le nom de mon tuteur.",
+  "Le numéro de mon tuteur et celui du lycée sont dans mon téléphone.",
+  "J'ai la tenue et les équipements demandés (chaussures de sécurité, blouse…).",
+  "J'ai un souci de santé ou un traitement : j'en ai parlé à l'infirmière du lycée ou à un professeur."
+];
+const REPERER_PFMP = [
+  ["Les sorties", "Le plan d'évacuation, les issues de secours et le point de rassemblement."],
+  ["Le matériel de secours", "Les extincteurs, la trousse de secours et le défibrillateur."],
+  ["Le sauveteur secouriste du travail (SST)", "Son nom, et où le trouver."],
+  ["Les consignes de mon poste", "La fiche de poste, les panneaux et les équipements de protection à porter."],
+  ["Ce que je n'ai pas le droit de faire", "Les machines et les produits que je ne touche pas seul. Avant 18 ans, les travaux dangereux sont interdits, sauf dérogation."]
+];
+const REVISER_PFMP = {seconde: ["C1", "C2"], premiere: ["C3", "C4", "C5"], terminale: ["C8", "C10", "C11"], cap1: ["C1"], cap2: ["C2", "C3", "C4", "C6"]};
+const lienPfmp = (n, code) => (REVISER_PFMP[n.id] || []).includes(code) ? `<section class="partie"><h2>Bientôt en PFMP ?</h2><div class="boite">
+  ${doc("fiche", "Avant ta PFMP", "Ce qu'il faut repérer, et quoi faire en cas de danger ou d'accident.", "#/pfmp")}</div></section>` : "";
+function pagePfmp(){
+  const faits = memo.lire("pse-pfmp", []), k = maClasse(), liste = t => `<ol class="etapes-pfmp">${t.map(x => `<li>${x}</li>`).join("")}</ol>`;
+  const revoir = (k ? [k.n] : NIVEAUX).map(n => `${k ? "" : `<h3>${esc(n.nom)}</h3>`}${REVISER_PFMP[n.id].map(c => { const m = n.modules.find(y => y[0] === c);
+    return `<a class="ligne" href="#/${n.id}/${c}" style="--t:var(--${c[0]})"><span class="code noir">${c}</span><span class="nom">${esc(m[1])}</span>${ICO.suite}</a>`; }).join("")}`).join("");
+  return `<div class="cadre page-parler page-pfmp"><header class="haut"><a class="retour" href="#/">${ICO.retour}Accueil</a>
+      <h1 class="titre-page noir">Avant ta PFMP</h1>
+      <p class="chapeau">Cinq minutes à lire avant de partir en stage, et à relire si tu as un problème.</p></header>
+    <section class="partie"><h2>Avant de partir</h2><div class="boite cases" id="cases-pfmp">${PREPARER_PFMP.map((t, i) => `<label><input type="checkbox" value="${i}" ${faits.includes(String(i)) ? "checked" : ""}><span>${t}</span></label>`).join("")}</div>
+      <p class="note">Les cases cochées restent seulement sur ton appareil. <button type="button" class="lien" id="vider-pfmp">Tout décocher</button></p></section>
+    <section class="partie"><h2>Le premier jour, je repère</h2><div class="boite">${REPERER_PFMP.map(([t, d]) => `<div class="ecoute"><div><b>${t}</b><p>${d}</p></div></div>`).join("")}</div>
+      <p class="note">Un doute sur une machine, un produit ou un geste ? Demande avant de faire.</p></section>
+    <section class="partie"><h2>Je vois un danger</h2><div class="boite texte-pfmp">${liste(["Je m'arrête et je m'éloigne.", "Je préviens tout de suite mon tuteur.", "Rien ne change ? J'appelle le lycée."])}
+      <p>Devant un danger grave et immédiat, tu as le droit de quitter ton poste.</p></div></section>
+    <section class="boite urgence"><h2>Accident : quelqu'un est blessé</h2>
+      ${liste(["Je protège, sans me mettre en danger.", "J'alerte ou je fais alerter les secours : le lieu précis, ce qui s'est passé, le nombre de victimes et leur état.", "Je ne raccroche jamais en premier.", "Je fais seulement les gestes que je connais."])}
+      ${blocSecours()}</section>
+    <section class="partie"><h2>Accident : c'est moi, même si ce n'est pas grave</h2><div class="boite texte-pfmp">${liste(["Je le dis tout de suite à mon tuteur.", "Je vois un médecin, qui fait un certificat médical.", "Je préviens le lycée le jour même."])}
+      <p>C'est l'entreprise qui déclare l'accident, dans les 48 heures. Un accident sur le trajet compte aussi.</p></div></section>
+    <section class="partie"><h2>Ça se passe mal</h2><div class="boite texte-pfmp"><p>Insultes, moqueries, gestes déplacés, horaires trop longs : ce n'est pas à toi de le supporter. Appelle le lycée ou un professeur sans attendre la fin du stage.</p>
+      <p>Avant 18 ans, tu ne dépasses pas 8 heures par jour ni 35 heures par semaine.</p></div>
+      <div class="boite" style="margin-top:12px">${doc("fiche", "Besoin d'en parler ?", "Des personnes t'écoutent, sans te juger.", "#/en-parler")}</div></section>
+    <section class="partie"><h2>À réviser avant de partir</h2><div class="boite revoir-pfmp">${revoir}</div></section></div>`;
+}
+function brancherPfmp(){
+  const z = document.getElementById("cases-pfmp"); if (!z) return;
+  const cases = [...z.querySelectorAll("input")], garder = () => memo.ecrire("pse-pfmp", cases.filter(c => c.checked).map(c => c.value));
+  cases.forEach(c => c.onchange = garder);
+  document.getElementById("vider-pfmp").onclick = () => { cases.forEach(c => c.checked = false); garder(); };
 }
 
 /* ---------- Besoin d'en parler ? Numéros vérifiés le 26/12/2026 (Santé publique France, solidarites.gouv.fr, sante.fr) ---------- */
@@ -314,14 +418,15 @@ const PARLER = [
 const MODULES_PARLER = ["seconde/A4", "seconde/A5", "premiere/A6", "premiere/A8", "cap1/A4", "cap1/A5", "cap1/A6"];
 const lienParler = (n, code) => MODULES_PARLER.includes(`${n.id}/${code}`) ? `<section class="partie"><h2>Besoin d'en parler ?</h2><div class="boite">
   ${doc("fiche", "Les numéros d'écoute", "Des personnes t'écoutent, sans te juger.", "#/en-parler")}</div></section>` : "";
+const appel = num => `<a class="appel noir" href="tel:${num.replace(/ /g, "")}">${num}</a>`;
+const blocSecours = () => `<div class="secours">${[["15", "Samu"], ["17", "Police"], ["18", "Pompiers"], ["112", "Toutes les urgences"]].map(([x, t]) => `<div>${appel(x)}<span>${t}</span></div>`).join("")}
+        <div><a class="appel noir" href="sms:114">114</a><span>Par SMS, si tu ne peux pas parler ou entendre</span></div></div>`;
 function pageParler(){
-  const appel = num => `<a class="appel noir" href="tel:${num.replace(/ /g, "")}">${num}</a>`;
   return `<div class="cadre page-parler"><header class="haut"><a class="retour" href="#/">${ICO.retour}Accueil</a>
       <h1 class="titre-page noir">Besoin d'en parler ?</h1>
       <p class="chapeau">Tu peux aussi en parler à un adulte de confiance, au lycée ou dans ta famille.</p></header>
     <section class="boite urgence"><h2>Danger immédiat</h2>
-      <div class="secours">${[["15", "Samu"], ["17", "Police"], ["18", "Pompiers"], ["112", "Toutes les urgences"]].map(([x, t]) => `<div>${appel(x)}<span>${t}</span></div>`).join("")}
-        <div><a class="appel noir" href="sms:114">114</a><span>Par SMS, si tu ne peux pas parler ou entendre</span></div></div></section>
+      ${blocSecours()}</section>
     ${PARLER.map(g => `<section class="partie"><h2>${g.titre}</h2><div class="boite">${g.lignes.map(([nom, num, quoi, quand]) =>
       `<div class="ecoute"><div><b>${nom}</b><p>${quoi}</p><small>${quand}</small></div>${appel(num)}</div>`).join("")}</div></section>`).join("")}
     <p class="note">Numéros vérifiés en décembre 2026. Le site ne compte pas les visites de cette page.</p></div>`;
@@ -330,6 +435,7 @@ function pageParler(){
 /* ---------- Aiguillage, appelé par router() ---------- */
 function pageOutil(n, id, code, sousPage){
   if (id === "en-parler") return pageParler();
+  if (id === "pfmp") return pagePfmp();
   const x = examenDe(n, code); if (x) return pageExamen(n, x);
   if (n && code && sousPage === "reviser") return pageReviser(n, code);
   return null;
@@ -337,6 +443,7 @@ function pageOutil(n, id, code, sousPage){
 function brancherOutils(){
   const r = document.querySelector("#app .revision"), [, id, code] = location.hash.replace(/^#/, "").split("/");
   if (r) brancherRevision(r);
+  brancherPfmp();
   if (code === "mots") ouvrirPanneau("glossaire", id);
   if (id === "manuels") ouvrirPanneau("manuels");
 }
