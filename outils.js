@@ -303,7 +303,8 @@ const PARLER = [
     ["Enfants et ados en danger", "119", "Violences, négligence, chez toi ou ailleurs. L'appel n'apparaît pas sur la facture.", "Jour et nuit, 7 jours sur 7. Gratuit et confidentiel."]]},
   {titre: "Sexualité, contraception, IST", lignes: [
     ["Sexualités, contraception, IVG", "0 800 08 11 11", "Toutes tes questions sur la contraception, la sexualité ou l'IVG.", "Du lundi au samedi, de 9 h à 20 h. Gratuit et anonyme."],
-    ["Sida info service", "0 800 840 800", "VIH et autres IST : risques, dépistage, traitements.", "Jour et nuit, 7 jours sur 7. Gratuit et anonyme."]]},
+    ["Sida info service", "0 800 840 800", "VIH et autres IST : risques, dépistage, traitements.", "Jour et nuit, 7 jours sur 7. Gratuit et anonyme."],
+    ["CeGIDD d'Orléans", "02 38 74 45 54", "Dépistage et traitement des IST, gratuits. Adresse : 1 rue Porte Madeleine, Grand Espace de Santé d'Orléans.", "Du lundi au vendredi, avec ou sans rendez-vous. Appelle avant pour vérifier l'horaire."]]},
   {titre: "Alcool, tabac, drogues, jeux", lignes: [
     ["Drogues info service", "0 800 23 13 13", "Pour toi ou pour un proche.", "Tous les jours, de 8 h à 2 h du matin. Gratuit et anonyme."],
     ["Alcool info service", "0 980 980 930", "Pour toi ou pour un proche.", "Tous les jours, de 8 h à 2 h du matin. Anonyme, appel non surtaxé."],
