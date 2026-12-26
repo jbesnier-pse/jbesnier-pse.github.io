@@ -2874,6 +2874,438 @@ window.CONTENU = {
      ],
      "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - risques mecaniques.pdf",
      "nom": "risques mécaniques"
+    },
+    {
+     "centre": "Le risque lié au bruit",
+     "question": "Comment prévenir le risque lié au bruit ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : un [[bruit]] de niveau élevé",
+        "Situation dangereuse : l’opérateur [[travaille]] dans ce bruit",
+        "Événement déclencheur : exposition [[prolongée]] ou pic sonore",
+        "Dommage : [[surdité]], acouphènes"
+       ]
+      },
+      {
+       "titre": "Les repères",
+       "points": [
+        "Le niveau sonore se mesure en [[décibels]], dB(A)",
+        "À partir de [[80]] dB(A) sur 8 h : le bruit devient nocif",
+        "À partir de [[85]] dB(A) : protections obligatoires et zone signalée"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "Sur l’oreille : [[acouphènes]], perte d’audition",
+        "Sur le corps : [[fatigue]], maux de tête",
+        "La surdité due au bruit est [[irréversible]]"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "Remplacer la machine par une machine moins [[bruyante]]"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : encoffrer la machine, écrans et plafonds [[acoustiques]]",
+        "Protection [[individuelle]] : [[PICB]] (casque antibruit, bouchons d’oreilles)",
+        "[[Formation]] et information : panneaux, port correct des PICB"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - bruit.pdf",
+     "nom": "bruit"
+    },
+    {
+     "centre": "Le risque électrique",
+     "question": "Comment prévenir le risque électrique ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : l’[[électricité]]",
+        "Situation dangereuse : l’opérateur travaille sur ou près d’une [[installation]] électrique",
+        "Événement déclencheur : [[contact]] avec un élément sous tension",
+        "Dommage : électrisation, [[électrocution]]"
+       ]
+      },
+      {
+       "titre": "Les types de contact",
+       "points": [
+        "Contact [[direct]] : toucher un fil ou une pièce sous tension",
+        "Contact [[indirect]] : toucher un appareil mis sous tension par un [[défaut]]"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "[[Électrisation]] : passage du courant dans le corps",
+        "[[Électrocution]] : électrisation [[mortelle]]",
+        "Brûlures, troubles du rythme du [[cœur]]"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "Travailler [[hors tension]] dès que c’est possible",
+        "Utiliser du matériel conforme aux [[normes]]"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : [[mise à la terre]] et disjoncteur différentiel, armoires fermées à clé",
+        "Protection [[individuelle]] : gants [[isolants]], écran facial",
+        "[[Formation]] et information : [[habilitation]] électrique, signalisation"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - risque electrique.pdf",
+     "nom": "risque électrique"
+    },
+    {
+     "centre": "Le risque incendie",
+     "question": "Comment prévenir le risque incendie ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : un produit [[combustible]] (solide, liquide ou gaz)",
+        "Situation dangereuse : l’opérateur travaille près de ce [[produit]]",
+        "Événement déclencheur : une [[étincelle]], une flamme",
+        "Dommage : [[brûlures]], asphyxie"
+       ]
+      },
+      {
+       "titre": "Le triangle du feu",
+       "points": [
+        "Un [[combustible]] : bois, essence, gaz…",
+        "Un [[comburant]] : l’oxygène de l’air",
+        "Une source de [[chaleur]] : flamme, étincelle…",
+        "Sans un des trois, [[pas de feu]]"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "[[Brûlures]] de la peau et des voies respiratoires",
+        "[[Asphyxie]] et intoxication par les [[fumées]]"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "Remplacer le produit par un produit moins [[inflammable]]",
+        "Éloigner les produits des sources de [[chaleur]]"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : détecteurs, [[extincteurs]], portes coupe-feu, issues dégagées",
+        "[[Formation]] et information : utiliser un extincteur, exercices d’[[évacuation]]",
+        "En cas de feu : donner l’[[alerte]], puis évacuer"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - incendie.pdf",
+     "nom": "incendie"
+    },
+    {
+     "centre": "Les produits, émissions et déchets",
+     "question": "Comment prévenir les risques liés aux produits, émissions et déchets ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : un produit [[chimique]], un gaz, des fumées ou des [[poussières]]",
+        "Situation dangereuse : l’opérateur travaille au [[contact]] du produit",
+        "Événement déclencheur : le produit [[pénètre]] dans l’organisme",
+        "Dommage : une [[intoxication]]"
+       ]
+      },
+      {
+       "titre": "Les voies de pénétration",
+       "points": [
+        "Voie [[respiratoire]] : par le nez et la bouche",
+        "Voie [[cutanée]] : par la peau",
+        "Voie [[digestive]] : en avalant"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "Intoxication [[aiguë]] (rapide) : brûlures, irritations",
+        "Intoxication [[chronique]] (à long terme) : [[cancers]], allergies"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "[[Remplacer]] le produit par un produit pas ou moins dangereux",
+        "[[Automatiser]] les tâches exposées"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : captage à la source, [[ventilation]]",
+        "Protection [[individuelle]] : gants adaptés, lunettes, [[masque]]",
+        "[[Formation]] et information : lire l’[[étiquette]] et la fiche de données de sécurité"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - produits emissions et dechets.pdf",
+     "nom": "produits, émissions et déchets"
+    },
+    {
+     "centre": "Les risques liés à l’activité physique",
+     "question": "Comment prévenir les risques liés à l’activité physique ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : une [[charge]] lourde",
+        "Situation dangereuse : l’opérateur [[porte]] cette charge",
+        "Événement déclencheur : mauvaise [[posture]], effort répété",
+        "Dommage : atteinte du [[dos]]"
+       ]
+      },
+      {
+       "titre": "Les facteurs de risque",
+       "points": [
+        "Le [[poids]] et la taille de la charge",
+        "La [[répétition]] des gestes",
+        "Les [[postures]] contraignantes : dos courbé, torsion"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "Atteintes de la [[colonne vertébrale]] : lombalgie, hernie discale",
+        "[[TMS]] : troubles musculo-squelettiques"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "[[Alléger]] la charge : trois sacs de 10 kg au lieu d’un sac de 30 kg",
+        "[[Mécaniser]] la manutention"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : chariot, [[diable]], stockage à bonne hauteur, sol dégagé",
+        "Protection [[individuelle]] : gants, chaussures de sécurité",
+        "[[Formation]] et information : formation [[PRAP]], gestes et postures",
+        "Pour porter : dos [[droit]], jambes fléchies, bras tendus"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - activite physique.pdf",
+     "nom": "activité physique",
+     "image": {
+      "url": "fichiers/premiere/C6/C6 - Schema posture.svg",
+      "alt": "Pour porter une charge : dos droit, bras tendus, jambes fléchies. À éviter : dos courbé, jambes tendues."
+     }
+    },
+    {
+     "centre": "L’ambiance thermique froide",
+     "question": "Comment prévenir les risques liés au froid ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : une température [[basse]]",
+        "Situation dangereuse : l’opérateur [[travaille]] au froid",
+        "Événement déclencheur : exposition [[prolongée]] au froid",
+        "Dommage : [[gelures]], hypothermie"
+       ]
+      },
+      {
+       "titre": "Les repères",
+       "points": [
+        "Vigilance en dessous de [[5 °C]]",
+        "Le [[vent]] et l’[[humidité]] augmentent le refroidissement",
+        "Exemples : chambre froide, chantier en hiver"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "Engourdissement, [[engelures]], gelures",
+        "[[Hypothermie]] : le corps descend sous [[35 °C]], urgence qui peut être mortelle"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "[[Limiter]] le temps de travail au froid",
+        "[[Automatiser]] les tâches en chambre froide"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : local de pause [[chauffé]], suppression des courants d’air",
+        "Protection [[individuelle]] : vêtements en [[plusieurs couches]], gants isolants, bonnet",
+        "[[Formation]] et information : signes d’alerte, boissons [[chaudes]], repas adaptés"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - travail au froid.pdf",
+     "nom": "travail au froid"
+    },
+    {
+     "centre": "L’ambiance thermique chaude",
+     "question": "Comment prévenir les risques liés à la chaleur ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : une température [[élevée]]",
+        "Situation dangereuse : l’opérateur [[travaille]] à la chaleur",
+        "Événement déclencheur : exposition [[prolongée]] à la chaleur",
+        "Dommage : [[déshydratation]], coup de chaleur"
+       ]
+      },
+      {
+       "titre": "Les repères",
+       "points": [
+        "Vigilance à partir de [[28 °C]] pour un travail physique",
+        "Vigilance à partir de [[30 °C]] pour un travail de bureau",
+        "L’[[humidité]] et l’effort aggravent le risque"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "Fatigue, maux de tête, vertiges, [[crampes]]",
+        "[[Déshydratation]], perte de connaissance",
+        "[[Coup de chaleur]] : urgence qui peut être [[mortelle]]"
+       ]
+      },
+      {
+       "titre": "Supprimer ou réduire le risque",
+       "points": [
+        "Travailler aux heures les plus [[fraîches]]",
+        "[[Reporter]] les tâches physiques"
+       ]
+      },
+      {
+       "titre": "Protéger, puis former",
+       "points": [
+        "Protection [[collective]] : ventilation, zones d’[[ombre]], pauses au frais, [[eau]] fraîche",
+        "Protection [[individuelle]] : vêtements [[légers]], couvre-chef",
+        "[[Formation]] et information : boire souvent, repérer les signes, [[alerter]]"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - travail a la chaleur.pdf",
+     "nom": "travail à la chaleur"
+    },
+    {
+     "centre": "Les risques liés aux agents biologiques",
+     "question": "Comment prévenir les risques liés aux agents biologiques ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : un micro-organisme [[pathogène]]",
+        "Situation dangereuse : l’opérateur travaille au [[contact]] de ce micro-organisme",
+        "Événement déclencheur : il [[pénètre]] dans l’organisme",
+        "Dommage : une [[infection]]"
+       ]
+      },
+      {
+       "titre": "Les micro-organismes",
+       "points": [
+        "[[Bactéries]]",
+        "[[Virus]]",
+        "[[Champignons]] microscopiques",
+        "Parasites"
+       ]
+      },
+      {
+       "titre": "Les voies de pénétration",
+       "points": [
+        "Voie [[respiratoire]] ou digestive",
+        "Voie [[cutanée]] : par la peau",
+        "Voie [[sanguine]] : piqûre, coupure"
+       ]
+      },
+      {
+       "titre": "Les effets sur la santé",
+       "points": [
+        "[[Infection]] : grippe, tétanos…",
+        "[[Intoxication]], allergie"
+       ]
+      },
+      {
+       "titre": "La prévention",
+       "points": [
+        "Protection [[collective]] : ventilation, [[lavabos]], vestiaires, nettoyage",
+        "Protection [[individuelle]] : gants, masque, lunettes ; [[vaccination]]",
+        "[[Formation]] et information : [[hygiène]] des mains, consignes"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - agents biologiques.pdf",
+     "nom": "agents biologiques"
+    },
+    {
+     "centre": "Le risque lié à la charge mentale",
+     "question": "Comment prévenir le risque lié à la charge mentale ?",
+     "branches": [
+      {
+       "titre": "Du danger au dommage",
+       "points": [
+        "Danger : une charge mentale trop [[élevée]]",
+        "Situation dangereuse : l’opérateur [[travaille]] sous cette charge",
+        "Événement déclencheur : [[répétition]] ou accumulation des tâches",
+        "Dommage : [[épuisement]], erreur, accident"
+       ]
+      },
+      {
+       "titre": "Ce qu’est la charge mentale",
+       "points": [
+        "Effort d’[[attention]], de [[mémoire]] et de réflexion",
+        "Exemple : répondre au téléphone et [[accueillir]] un client en même temps"
+       ]
+      },
+      {
+       "titre": "Ce qui l’augmente",
+       "points": [
+        "Les [[interruptions]] fréquentes",
+        "Plusieurs [[tâches]] à la fois",
+        "Les délais trop [[courts]]"
+       ]
+      },
+      {
+       "titre": "Les effets",
+       "points": [
+        "Sur la santé : [[fatigue]], [[stress]], troubles du sommeil",
+        "Pour l’entreprise : erreurs, [[absences]]"
+       ]
+      },
+      {
+       "titre": "La prévention",
+       "points": [
+        "Réduire le risque : mieux [[organiser]] le travail, automatiser des tâches",
+        "Protection [[collective]] : [[pauses]] régulières, dialogue dans l’équipe",
+        "[[Formation]] et information : gérer les [[priorités]], savoir demander de l’aide"
+       ]
+      }
+     ],
+     "url": "fichiers/premiere/C6/C6 - Carte mentale corrigee - charge mentale.pdf",
+     "nom": "charge mentale"
     }
    ]
   }

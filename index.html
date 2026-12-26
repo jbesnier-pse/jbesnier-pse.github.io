@@ -129,6 +129,7 @@
   .mentale-centre{border:3px solid var(--t);border-radius:16px;padding:14px;margin:0 0 14px;text-align:center;color:var(--encre)}
   .mentale-centre b{display:block;font-size:22px;line-height:1.25}
   .jeu .mentale-outils{grid-template-columns:1fr 1fr}.mentale-outils .bj{text-align:center}
+  .mentale-img{display:block;width:100%;max-width:640px;margin:14px auto 0;background:#fff;border:2px solid #000;border-radius:12px;padding:8px;box-sizing:border-box}
   .mentale{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
   .mentale section{border:2px solid var(--t);border-radius:12px;overflow:hidden;color:var(--encre)}
   .jeu .mentale h3{margin:0;padding:8px 12px;font-size:18px;color:var(--encre);background:var(--tp);border-bottom:2px solid var(--t)}
@@ -719,7 +720,7 @@ function jeuMentale(el, j){
   const texte = t => typo(t).replace(/\[\[(.+?)\]\]/g, (_, m) => `<button class="trou" data-m="${esc(m)}"></button>`);
   el.innerHTML = `<div class="mentale-centre"><b>${esc(j.centre)}</b><span>${esc(j.question)}</span></div>
     <div class="choix mentale-outils"><button class="bj" data-tout>Tout montrer</button><button class="bj" data-rien>Tout cacher</button></div><p class="prog" role="status"></p>
-    <div class="mentale">${j.branches.map((b, i) => `<section><h3>${i + 1}. ${esc(b.titre)}</h3><ul>${b.points.map(p => `<li>${texte(p)}</li>`).join("")}</ul></section>`).join("")}</div>`;
+    <div class="mentale">${j.branches.map((b, i) => `<section><h3>${i + 1}. ${esc(b.titre)}</h3><ul>${b.points.map(p => `<li>${texte(p)}</li>`).join("")}</ul></section>`).join("")}</div>${j.image ? `<img class="mentale-img" src="${encodeURI(j.image.url)}" alt="${esc(j.image.alt)}">` : ""}`;
   const trous = [...el.querySelectorAll(".trou")];
   const montrer = (t, oui) => { t.classList.toggle("vu", oui); t.textContent = oui ? t.dataset.m : "?"; t.setAttribute("aria-label", oui ? t.dataset.m : "Mot caché, toucher pour vérifier"); };
   const compter = () => el.querySelector(".prog").textContent = `Mots découverts : ${trous.filter(t => t.classList.contains("vu")).length} sur ${trous.length}`;
