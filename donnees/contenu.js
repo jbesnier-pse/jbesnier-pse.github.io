@@ -12349,7 +12349,7 @@ window.CONTENU = {
        "type": "video",
        "titre": "Groupe 3 : les effets du cannabis",
        "url": "https://www.youtube.com/embed/kvfBurusF2k?si=0MoAdiaJwP8ggFoc",
-       "detail": "Vidéo vue en classe. Reprends les questions données en classe."
+       "detail": ""
       }
      ]
     },
