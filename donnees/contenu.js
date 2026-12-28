@@ -12027,7 +12027,6 @@ window.CONTENU = {
    ]
   },
   "A4": {
-   "eleve": "fichiers/seconde/A4/A4 - Fiche élève.pdf",
    "corrections": [
     {
      "titre": "Situation",
@@ -12042,26 +12041,7 @@ window.CONTENU = {
      "url": "fichiers/seconde/A4/A4 - Carte mentale A4.png"
     }
    ],
-   "medias": [
-    {
-     "type": "video",
-     "titre": "Activité 2 : les facteurs de risque d’addiction",
-     "url": "https://www.lumni.fr/video/l-addiction",
-     "detail": "Repère les facteurs présentés et explique pourquoi plusieurs facteurs peuvent intervenir."
-    },
-    {
-     "type": "video",
-     "titre": "Activité 3 : le circuit de la récompense",
-     "url": "https://www.youtube-nocookie.com/embed/Zg_VroiG_zI",
-     "detail": "Retrouve le rôle du circuit de la récompense dans les comportements."
-    },
-    {
-     "type": "video",
-     "titre": "Activité 4 : les effets du cannabis",
-     "url": "https://www.youtube.com/embed/kvfBurusF2k?si=0MoAdiaJwP8ggFoc",
-     "detail": "Vidéo vue en classe. Reprends les questions données en classe."
-    }
-   ],
+   "medias": [],
    "essentiel": [
     {
      "titre": "Fiche de révision A4",
@@ -12337,17 +12317,41 @@ window.CONTENU = {
     {
      "titre": "Fiche élève · Groupe 1",
      "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 1.pdf",
-     "detail": "Addiction et facteurs de risque"
+     "detail": "Addiction et facteurs de risque",
+     "medias": [
+      {
+       "type": "video",
+       "titre": "Groupe 1 : les facteurs de risque d’addiction",
+       "url": "https://www.lumni.fr/video/l-addiction",
+       "detail": "Repère les facteurs présentés et explique pourquoi plusieurs facteurs peuvent intervenir."
+      }
+     ]
     },
     {
      "titre": "Fiche élève · Groupe 2",
      "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 2.pdf",
-     "detail": "Le mécanisme de l’addiction"
+     "detail": "Le mécanisme de l’addiction",
+     "medias": [
+      {
+       "type": "video",
+       "titre": "Groupe 2 : le circuit de la récompense",
+       "url": "https://www.youtube-nocookie.com/embed/Zg_VroiG_zI",
+       "detail": "Retrouve le rôle du circuit de la récompense dans les comportements."
+      }
+     ]
     },
     {
      "titre": "Fiche élève · Groupe 3",
      "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 3.pdf",
-     "detail": "Les effets sur l’organisme"
+     "detail": "Les effets sur l’organisme",
+     "medias": [
+      {
+       "type": "video",
+       "titre": "Groupe 3 : les effets du cannabis",
+       "url": "https://www.youtube.com/embed/kvfBurusF2k?si=0MoAdiaJwP8ggFoc",
+       "detail": "Vidéo vue en classe. Reprends les questions données en classe."
+      }
+     ]
     },
     {
      "titre": "Fiche élève · Groupe 4",

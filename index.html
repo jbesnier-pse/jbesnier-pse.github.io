@@ -558,7 +558,8 @@ function module(n, code){
         <span><b>Activité 5 : les dispositifs contraceptifs</b><small>Voir les photos et leurs noms</small></span>${ICO.suite}</a>`
     : "";
   const cours = [
-    ...(c.eleves || []).filter(x => !classeFiche(x)).map(x => doc("fiche", esc(x.titre), x.detail ? esc(x.detail) : "", x.url)),
+    ...(c.eleves || []).filter(x => !classeFiche(x)).map(x => doc("fiche", esc(x.titre), x.detail ? esc(x.detail) : "", x.url)
+      + (x.medias || []).map(v => doc("video", esc(v.titre), v.detail ? esc(v.detail) : "", v.url)).join("")),
     blocFiche(n, code, c),
     medias,
     lienDispositifs
