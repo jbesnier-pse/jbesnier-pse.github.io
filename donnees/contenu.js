@@ -12332,7 +12332,39 @@ window.CONTENU = {
      }
     ],
     "url": "fichiers/seconde/A4/A4 - Carte mentale corrigee.pdf"
-   }
+   },
+   "eleves": [
+    {
+     "titre": "Fiche élève · Groupe 1",
+     "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 1.pdf",
+     "detail": "Addiction et facteurs de risque"
+    },
+    {
+     "titre": "Fiche élève · Groupe 2",
+     "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 2.pdf",
+     "detail": "Le mécanisme de l’addiction"
+    },
+    {
+     "titre": "Fiche élève · Groupe 3",
+     "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 3.pdf",
+     "detail": "Les effets sur l’organisme"
+    },
+    {
+     "titre": "Fiche élève · Groupe 4",
+     "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 4.pdf",
+     "detail": "Les conséquences des addictions"
+    },
+    {
+     "titre": "Fiche élève · Groupe 5",
+     "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 5.pdf",
+     "detail": "La prévention"
+    },
+    {
+     "titre": "Fiche élève · Groupe 6",
+     "url": "fichiers/seconde/A4/A4 - Fiche élève Groupe 6.pdf",
+     "detail": "Réglementation et répression"
+    }
+   ]
   },
   "A5": {
    "eleve": "fichiers/seconde/A5/A5 - Fiche élève.pdf",
